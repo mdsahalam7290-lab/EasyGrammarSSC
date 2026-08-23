@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Change Sentence-এর গ্রামার রুল | নবম-দশম শ্রেণি</title>
+<style>
+  :root{--blue:#1d4ed8;--light:#eef2ff;--border:#cbd5e1;--ink:#1f2937;--muted:#64748b;}
+  *{box-sizing:border-box;}
+  body{font-family:'Noto Sans Bengali','Hind Siliguri','SolaimanLipi','Segoe UI',Tahoma,sans-serif;background:#f4f7fb;color:var(--ink);line-height:1.75;margin:0;padding:0;}
+  .wrap{max-width:1020px;margin:0 auto;padding:16px;}
+  header{background:linear-gradient(135deg,#1e3a8a,#2563eb,#3b82f6);color:#fff;padding:28px 20px;border-radius:0 0 18px 18px;}
+  header h1{margin:0;font-size:26px;}
+  header p{margin:6px 0 0;opacity:.92;font-size:15px;}
+  .meta{background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:10px 14px;margin:14px 0;font-size:14px;color:#1e40af;}
+  h2{color:#1e3a8a;border-bottom:3px solid #bfdbfe;padding-bottom:6px;margin-top:40px;font-size:22px;}
+  h3{color:#1d4ed8;margin-top:28px;font-size:18px;}
+  h4{color:#111827;margin:18px 0 6px;font-size:16px;}
+  .rule{background:#fff;border:1px solid var(--border);border-left:5px solid #2563eb;border-radius:10px;padding:14px 18px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.05);}
+  .rule p{margin:8px 0;}
+  .formula{background:var(--light);border:1px dashed #818cf8;border-radius:8px;padding:10px 14px;margin:8px 0;font-size:15px;color:#312e81;font-weight:600;}
+  .ex{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:10px 14px;margin:8px 0;font-size:14.5px;}
+  .ex .s{color:#64748b;font-size:12.5px;font-weight:700;margin-right:6px;background:#e2e8f0;border-radius:4px;padding:1px 6px;white-space:nowrap;}
+  .ex b{color:#0f172a;}
+  .arrow{color:#2563eb;font-weight:800;}
+  .note{background:#fefce8;border:1px solid #fde047;border-radius:8px;padding:10px 14px;margin:10px 0;font-size:14.5px;}
+  .warn{background:#fef2f2;border:1px solid #fca5a5;border-radius:8px;padding:10px 14px;margin:10px 0;font-size:14.5px;}
+  table{width:100%;border-collapse:collapse;background:#fff;margin:12px 0;font-size:14.5px;}
+  th{background:#dbeafe;color:#1e3a8a;border:1px solid var(--border);padding:8px 10px;text-align:left;}
+  td{border:1px solid var(--border);padding:7px 10px;vertical-align:top;}
+  tr:nth-child(even){background:#f8fafc;}
+  .toc{background:#fff;border:1px solid var(--border);border-radius:10px;padding:16px 22px;margin:18px 0;}
+  .toc ol{margin:6px 0;padding-left:22px;}
+  .toc li{margin:3px 0;}
+  .toc a{color:#1d4ed8;text-decoration:none;}
+  .toc a:hover{text-decoration:underline;}
+  .code{display:inline-block;background:#1e3a8a;color:#fff;border-radius:5px;padding:1px 8px;font-size:12.5px;font-weight:700;letter-spacing:.3px;}
+  .code.alt{background:#7c3aed;}
+  footer{margin:40px 0 20px;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--border);padding-top:14px;}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  @media(max-width:640px){.grid2{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<header>
+  <h1>📘 Change Sentence-এর গ্রামার রুল</h1>
+  <p>নবম-দশম শ্রেণি | English Second Paper | সম্পূর্ণ নিয়ম, ফর্মুলা ও উদাহরণসহ</p>
+</header>
+<div class="wrap">
+
+<div class="meta">
+  <b>এই গাইডটি তৈরি করা হয়েছে:</b> <i>Change Sentence (ans).pdf</i> — আলীকদম আইডিয়াল স্কুল অ্যান্ড কলেজ-এর ২০টি সেট (a থেকে t) অনুযায়ী। প্রতিটি নিয়মের পাশে <b>[সেট-আইটেম]</b> চিহ্ন দিয়ে দেখানো হয়েছে যে নিয়মটি তোমার খাতার কোন সেন্টেন্সে ব্যবহৃত হয়েছে। যেমন <b>[a-b]</b> মানে Set (a)-এর (b) নং।
+</div>
+
+<div class="toc">
+  <b>📑 যা যা আছে এই গাইডে:</b>
+  <ol>
+    <li><a href="#p1">বাক্যের প্রকারভেদ (Sentence-এর শ্রেণিবিভাগ)</a></li>
+    <li><a href="#p2">মাস্টার ফর্মুলা চার্ট (এক নজরে সব নিয়ম)</a></li>
+    <li><a href="#p3">বিস্তারিত নিয়ম ও উদাহরণ</a>
+      <ul>
+        <li><a href="#secA">A. Assertive ↔ Interrogative</a></li>
+        <li><a href="#secB">B. Assertive ↔ Exclamatory</a></li>
+        <li><a href="#secC">C. Affirmative ↔ Negative</a></li>
+        <li><a href="#secD">D. Degree of Comparison (Positive ↔ Comparative ↔ Superlative)</a></li>
+        <li><a href="#secE">E. Simple ↔ Complex</a></li>
+        <li><a href="#secF">F. Simple ↔ Compound</a></li>
+        <li><a href="#secG">G. Complex ↔ Compound</a></li>
+        <li><a href="#secH">H. Imperative (অনুজ্ঞাসূচক বাক্য)</a></li>
+        <li><a href="#secI">I. বিশেষ গঠন (not only…but also, no sooner…than ইত্যাদি)</a></li>
+      </ul>
+    </li>
+    <li><a href="#p4">সেটভিত্তিক নিয়ম-ম্যাপ (Set a–t: কোন সেন্টেন্সে কোন নিয়ম)</a></li>
+  </ol>
+</div>
+
+<h2 id="p1">১. বাক্যের প্রকারভেদ (Sentence-এর শ্রেণিবিভাগ)</h2>
+
+<h3>গঠন (Structure) অনুযায়ী ৩ প্রকার</h3>
+<table>
+<tr><th style="width:18%">প্রকার</th><th style="width:40%">বৈশিষ্ট্য</th><th>উদাহরণ</th></tr>
+<tr>
+  <td><b>Simple Sentence</b><br>(সরল বাক্য)</td>
+  <td>একটি মাত্র Subject ও একটি মাত্র Finite Verb থাকে; কোনো conjunction (যেমন and, but, so, that, which, if) থাকে না।</td>
+  <td><i>Internet is a computer-based networking system.</i></td>
+</tr>
+<tr>
+  <td><b>Complex Sentence</b><br>(জটিল বাক্য)</td>
+  <td>একটি Main Clause + এক বা একাধিক Subordinate Clause থাকে; who/which/that, if, when, though, because, so that, unless, as soon as ইত্যাদি conjunction-এর মাধ্যমে যুক্ত হয়।</td>
+  <td><i>A person who is hardworking can see the light of prosperity.</i></td>
+</tr>
+<tr>
+  <td><b>Compound Sentence</b><br>(যৌগিক বাক্য)</td>
+  <td>দুই বা ততোধিক স্বাধীন (Main) Clause থাকে, যারা and, but, or, so, therefore ইত্যাদি Coordinating Conjunction দিয়ে যুক্ত হয়।</td>
+  <td><i>A man has an internet connection and gets a link soon.</i></td>
+</tr>
+</table>
+
+<h3>অর্থ (Meaning) অনুযায়ী ৫ প্রকার</h3>
+<table>
+<tr><th style="width:20%">প্রকার</th><th style="width:38%">বৈশিষ্ট্য</th><th>উদাহরণ</th></tr>
+<tr><td><b>Assertive</b><br>(বিবৃতিমূলক)</td><td>সাধারণ বক্তব্য বা তথ্য প্রকাশ করে। ২ ভাগ:<br>• <b>Affirmative</b> (হ্যাঁ-বাচক)<br>• <b>Negative</b> (না-বাচক)</td><td><i>Water is a liquid substance.</i> (Affirmative)<br><i>We cannot pass a single day without water.</i> (Negative)</td></tr>
+<tr><td><b>Interrogative</b><br>(প্রশ্নবোধক)</td><td>প্রশ্ন করা হয়; শেষে প্রশ্নবোধক চিহ্ন (?) থাকে।</td><td><i>Who does not want to succeed in life?</i></td></tr>
+<tr><td><b>Imperative</b><br>(অনুজ্ঞাসূচক)</td><td>আদেশ, অনুরোধ, উপদেশ, পরামর্শ প্রকাশ করে।</td><td><i>Let us drink tube-well water.</i></td></tr>
+<tr><td><b>Optative</b><br>(প্রার্থনাসূচক)</td><td>ইচ্ছা, আশীর্বাদ, প্রার্থনা প্রকাশ করে। (এই খাতায় নেই, তবে জেনে রাখো)</td><td><i>May you live long.</i></td></tr>
+<tr><td><b>Exclamatory</b><br>(আবেগসূচক)</td><td>বিস্ময়/আবেগ প্রকাশ করে; সাধারণত <b>What / How</b> দিয়ে শুরু হয় এবং শেষে <b>!</b> থাকে।</td><td><i>What an amazing milestone it is in the modern world of communication!</i></td></tr>
+</table>
+
+<div class="note">💡 <b>Transformation কী?</b> — বাক্যটির অর্থ (meaning) অপরিবর্তিত রেখে শুধু তার গঠন বা প্রকার (structure/type) বদলানোই হলো Change Sentence / Transformation। যেমন: <i>It is a very important asset.</i> (Assertive) → <i>What an important asset it is!</i> (Exclamatory)।</div>
+
+<h2 id="p2">২. মাস্টার ফর্মুলা চার্ট (এক নজরে)</h2>
+<table>
+<tr><th style="width:34%">করণীয়</th><th>ফর্মুলা</th></tr>
+<tr><td>Affirmative Assertive → Interrogative</td><td>Auxiliary + <b>n’t</b> + Subject + বাকি অংশ + ? <i>(Everybody… → Who doesn’t…?)</i></td></tr>
+<tr><td>Negative Assertive → Interrogative</td><td>Negative শব্দ (no/nobody/never) তুলে → Auxiliary + Subject + বাকি অংশ + ? <i>(never → ever)</i></td></tr>
+<tr><td>Interrogative → Assertive</td><td><i>Who doesn’t…? → Everybody…; Who can…? → Nobody can…; Who is not…? → Everyone is…</i></td></tr>
+<tr><td>Assertive → Exclamatory</td><td><b>What a/an</b> + (adj) + noun + subject + verb + ! <i>অথবা</i> <b>How</b> + adj/adv + subject + verb + !</td></tr>
+<tr><td>Exclamatory → Assertive</td><td>Subject + verb + <b>a very</b> + adj + noun <i>(What a/an…)</i> / + <b>very</b> + adj <i>(How…)</i></td></tr>
+<tr><td>Superlative → Negative Positive</td><td><b>No other</b> + noun + as + positive degree + as + subject</td></tr>
+<tr><td>Positive (No other) → Superlative</td><td>Subject + is + <b>the + superlative</b> + noun</td></tr>
+<tr><td>Positive → Comparative</td><td>Subject + comparative degree + <b>than any other</b> + noun / <b>than anything</b></td></tr>
+<tr><td>Comparative → Positive (Negative)</td><td><b>Nothing/No other</b> + is + so/as + positive + as + subject</td></tr>
+<tr><td>Simple → Complex</td><td>Adjective/Participle → <b>who/which/that</b> clause; <b>to+verb → so that</b>; <b>by+gerund → if</b>; <b>in/during → when</b>; <b>though → despite</b>; <b>unless → without</b></td></tr>
+<tr><td>Complex → Simple</td><td>উপরের সবগুলোর উল্টো (clause → phrase)</td></tr>
+<tr><td>Simple → Compound</td><td>এক বাক্যকে ভেঙে দুই Clause করো, <b>and / but / so</b> দিয়ে যুক্ত করো</td></tr>
+<tr><td>Compound → Simple</td><td><b>and → participle (having/v-ing)</b>; <b>so → by + gerund</b>; <b>but → in spite of/despite</b></td></tr>
+<tr><td>Complex → Compound</td><td><b>though → but</b>; <b>as/because → and so</b>; <b>when → and then</b></td></tr>
+<tr><td>Compound → Complex</td><td><b>but → though</b>; <b>and so → as/because</b>; <b>and → who/which/that</b></td></tr>
+<tr><td>Affirmative → Negative</td><td>Opposite word + not; <b>only → nothing but</b>; <b>always → never + opposite</b>; <b>must → cannot but</b>; <b>as…as → not less…than</b></td></tr>
+<tr><td>Imperative (পরামর্শ)</td><td><b>We should + verb → Let us / Let’s + verb</b>; <b>Everybody should → Let everybody</b></td></tr>
+</table>
+
+<h2 id="p3">৩. বিস্তারিত নিয়ম ও উদাহরণ</h2>
+
+<!-- ============ SECTION A ============ -->
+<h3 id="secA">A. Assertive ↔ Interrogative (বিবৃতিমূলক ↔ প্রশ্নবোধক)</h3>
+
+<div class="rule">
+<h4>A1. Affirmative Assertive → Negative Interrogative (হ্যাঁ-বাচক → না-বাচক প্রশ্ন)</h4>
+<p>এটি সবচেয়ে বেশি ব্যবহৃত নিয়ম। <b>উত্তর হ্যাঁ হবে নাকি না</b> — এই ধারণা নিয়ে প্রশ্ন করো; অর্থাৎ affirmative বাক্যকে negative প্রশ্নে রূপান্তর করো।</p>
+<p class="formula">ফর্মুলা ১: Auxiliary (is/am/are/was/were/has/have/had/will/shall/can/may/must/should) + n’t + Subject + বাকি অংশ + ?</p>
+<div class="ex"><span class="s">[a-a]</span> <b>Internet is a computer-based networking system.</b> <span class="arrow">→</span> <b>Isn’t internet a computer-based networking system?</b></div>
+<div class="ex"><span class="s">[d-b]</span> They are the lovers of surface. <span class="arrow">→</span> Aren’t they the lovers of surface?</div>
+<div class="ex"><span class="s">[l-b]</span> People are fond of a journey by train. <span class="arrow">→</span> Aren’t people fond of a journey by train?</div>
+<div class="ex"><span class="s">[m-a]</span> Water is a liquid substance. <span class="arrow">→</span> Isn’t water a liquid substance?</div>
+<div class="ex"><span class="s">[l-g]</span> Train is one of the most comfortable vehicles. <span class="arrow">→</span> Isn’t train one of the most comfortable vehicles?</div>
+<div class="ex"><span class="s">[i-j]</span> Youth is called the seed time of life. <span class="arrow">→</span> Isn’t youth called the seed time of life?</div>
+<div class="ex"><span class="s">[q-e]</span> A simple man is one of the happiest man. <span class="arrow">→</span> Isn’t a simple man one of the happiest man?</div>
+<div class="ex"><span class="s">[j-d]</span> He can succeed in life. <span class="arrow">→</span> Can’t he succeed in life?</div>
+<div class="ex"><span class="s">[t-c]</span> She passed her time in reading and writing. <span class="arrow">→</span> Didn’t she pass her time in reading and writing?</div>
+<p class="formula">ফর্মুলা ২: Main verb থাকলে → Who/Do/Does/Did + n’t + Subject + verb + ? <i>(আরও সাধারণ: “Everybody…” হলে “Who doesn’t…?” বসে)</i></p>
+<div class="ex"><span class="s">[e-d]</span> People of all ages enjoy a moonlit night. <span class="arrow">→</span> Don’t people of all ages enjoy a moonlit night?</div>
+<div class="ex"><span class="s">[h-e]</span> Everybody knows this. <span class="arrow">→</span> Who doesn’t know this?</div>
+<div class="ex"><span class="s">[e-f]</span> Everybody likes a moonlit night. <span class="arrow">→</span> Who does not like a moonlit night?</div>
+<div class="ex"><span class="s">[s-e]</span> Everybody knows it as our national fruit. <span class="arrow">→</span> Who does not know it as our national fruit?</div>
+<div class="ex"><span class="s">[p-c]</span> Everybody is charmed with its beauty. <span class="arrow">→</span> Who is not charmed with its beauty?</div>
+<div class="ex"><span class="s">[h-h]</span> Everyone likes the Hilsa fish of the river. <span class="arrow">→</span> Who doesn’t like the Hilsa fish of the river?</div>
+</div>
+
+<div class="rule">
+<h4>A2. Negative Assertive → Affirmative Interrogative (না-বাচক → হ্যাঁ-বাচক প্রশ্ন)</h4>
+<p>Negative শব্দ (no/nobody/nothing/never/cannot) তুলে দিয়ে Positive প্রশ্ন বানাও। <b>never</b> থাকলে প্রশ্নে <b>ever</b> বসে।</p>
+<p class="formula">ফর্মুলা: Auxiliary + Subject + বাকি অংশ (positive) + ?</p>
+<div class="ex"><span class="s">[f-d]</span> Nobody respects him. <span class="arrow">→</span> Who respects him?</div>
+<div class="ex"><span class="s">[c-f]</span> Nobody wants his children to be terrorist in future. <span class="arrow">→</span> Who wants his children to be terrorist in future?</div>
+<div class="ex"><span class="s">[g-c]</span> We cannot pass a single day without water. <span class="arrow">→</span> Can we pass a single day without water?</div>
+<div class="ex"><span class="s">[r-d]</span> Copying in the exam cannot bring any benefit. <span class="arrow">→</span> Can copying in the exam bring any benefit?</div>
+<div class="ex"><span class="s">[o-b]</span> An examinee should not elaborate any answer unnecessarily. <span class="arrow">→</span> Should an examinee elaborate any answer unnecessarily?</div>
+<div class="ex"><span class="s">[k-d]</span> He never thought of his own happiness. <span class="arrow">→</span> Did he ever think of his own happiness?</div>
+<div class="ex"><span class="s">[t-h]</span> She never told a lie. <span class="arrow">→</span> Did she ever tell a lie?</div>
+<div class="ex"><span class="s">[k-j]</span> His kindness will never be forgotten. <span class="arrow">→</span> Will his kindness ever be forgotten?</div>
+<div class="ex"><span class="s">[n-i]</span> Their contribution will never be forgotten. <span class="arrow">→</span> Will their contribution ever be forgotten?</div>
+</div>
+
+<div class="rule">
+<h4>A3. Interrogative → Assertive (প্রশ্ন → বিবৃতি)</h4>
+<p>প্রশ্নের উত্তরকে সাধারণ বক্তব্য বানাও।</p>
+<p class="formula">ফর্মুলা: <b>Who doesn’t / Who does not + verb?</b> → <b>Everybody + verb</b> (affirmative)<br><b>Who can…?</b> → <b>Nobody can…</b> (negative)</p>
+<div class="ex"><span class="s">[b-a]</span> Who does not want to succeed in life? <span class="arrow">→</span> Everybody wants to succeed in life.</div>
+<div class="ex"><span class="s">[i-c]</span> Who doesn’t know it? <span class="arrow">→</span> Everybody knows it.</div>
+<div class="ex"><span class="s">[k-i]</span> Who does not know his kindness? <span class="arrow">→</span> Everybody knows his kindness.</div>
+<div class="ex"><span class="s">[p-d]</span> Who does not like the moon? <span class="arrow">→</span> Everybody likes the moon.</div>
+<div class="ex"><span class="s">[c-c]</span> Who is not now in the threat of violence? <span class="arrow">→</span> Everyone is now in the threat of violence.</div>
+<div class="ex"><span class="s">[m-j]</span> Who can live without water? <span class="arrow">→</span> Nobody can live without water.</div>
+<div class="ex"><span class="s">[g-i]</span> Does rainless winter bring good harvest? <span class="arrow">→</span> Rainless winter does not bring good harvest. <i>(হ্যাঁ-বাচক প্রশ্ন → না-বাচক বিবৃতি)</i></div>
+</div>
+
+<!-- ============ SECTION B ============ -->
+<h3 id="secB">B. Assertive ↔ Exclamatory (বিবৃতিমূলক ↔ আবেগসূচক)</h3>
+
+<div class="rule">
+<h4>B1. Assertive → Exclamatory</h4>
+<p>Assertive-এ <b>very / a very / great</b> থাকে। খেয়াল করো <b>noun আছে কি না</b>:</p>
+<p class="formula">ফর্মুলা ১ (noun আছে): Subject + verb + a very + adj + noun → <b>What a/an</b> + adj + noun + subject + verb + !</p>
+<div class="ex"><span class="s">[g-b]</span> It is a very important asset. <span class="arrow">→</span> What an important asset it is!</div>
+<div class="ex"><span class="s">[e-b]</span> It presents a very beautiful sight. <span class="arrow">→</span> What a beautiful sight it presents!</div>
+<div class="ex"><span class="s">[b-j]</span> An idle man leads a very miserable life. <span class="arrow">→</span> What a miserable life an idle man leads!</div>
+<div class="ex"><span class="s">[f-i]</span> A corrupted man leads a very unhappy life. <span class="arrow">→</span> What an unhappy life a corrupted man leads!</div>
+<div class="ex"><span class="s">[k-e]</span> He led a very simple life. <span class="arrow">→</span> What a simple life he led!</div>
+<div class="ex"><span class="s">[a-g]</span> It plays an effective role in the field of trade and commerce. <span class="arrow">→</span> What an effective role it plays in the field of trade and commerce!</div>
+<div class="ex"><span class="s">[c-a]</span> Terrorism is a devastating phenomenon of the modern world. <span class="arrow">→</span> What a devastating phenomenon of the modern world terrorism is!</div>
+<div class="ex"><span class="s">[q-a]</span> Simplicity is a great virtue. <span class="arrow">→</span> What a great virtue simplicity is!</div>
+<div class="ex"><span class="s">[r-b]</span> It is a very serious crime. <span class="arrow">→</span> What a serious crime it is!</div>
+<div class="ex"><span class="s">[h-b]</span> It is a very turbulent river. <span class="arrow">→</span> What a turbulent river it is!</div>
+<p class="formula">ফর্মুলা ২ (noun নেই / adjective-ই শেষ): Subject + verb + very + adj → <b>How</b> + adj + subject + verb + !</p>
+<div class="ex"><span class="s">[e-a]</span> A moonlit night is very charming. <span class="arrow">→</span> How charming a moonlit night is!</div>
+<div class="ex"><span class="s">[e-h]</span> The beauty of a moonlit night is very charming. <span class="arrow">→</span> How charming the beauty of a moonlit night is!</div>
+<div class="ex"><span class="s">[i-e]</span> To kill time is very harmful. <span class="arrow">→</span> How harmful to kill time is!</div>
+<div class="ex"><span class="s">[m-g]</span> Polluted water is very dangerous for our life. <span class="arrow">→</span> How dangerous polluted water is for our life!</div>
+<div class="ex"><span class="s">[l-j]</span> A train journey is very safe. <span class="arrow">→</span> How safe a train journey is!</div>
+<div class="ex"><span class="s">[s-b]</span> The fruit is very juicy. <span class="arrow">→</span> How juicy the fruit is!</div>
+<div class="ex"><span class="s">[t-f]</span> She was very attentive to her study. <span class="arrow">→</span> How attentive she was to her study!</div>
+<div class="ex"><span class="s">[j-i]</span> They are very concerned with the quantity of food. <span class="arrow">→</span> How concerned they are with the quantity of food!</div>
+<div class="ex"><span class="s">[p-b]</span> It is very charming to look at. <span class="arrow">→</span> How charming it is to look at!</div>
+</div>
+
+<div class="rule">
+<h4>B2. Exclamatory → Assertive</h4>
+<p>এবার উল্টো। <b>What a/an</b> → <b>a very</b>, আর <b>How</b> → <b>very</b>।</p>
+<p class="formula">ফর্মুলা: What a/an + adj + noun + subj + verb + ! → Subj + verb + a very + adj + noun<br>How + adj + subj + verb + ! → Subj + verb + very + adj</p>
+<div class="ex"><span class="s">[a-j]</span> What an amazing milestone it is in the modern world of communication! <span class="arrow">→</span> It is a very amazing milestone in the modern world of communication.</div>
+<div class="ex"><span class="s">[d-c]</span> How concerned they are at the outer show of things and beings! <span class="arrow">→</span> They are very concerned at the outer show of things and beings.</div>
+<div class="ex"><span class="s">[d-j]</span> How foolish we are believing in them! <span class="arrow">→</span> We are very foolish believing in them.</div>
+<div class="ex"><span class="s">[e-a]</span> How charming a moonlit night is! <span class="arrow">→</span> A moonlit night is very charming.</div>
+<div class="ex"><span class="s">[h-a]</span> How mighty the Padma River is! <span class="arrow">→</span> The Padma River is very mighty.</div>
+<div class="ex"><span class="s">[l-h]</span> How enjoyable a train journey is! <span class="arrow">→</span> A train journey is very enjoyable.</div>
+<div class="ex"><span class="s">[n-b]</span> How great their contribution is! <span class="arrow">→</span> Their contribution is very great.</div>
+<div class="ex"><span class="s">[o-h]</span> How irritated the examiners become to see such irrelevant answers! <span class="arrow">→</span> The examiners become very irritated to see such irrelevant answers.</div>
+<div class="ex"><span class="s">[p-h]</span> What an exciting scene the full moon presents! <span class="arrow">→</span> The full moon presents a very exciting scene.</div>
+<div class="ex"><span class="s">[s-j]</span> How beautiful jackfruits look in the tree! <span class="arrow">→</span> Jackfruits look very beautiful in the tree.</div>
+<div class="ex"><span class="s">[t-i]</span> What an intelligent girl she was! <span class="arrow">→</span> She was a very intelligent girl.</div>
+<div class="ex"><span class="s">[r-e]</span> What a shameful practice it is! <span class="arrow">→</span> It is a very shameful practice.</div>
+<div class="ex"><span class="s">[q-c]</span> What a quality it is! <span class="arrow">→</span> It is a great quality.</div>
+<div class="ex"><span class="s">[m-b]</span> How useful water is for our life! <span class="arrow">→</span> Water is very useful for our life.</div>
+<div class="ex"><span class="s">[g-g]</span> How severely crops are damaged by floods! <span class="arrow">→</span> Crops are damaged by floods very severely.</div>
+<div class="ex"><span class="s">[k-c]</span> How cordial he was to the poor! <span class="arrow">→</span> He was very cordial to the poor.</div>
+<div class="note">💡 মনে রাখো: Assertive ↔ Exclamatory-তে <b>very / a very ↔ How / What a/an</b> — এই দুটিই আসল চাবিকাঠি।</div>
+</div>
+
+<!-- ============ SECTION C ============ -->
+<h3 id="secC">C. Affirmative ↔ Negative (হ্যাঁ-বাচক ↔ না-বাচক)</h3>
+
+<div class="rule">
+<h4>C1. Opposite word (বিপরীত শব্দ)-এর মাধ্যমে</h4>
+<p>Negative বাক্যকে Affirmative করতে <b>not</b> সরিয়ে বিপরীত শব্দ বসাও; আর Affirmative-কে Negative করতে <b>not + বিপরীত শব্দ</b> বসাও।</p>
+<p class="formula">ফর্মুলা: verb + not + opposite word ↔ verb + word</p>
+<div class="ex"><span class="s">[k-b]</span> He did not marry. <span class="arrow">→</span> He was unmarried.</div>
+<div class="ex"><span class="s">[l-c]</span> It is not unpleasant. <span class="arrow">→</span> It is pleasant.</div>
+<div class="ex"><span class="s">[c-b]</span> At present, it is not easy to fight against it. <span class="arrow">→</span> At present, it is difficult to fight against it.</div>
+<div class="ex"><span class="s">[m-e]</span> Surface water is not safe for drinking. <span class="arrow">→</span> Surface water is unsafe for drinking.</div>
+<div class="ex"><span class="s">[o-a]</span> Strategy is not a trivial thing in the examination. <span class="arrow">→</span> Strategy is an important thing in the examination.</div>
+<div class="ex"><span class="s">[o-g]</span> A student should not write irrelevant answers. <span class="arrow">→</span> A student should write relevant answers.</div>
+<div class="ex"><span class="s">[d-d]</span> They do not bother about intrinsic value. <span class="arrow">→</span> They bother about extrinsic value.</div>
+<div class="ex"><span class="s">[h-f]</span> The river is not used for a single purpose. <span class="arrow">→</span> The river is used for various purposes.</div>
+<div class="ex"><span class="s">[s-c]</span> It does not taste sour. <span class="arrow">→</span> It tastes sweet.</div>
+<div class="ex"><span class="s">[s-d]</span> It contains high calories. <span class="arrow">→</span> It does not contain low calories.</div>
+<div class="ex"><span class="s">[o-d]</span> Initially the questions may seem difficult. <span class="arrow">→</span> Initially, the questions may not seem easy.</div>
+<div class="ex"><span class="s">[e-j]</span> In fact, a moonlit night is very pleasant. <span class="arrow">→</span> In fact, a moonlit night is not unpleasant at all.</div>
+<div class="ex"><span class="s">[n-a]</span> We are grateful to the freedom fighters. <span class="arrow">→</span> We are not ungrateful to the freedom fighters.</div>
+<div class="ex"><span class="s">[r-j]</span> The government is sincere in removing this crime. <span class="arrow">→</span> The government is not insincere in removing this crime.</div>
+<div class="ex"><span class="s">[t-d]</span> Her parents liked her very much. <span class="arrow">→</span> Her parents did not dislike her at all.</div>
+<div class="ex"><span class="s">[f-c]</span> People hate a corrupted person. <span class="arrow">→</span> People do not love a corrupted person.</div>
+</div>
+
+<div class="rule">
+<h4>C2. only ↔ nothing but (কেবলমাত্র ↔ কিছুই না, বরং)</h4>
+<p class="formula">ফর্মুলা: only + noun ↔ nothing but + noun</p>
+<div class="ex"><span class="s">[p-f]</span> Only the moon shines at night. <span class="arrow">→</span> Nothing but the moon shines at night.</div>
+<div class="ex"><span class="s">[i-f]</span> Our life is only a sum-total of hours, days and years. <span class="arrow">→</span> Our life is nothing but a sum-total of hours, days and years.</div>
+<div class="ex"><span class="s">[r-a]</span> Copying in the exam is nothing but a social crime. <span class="arrow">→</span> Copying in the exam is only a social crime.</div>
+</div>
+
+<div class="rule">
+<h4>C3. always ↔ never + opposite</h4>
+<p class="formula">ফর্মুলা: always + word ↔ never + opposite word</p>
+<div class="ex"><span class="s">[l-a]</span> A journey by train is always enjoyable. <span class="arrow">→</span> A journey by train is never boring.</div>
+<div class="ex"><span class="s">[i-i]</span> We should always use our time properly. <span class="arrow">→</span> We should never misuse our time.</div>
+</div>
+
+<div class="rule">
+<h4>C4. must ↔ cannot but</h4>
+<p>“অবশ্যই করতে হবে” → negative-এ “না করে পারা যায় না”।</p>
+<p class="formula">ফর্মুলা: must + verb ↔ cannot but + verb</p>
+<div class="ex"><span class="s">[j-f]</span> Everybody must take care of his health all the time. <span class="arrow">→</span> Everybody cannot but take care of his health all the time.</div>
+<div class="ex"><span class="s">[j-e]</span> So, everybody cannot but be conscious of his health. <span class="arrow">→</span> So, everybody must be conscious of his health.</div>
+</div>
+
+<div class="rule">
+<h4>C5. as…as ↔ not less…than</h4>
+<p class="formula">ফর্মুলা: as + adj + as ↔ not less + adj + than</p>
+<div class="ex"><span class="s">[n-h]</span> Their courage was as powerful as their weapons. <span class="arrow">→</span> Their courage was not less powerful than their weapons.</div>
+<div class="ex"><span class="s">[b-h]</span> Women should work as much as men. <span class="arrow">→</span> Women should not work less than men.</div>
+</div>
+
+<div class="rule">
+<h4>C6. Everybody/Everyone/We all ↔ Nobody/None + না-বাচক কাঠামো</h4>
+<p>“Everybody + verb” ↔ “There is nobody but + verb” / “There is nobody who does not + verb” / “Without… nobody…”.</p>
+<div class="ex"><span class="s">[q-b]</span> Everybody appreciates this quality. <span class="arrow">→</span> There is nobody but appreciates this quality. / There is nobody who does not appreciate this quality.</div>
+<div class="ex"><span class="s">[f-h]</span> Everybody avoids a corrupted man. <span class="arrow">→</span> There is nobody but avoids a corrupt person. / There is nobody who does not avoid a corrupt person.</div>
+<div class="ex"><span class="s">[t-e]</span> There was nobody but praised her. <span class="arrow">→</span> Everybody praised her. <i>(উল্টো দিক)</i></div>
+<div class="ex"><span class="s">[c-j]</span> We all should avoid the killers of mankind. <span class="arrow">→</span> None of us should mix with the killers of mankind.</div>
+<div class="ex"><span class="s">[b-b]</span> Being industrious, everyone can prosper in life. <span class="arrow">→</span> Without being industrious, nobody can prosper in life.</div>
+<div class="ex"><span class="s">[o-j]</span> By following the process, every student can achieve a good result in an examination. <span class="arrow">→</span> Without following the process, no student can achieve a good result in an examination.</div>
+</div>
+
+<!-- ============ SECTION D ============ -->
+<h3 id="secD">D. Degree of Comparison (Positive ↔ Comparative ↔ Superlative)</h3>
+
+<div class="rule">
+<h4>D1. Superlative ↔ “No other…as…as” (Negative Positive)</h4>
+<p>বাক্যে <b>the most / the best / the worst / the greatest</b> থাকলে negative positive-তে <b>No other…as…as</b> বসে। উল্টো দিকেও কাজ করে।</p>
+<p class="formula">ফর্মুলা: Subject + verb + the + superlative + noun ↔ No other + noun + verb + as/so + positive + as + Subject</p>
+<div class="ex"><span class="s">[f-a]</span> Corruption is the worst evil. <span class="arrow">→</span> No other evil is as bad as corruption.</div>
+<div class="ex"><span class="s">[a-h]</span> E-commerce has become the most popular topic to the customers. <span class="arrow">→</span> No other topic has become as popular as e-commerce to the customers.</div>
+<div class="ex"><span class="s">[n-e]</span> A freedom fighter is the greatest son of the soil. <span class="arrow">→</span> No other son of the soil is as great as a freedom fighter.</div>
+<div class="ex"><span class="s">[p-e]</span> The moon is the most beautiful thing. <span class="arrow">→</span> No other thing is as beautiful as the moon.</div>
+<div class="ex"><span class="s">[g-a]</span> No other element in nature is as useful as water. <span class="arrow">→</span> Water is the most useful element in nature. <i>(উল্টো)</i></div>
+<div class="ex"><span class="s">[c-e]</span> No other problem of the modern world is so corrosive as it. <span class="arrow">→</span> It is the most corrosive problem of the modern world.</div>
+<div class="ex"><span class="s">[f-f]</span> None is as hated as a corrupted person. <span class="arrow">→</span> A corrupted person is the most hated one.</div>
+<div class="ex"><span class="s">[m-i]</span> No other thing is as valuable for our lives as pure drinking water. <span class="arrow">→</span> Pure drinking water is the most valuable thing for our lives.</div>
+</div>
+
+<div class="rule">
+<h4>D2. Positive ↔ Comparative</h4>
+<p class="formula">ফর্মুলা: No other/Nothing + as + positive + as → Subject + comparative + than any other + noun / than anything<br>উল্টো: comparative + than any other → No other + as + positive + as</p>
+<div class="ex"><span class="s">[q-h]</span> No other person among us is as happy as a simple man. <span class="arrow">→</span> A simple man is happier than any other person among us.</div>
+<div class="ex"><span class="s">[r-i]</span> Nothing is as hateful as copying in the exam. <span class="arrow">→</span> Copying in the exam is more hateful than anything.</div>
+<div class="ex"><span class="s">[s-h]</span> It is not as costly as mango. <span class="arrow">→</span> It is cheaper than mango. / It is less costly than mango.</div>
+<div class="ex"><span class="s">[p-i]</span> The moon is not as big as the earth. <span class="arrow">→</span> The moon is smaller than the earth.</div>
+<div class="ex"><span class="s">[c-d]</span> Terrorism is more disastrous than anything. <span class="arrow">→</span> Nothing is so disastrous as terrorism. <i>(উল্টো)</i></div>
+<div class="ex"><span class="s">[j-b]</span> A healthy poor man is happier than a sick moneyed man. <span class="arrow">→</span> A sick moneyed man is not as happy as a healthy poor man. <i>(নেগেটিভ-এ)</i></div>
+</div>
+
+<div class="rule">
+<h4>D3. one of the + superlative (সেরাদের একজন)</h4>
+<p>“one of the + superlative + plural noun” দিয়ে শুরু হলে অন্য নিয়ম প্রযোজ্য।</p>
+<div class="ex"><span class="s">[l-g]</span> Train is one of the most comfortable vehicles. <span class="arrow">→</span> Isn’t train one of the most comfortable vehicles? <i>(Interrogative)</i></div>
+<div class="ex"><span class="s">[q-e]</span> A simple man is one of the happiest man. <span class="arrow">→</span> Isn’t a simple man one of the happiest man?</div>
+<div class="ex"><span class="s">[s-a]</span> Jackfruit is one of the largest fruits of Bangladesh. <span class="arrow">→</span> It is Jackfruit which is one of the largest fruits of Bangladesh. <i>(Complex)</i></div>
+</div>
+
+<!-- ============ SECTION E ============ -->
+<h3 id="secE">E. Simple ↔ Complex (সরল ↔ জটিল)</h3>
+
+<div class="rule">
+<h4>E1. who / which / that clause (Relative Clause) ব্যবহার</h4>
+<p>Simple-এর কোনো Adjective/Participle-কে Complex-এ <b>who/which/that</b> যুক্ত clause-এ রূপান্তর করো (এবং উল্টোটাও)।</p>
+<div class="ex"><span class="s">[a-b]</span> It is a speedy transmitting system of information. <span class="arrow">→</span> It is a speedy system which/that transmits information.</div>
+<div class="ex"><span class="s">[d-a]</span> People in general are fond of glittering things. <span class="arrow">→</span> People in general are fond of things that glitter.</div>
+<div class="ex"><span class="s">[b-d]</span> The idle always lag behind. <span class="arrow">→</span> The people who are idle always lag behind.</div>
+<div class="ex"><span class="s">[b-g]</span> A person who is hardworking can see the light of prosperity. <span class="arrow">→</span> A hardworking person can see the light of prosperity. <i>(উল্টো)</i></div>
+<div class="ex"><span class="s">[f-b]</span> A corrupted person can do anything against morality. <span class="arrow">→</span> A person who is corrupted can do anything against morality.</div>
+<div class="ex"><span class="s">[k-f]</span> He always helped the needy. <span class="arrow">→</span> He always helped those who were needy.</div>
+<div class="ex"><span class="s">[i-d]</span> The lazy suffer miserably in the long run. <span class="arrow">→</span> Those who are lazy suffer miserably in the long run.</div>
+<div class="ex"><span class="s">[q-g]</span> A simple man leads a very carefree life. <span class="arrow">→</span> A man who is simple leads a very carefree life.</div>
+<div class="ex"><span class="s">[q-j]</span> So, we all should lead a simple life. <span class="arrow">→</span> So, we all should lead a life which is simple.</div>
+<div class="ex"><span class="s">[r-c]</span> A student who copies in the exam only deceives himself. <span class="arrow">→</span> A student copying in the exam only deceives himself. <i>(উল্টো)</i></div>
+<div class="ex"><span class="s">[j-h]</span> The people who are poor cannot afford to take a balanced diet. <span class="arrow">→</span> Poor people cannot afford to take a balanced diet.</div>
+<div class="ex"><span class="s">[d-h]</span> Similarly, there are some people acting like the wise. <span class="arrow">→</span> Similarly, there are some people who act like the wise.</div>
+<div class="ex"><span class="s">[q-d]</span> This is the virtue which one should practice. <span class="arrow">→</span> One should practice this virtue. <i>(উল্টো)</i></div>
+<div class="ex"><span class="s">[m-d]</span> There are many sources from which we get water. <span class="arrow">→</span> We get water from many sources.</div>
+<div class="ex"><span class="s">[k-g]</span> He contributed much money for education to educate the poor students. <span class="arrow">→</span> He contributed much money for education because he wanted to educate the poor students. / …to educate the students who were poor.</div>
+</div>
+
+<div class="rule">
+<h4>E2. to + verb ↔ so that + clause (উদ্দেশ্য বোঝালে)</h4>
+<p class="formula">ফর্মুলা: to + verb (Simple) ↔ so that + subject + can/could + verb (Complex)</p>
+<div class="ex"><span class="s">[b-e]</span> We must work hard so that we can earn money. <span class="arrow">→</span> We must work hard to earn money.</div>
+<div class="ex"><span class="s">[i-b]</span> A man has to make a proper use of time so that he can shine in life. <span class="arrow">→</span> A man has to make a proper use of time to shine in life.</div>
+<div class="ex"><span class="s">[m-c]</span> We drink water to satisfy our thirst. <span class="arrow">→</span> We drink water so that we can satisfy our thirst.</div>
+<div class="ex"><span class="s">[e-e]</span> Little boys and girls make merriment to enjoy themselves. <span class="arrow">→</span> Little boys and girls make merriment so that they can enjoy themselves.</div>
+<div class="ex"><span class="s">[p-j]</span> We should go out at night to enjoy a moonlit night. <span class="arrow">→</span> We should go out at night so that we can enjoy a moonlit night.</div>
+<div class="ex"><span class="s">[t-j]</span> She worked hard to shine in life. <span class="arrow">→</span> She worked hard so that she could shine in life.</div>
+<div class="ex"><span class="s">[o-e]</span> A student should try to answer all the questions to do good in the exam. <span class="arrow">→</span> A student should try to answer all the questions so that he can do good in the exam.</div>
+<div class="ex"><span class="s">[n-j]</span> The government has taken some steps so that they can improve their condition. <span class="arrow">→</span> The government has taken some steps to improve their condition. <i>(উল্টো)</i></div>
+<div class="ex"><span class="s">[o-i]</span> The examinee should not do it so that he/she can save his/her valuable time. <span class="arrow">→</span> The examinee should not do it to save his/her valuable time.</div>
+</div>
+
+<div class="rule">
+<h4>E3. by + gerund ↔ if / when + clause (শর্ত/উপায় বোঝালে)</h4>
+<p class="formula">ফর্মুলা: if/when + subject + verb (Complex) ↔ by + verb-ing (Simple)</p>
+<div class="ex"><span class="s">[a-f]</span> If a student uses the internet, he can visit all the renowned libraries of the world without going there. <span class="arrow">→</span> By using the internet, a student can visit all the renowned libraries of the world without going there.</div>
+<div class="ex"><span class="s">[c-h]</span> By applying the law properly, we can get rid of it. <span class="arrow">→</span> If the govt. applies the law properly, we can get rid of it. <i>(উল্টো)</i></div>
+<div class="ex"><span class="s">[r-f]</span> By resisting this malady, we can strengthen our education. <span class="arrow">→</span> If we resist this malady, we can strengthen our education.</div>
+<div class="ex"><span class="s">[j-g]</span> We can improve our health by taking regular physical exercise and a balanced diet. <span class="arrow">→</span> We can improve our health if we take regular physical exercise and a balanced diet.</div>
+<div class="ex"><span class="s">[o-f]</span> If a student answers all the questions correctly, he will get good marks. <span class="arrow">→</span> By answering all the questions correctly, a student will get good marks.</div>
+<div class="ex"><span class="s">[g-j]</span> We can grow more crops if we can make the best use of rain. <span class="arrow">→</span> By making the best use of rain, we can grow more crops.</div>
+<div class="ex"><span class="s">[m-h]</span> If we throw wastage and dirts into water, we make it polluted. <span class="arrow">→</span> By throwing wastage and dirt into water, we make it polluted.</div>
+<div class="ex"><span class="s">[l-d]</span> When a man makes a journey by train, he can enjoy natural scenery. <span class="arrow">→</span> By making a journey by train, a man can enjoy natural scenery.</div>
+<div class="ex"><span class="s">[o-c]</span> When a student gets the question paper, he should read it attentively. <span class="arrow">→</span> After getting the question paper, a student should read it attentively.</div>
+</div>
+
+<div class="rule">
+<h4>E4. when + clause ↔ in / during + noun (সময় বোঝালে)</h4>
+<p class="formula">ফর্মুলা: when + subject + verb ↔ in/during + noun / preposition + gerund</p>
+<div class="ex"><span class="s">[g-e]</span> We have rain during the monsoon. <span class="arrow">→</span> We have rain when it is the monsoon.</div>
+<div class="ex"><span class="s">[h-c]</span> When it is winter, the river remains calm and tranquil. <span class="arrow">→</span> In/During winter, the river remains calm and tranquil.</div>
+<div class="ex"><span class="s">[s-g]</span> It is mainly found in the month of Jaistha. <span class="arrow">→</span> It is the month of Jaistha when it is mainly found. <i>(উল্টো)</i></div>
+<div class="ex"><span class="s">[t-g]</span> She also helped her mother in her free time. <span class="arrow">→</span> She also helped her mother when she had free time.</div>
+<div class="ex"><span class="s">[i-h]</span> We can shape our mind easily when we are young. <span class="arrow">→</span> In youth, we can shape our mind easily.</div>
+<div class="ex"><span class="s">[s-f]</span> When it is summer, this fruit is very available. <span class="arrow">→</span> In summer, this fruit is very available.</div>
+</div>
+
+<div class="rule">
+<h4>E5. unless + clause ↔ without + gerund</h4>
+<p class="formula">ফর্মুলা: unless + subject + verb ↔ without + verb-ing</p>
+<div class="ex"><span class="s">[e-i]</span> Unless one enjoys the beauty of a moonlit night, one cannot explain it properly. <span class="arrow">→</span> Without enjoying the beauty of a moonlit night, one cannot explain it properly.</div>
+</div>
+
+<div class="rule">
+<h4>E6. though + clause ↔ despite / in spite of + gerund</h4>
+<p class="formula">ফর্মুলা: though + subject + verb ↔ despite/in spite of + verb-ing</p>
+<div class="ex"><span class="s">[t-b]</span> Though she was a nice little girl, she was not an ordinary child. <span class="arrow">→</span> Despite being a nice little girl, she was not an ordinary child.</div>
+<div class="ex"><span class="s">[c-g]</span> Though there is law to punish the terrorists, it is not properly applied. <span class="arrow">→</span> The law to punish the terrorists is not properly applied.</div>
+</div>
+
+<div class="rule">
+<h4>E7. Noun Clause-এর খেলা</h4>
+<p>Complex-এর subordinate clause-টিকে Noun/Phrase-এ নামিয়ে এনে Simple করো (বা উল্টো)।</p>
+<div class="ex"><span class="s">[i-a]</span> I am sure that man is the maker of his own fortune. <span class="arrow">→</span> I am not doubtful that man is the maker of his own fortune. <i>(Negative করা হয়েছে)</i></div>
+<div class="ex"><span class="s">[f-g]</span> We hope that Bangladesh will be free from this evil. <span class="arrow">→</span> Hopefully, Bangladesh will be free from this evil. / We hope Bangladesh to be free from this evil.</div>
+</div>
+
+<div class="rule">
+<h4>E8. “It is/was…that/which/for which/through which…” (জোর দিয়ে বলা)</h4>
+<p>বাক্যের কোনো অংশের উপর জোর দিতে এই <b>Cleft Sentence</b> কাঠামো ব্যবহৃত হয়।</p>
+<p class="formula">ফর্মুলা: It is/was + জোর দেওয়া অংশ + that/which/who/for which/through which + বাকি অংশ</p>
+<div class="ex"><span class="s">[j-a]</span> Health is wealth. <span class="arrow">→</span> It is health which is wealth.</div>
+<div class="ex"><span class="s">[i-g]</span> Youth is the most valuable season of life. <span class="arrow">→</span> It is youth which is the most valuable season of life.</div>
+<div class="ex"><span class="s">[l-i]</span> The British govt. introduced train in this sub-continent. <span class="arrow">→</span> It was the British govt. that introduced train in this sub-continent.</div>
+<div class="ex"><span class="s">[n-f]</span> We got our independence for their sacrifice. <span class="arrow">→</span> It is their sacrifice for which we got our independence.</div>
+<div class="ex"><span class="s">[g-f]</span> It is heavy rainfall that often causes flood. <span class="arrow">→</span> Heavy rainfall often causes flood. <i>(উল্টো)</i></div>
+<div class="ex"><span class="s">[p-a]</span> It is the moon which is the only sub-planet of the earth. <span class="arrow">→</span> The moon is the only sub-planet of the earth.</div>
+<div class="ex"><span class="s">[s-a]</span> It is Jackfruit which is one of the largest fruits of Bangladesh. <span class="arrow">→</span> Jackfruit is one of the largest fruits of Bangladesh.</div>
+<div class="ex"><span class="s">[a-e]</span> Many educational institutions are greatly benefited through the use of internet. <span class="arrow">→</span> It is the use of internet through which many educational institutions are greatly benefited. / Many educational institutions are greatly benefited as they use internet.</div>
+</div>
+
+<div class="rule">
+<h4>E9. with a view to + gerund ↔ in order that + clause</h4>
+<p class="formula">ফর্মুলা: with a view to + verb-ing ↔ in order that + subject + can/could + verb</p>
+<div class="ex"><span class="s">[n-d]</span> The National Memorial has been built with a view to paying tribute to their memories. <span class="arrow">→</span> The National Memorial has been built in order that we can pay tribute to their memories.</div>
+</div>
+
+<div class="rule">
+<h4>E10. as soon as ↔ no sooner…than</h4>
+<p class="formula">ফর্মুলা: As soon as + subject + verb, … ↔ No sooner + auxiliary + subject + past participle + than + …</p>
+<div class="ex"><span class="s">[d-i]</span> As soon as their real identity gets revealed, people leave them. <span class="arrow">→</span> No sooner has their real identity got revealed than people leave them.</div>
+<div class="note">💡 <b>No sooner…than</b> ব্যবহার করলে auxiliary-কে subject-এর আগে আনতে হয় (inversion) এবং পরবর্তী অংশ <b>than</b> দিয়ে শুরু হয়।</div>
+</div>
+
+<!-- ============ SECTION F ============ -->
+<h3 id="secF">F. Simple ↔ Compound (সরল ↔ যৌগিক)</h3>
+
+<div class="rule">
+<h4>F1. and + clause ↔ participle (having / verb-ing)</h4>
+<p>Compound-এর দুটি clause-এর একটি অংশকে participle-এ রূপান্তর করে Simple বানাও (বা উল্টো)।</p>
+<div class="ex"><span class="s">[a-d]</span> A man has an internet connection and gets a link soon. <span class="arrow">→</span> A man having an internet connection gets a link soon.</div>
+<div class="ex"><span class="s">[d-g]</span> They fade soon and lose their beauty. <span class="arrow">→</span> Fading soon, they lose their beauty.</div>
+<div class="ex"><span class="s">[t-a]</span> Once upon a time there was a little girl named Tarin. <span class="arrow">→</span> Once upon a time there was a little girl and her name was Tarin. <i>(উল্টো: নাম → and clause)</i></div>
+</div>
+
+<div class="rule">
+<h4>F2. to + verb ↔ and + verb</h4>
+<div class="ex"><span class="s">[n-g]</span> They fought very bravely to snatch the red sun of independence. <span class="arrow">→</span> They fought very bravely and snatched the red sun of independence.</div>
+<div class="ex"><span class="s">[s-i]</span> We should eat the fruit to ensure nutrition. <span class="arrow">→</span> We should eat the fruit and ensure nutrition.</div>
+</div>
+
+<div class="rule">
+<h4>F3. by + gerund ↔ and so / and thus</h4>
+<p class="formula">ফর্মুলা: By + verb-ing, subject + verb ↔ subject + verb and so/thus + verb</p>
+<div class="ex"><span class="s">[b-f]</span> By working hard, we can improve our lot. <span class="arrow">→</span> We work hard and thus improve our lot.</div>
+<div class="ex"><span class="s">[c-i]</span> We have to create social awareness to fight against corruption. <span class="arrow">→</span> We have to create social awareness and thus we can fight against corruption. / We want to fight against corruption and so we have to create social awareness.</div>
+<div class="ex"><span class="s">[r-h]</span> By moderating our exam system, we can stop copying easily. <span class="arrow">→</span> Let us moderate our exam system and we can thus stop copying easily.</div>
+</div>
+
+<div class="rule">
+<h4>F4. Adjective ↔ and + clause</h4>
+<div class="ex"><span class="s">[d-e]</span> Gold is a precious metal. <span class="arrow">→</span> Gold is a metal and it is precious.</div>
+<div class="ex"><span class="s">[d-f]</span> But there are some other metals looking like gold. <span class="arrow">→</span> But there are some other metals and they look like gold.</div>
+</div>
+
+<div class="rule">
+<h4>F5. Prepositional phrase ↔ and + clause</h4>
+<div class="ex"><span class="s">[p-g]</span> Poets have composed many poems about the beauty of it. <span class="arrow">→</span> Poets have composed many poems and it is about the beauty of it.</div>
+<div class="ex"><span class="s">[r-g]</span> We all should come forward to stop it and save our students. <span class="arrow">→</span> We all should come forward to stop it for saving our students. <i>(and → for + gerund)</i></div>
+<div class="ex"><span class="s">[h-d]</span> But during the rainy season, the river assumes a terrible shape. <span class="arrow">→</span> It is the rainy season and the river assumes a terrible shape.</div>
+</div>
+
+<!-- ============ SECTION G ============ -->
+<h3 id="secG">G. Complex ↔ Compound (জটিল ↔ যৌগিক)</h3>
+
+<div class="rule">
+<h4>G1. though/although + clause ↔ but</h4>
+<p>Complex-এর <b>Though</b> বাদ দিয়ে দুটি clause-এর মাঝে <b>but</b> বসাও (বা উল্টো)।</p>
+<p class="formula">ফর্মুলা: Though + clause₁, clause₂ ↔ clause₁ but clause₂</p>
+<div class="ex"><span class="s">[e-g]</span> Though the moon gives us light, it does not have the light of its own. <span class="arrow">→</span> The moon gives us light but it does not have the light of its own.</div>
+<div class="ex"><span class="s">[f-e]</span> Though we have strict laws, we are still affected by this evil. <span class="arrow">→</span> We have strict laws but we are still affected by this evil.</div>
+<div class="ex"><span class="s">[h-i]</span> The river destroys the houses of men but it is still very useful to us. <span class="arrow">→</span> Though the river destroys the houses of men, it is very useful to us. <i>(উল্টো)</i></div>
+<div class="ex"><span class="s">[j-c]</span> Though a healthy man is an asset to his family, an unhealthy man is a liability. <span class="arrow">→</span> A healthy man is an asset to his family but an unhealthy man is a liability.</div>
+<div class="ex"><span class="s">[k-h]</span> Though he had a vast wealth, he didn’t spend for his own. <span class="arrow">→</span> He had a vast wealth but he didn’t spend for his own.</div>
+</div>
+
+<div class="rule">
+<h4>G2. as / because + clause ↔ and so</h4>
+<p class="formula">ফর্মুলা: As + clause₁, clause₂ ↔ clause₁ and so clause₂</p>
+<div class="ex"><span class="s">[l-e]</span> People like it as it is cheap. <span class="arrow">→</span> It is cheap and so people like it.</div>
+<div class="ex"><span class="s">[l-f]</span> There are class distinction in a train and people can buy tickets of various classes. <span class="arrow">→</span> As there are class distinction in a train, people can buy tickets of various classes. <i>(উল্টো)</i></div>
+<div class="ex"><span class="s">[h-g]</span> As our farmers use its water for irrigation purpose, they can grow plenty of crops. <span class="arrow">→</span> Our farmers use its water for irrigation purpose and so they can grow plenty of crops.</div>
+</div>
+
+<div class="rule">
+<h4>G3. that-clause ↔ and</h4>
+<div class="ex"><span class="s">[b-i]</span> We should remember that industry is the key to success. <span class="arrow">→</span> Industry is the key to success and we should remember it.</div>
+<div class="ex"><span class="s">[j-j]</span> Everybody should know it that malnutrition causes weakness. <span class="arrow">→</span> Malnutrition causes weakness and everybody should know it.</div>
+</div>
+
+<div class="rule">
+<h4>G4. Relative clause (that/which) ↔ and</h4>
+<div class="ex"><span class="s">[g-d]</span> Its main source is the rain that creates streams, lakes and rivers. <span class="arrow">→</span> Its main source is the rain and it creates streams, lakes and rivers.</div>
+</div>
+
+<!-- ============ SECTION H ============ -->
+<h3 id="secH">H. Imperative Sentence (অনুজ্ঞাসূচক বাক্য)</h3>
+
+<div class="rule">
+<h4>H1. We should + verb ↔ Let us / Let’s + verb (পরামর্শ)</h4>
+<p class="formula">ফর্মুলা: We should + verb ↔ Let us/Let’s + verb</p>
+<div class="ex"><span class="s">[m-f]</span> We should drink tube-well water. <span class="arrow">→</span> Let us drink tube-well water.</div>
+<div class="ex"><span class="s">[h-j]</span> So, we should save this useful river. <span class="arrow">→</span> So, let’s save this useful river.</div>
+<div class="ex"><span class="s">[f-j]</span> Let us all work together to make Bangladesh a corruption free country. <span class="arrow">→</span> We should work together to make Bangladesh a corruption free country. <i>(উল্টো)</i></div>
+</div>
+
+<div class="rule">
+<h4>H2. Everybody should + verb ↔ Let everybody + verb</h4>
+<div class="ex"><span class="s">[q-i]</span> Everybody should like simplicity. <span class="arrow">→</span> Let everybody like simplicity.</div>
+</div>
+
+<div class="rule">
+<h4>H3. You should never + verb ↔ Never + verb (নিষেধ)</h4>
+<div class="ex"><span class="s">[n-c]</span> You should never disrespect or forget our martyrs. <span class="arrow">→</span> Never disrespect or forget our martyrs.</div>
+</div>
+
+<!-- ============ SECTION I ============ -->
+<h3 id="secI">I. বিশেষ গঠন (Special Structures)</h3>
+
+<div class="rule">
+<h4>I1. not only…but also ↔ both…and</h4>
+<p class="formula">ফর্মুলা: not only + X + but also + Y ↔ both + X + and + Y</p>
+<div class="ex"><span class="s">[a-c]</span> Its functions are not only smooth but also rapid. <span class="arrow">→</span> Its functions are both smooth and rapid.</div>
+<div class="ex"><span class="s">[e-c]</span> It dazzles our eyes and soothes our heart. <span class="arrow">→</span> It not only dazzles our eyes but also soothes our heart. <i>(উল্টো)</i></div>
+<div class="ex"><span class="s">[g-h]</span> Our winter is dry and rainless. <span class="arrow">→</span> Our winter is not only dry but also rainless.</div>
+</div>
+
+<div class="rule">
+<h4>I2. Nobody but / There is nobody who…not ↔ Everybody</h4>
+<p>দ্বৈত নেতিবাচক (double negative) কাঠামোকে affirmative-এ রূপান্তর করো (বা উল্টো)। বিস্তারিত: <a href="#secC">নিয়ম C6</a>-এ।</p>
+<div class="ex"><span class="s">[t-e]</span> There was nobody but praised her. <span class="arrow">→</span> Everybody praised her.</div>
+<div class="ex"><span class="s">[q-b]</span> Everybody appreciates this quality. <span class="arrow">→</span> There is nobody but appreciates this quality. / There is nobody who does not appreciate this quality.</div>
+</div>
+
+<div class="rule">
+<h4>I3. No sooner…than (সাথে সাথেই / মাত্র…)</h4>
+<p>“As soon as” বাক্যটিকে নেতিবাচক অর্থের <b>No sooner…than</b> দিয়ে রূপান্তর করো। বিস্তারিত: <a href="#secE">নিয়ম E10</a>-এ।</p>
+<div class="ex"><span class="s">[d-i]</span> As soon as their real identity gets revealed, people leave them. <span class="arrow">→</span> No sooner has their real identity got revealed than people leave them.</div>
+</div>
+
+<div class="rule">
+<h4>I4. “It is…that” জাতীয় বাক্যকে Simple করা (Cleft → Simple)</h4>
+<p>“It is/was + noun + that/which…” শুরু হলে সেটিকে স্বাভাবিক Simple বাক্যে রূপান্তর করো। বিস্তারিত: <a href="#secE">নিয়ম E8</a>-এ।</p>
+<div class="ex"><span class="s">[g-f]</span> It is heavy rainfall that often causes flood. <span class="arrow">→</span> Heavy rainfall often causes flood.</div>
+<div class="ex"><span class="s">[p-a]</span> It is the moon which is the only sub-planet of the earth. <span class="arrow">→</span> The moon is the only sub-planet of the earth.</div>
+</div>
+
+<h2 id="p4">৪. সেটভিত্তিক নিয়ম-ম্যাপ (Set a–t)</h2>
+<p>নিচের টেবিলগুলোতে তোমার খাতার <b>প্রতিটি সেন্টেন্সে কোন নিয়ম</b> প্রয়োগ করা হয়েছে, এক নজরে দেখানো হলো। নিয়ম-কোডগুলো: <b>A1–A3</b> (Assertive↔Interrogative), <b>B1–B2</b> (Assertive↔Exclamatory), <b>C1–C6</b> (Affirmative↔Negative), <b>D1–D3</b> (Degree), <b>E1–E10</b> (Simple↔Complex), <b>F1–F5</b> (Simple↔Compound), <b>G1–G4</b> (Complex↔Compound), <b>H1–H3</b> (Imperative), <b>I1–I4</b> (বিশেষ গঠন)।</p>
+
+<h3>Set (a) — Internet</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>Internet is a computer-based networking system.</td><td>Interrogative</td><td><b>A1</b> — Isn’t…?</td></tr>
+<tr><td>(b)</td><td>It is a speedy transmitting system of information.</td><td>Complex</td><td><b>E1</b> — which/that transmits</td></tr>
+<tr><td>(c)</td><td>Its functions are not only smooth but also rapid.</td><td>Affirmative</td><td><b>I1</b> — both…and</td></tr>
+<tr><td>(d)</td><td>A man has an internet connection and gets a link soon.</td><td>Simple</td><td><b>F1</b> — having…</td></tr>
+<tr><td>(e)</td><td>Many educational institutions are greatly benefited through the use of internet.</td><td>Complex</td><td><b>E8</b> — It is the use of internet through which…</td></tr>
+<tr><td>(f)</td><td>If a student uses the internet, he can visit…</td><td>Simple</td><td><b>E3</b> — By using…</td></tr>
+<tr><td>(g)</td><td>It plays an effective role in the field of trade and commerce.</td><td>Exclamatory</td><td><b>B1</b> — What an effective role…!</td></tr>
+<tr><td>(h)</td><td>E-commerce has become the most popular topic to the customers.</td><td>Negative</td><td><b>D1</b> — No other topic…as popular as</td></tr>
+<tr><td>(i)</td><td>It helps the customers to buy anything easily without going to market.</td><td>Compound</td><td><b>F5</b> — …and for this, they need not go</td></tr>
+<tr><td>(j)</td><td>What an amazing milestone it is…!</td><td>Assertive</td><td><b>B2</b> — It is a very amazing milestone…</td></tr>
+</table>
+
+<h3>Set (b) — Success / Industry</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>Who does not want to succeed in life?</td><td>Assertive</td><td><b>A3</b> — Everybody wants…</td></tr>
+<tr><td>(b)</td><td>Being industrious, everyone can prosper in life.</td><td>Negative</td><td><b>C6</b> — Without being industrious, nobody…</td></tr>
+<tr><td>(c)</td><td>It is not an easy thing.</td><td>Affirmative</td><td><b>C1</b> — It is a difficult thing</td></tr>
+<tr><td>(d)</td><td>The idle always lag behind.</td><td>Complex</td><td><b>E1</b> — The people who are idle…</td></tr>
+<tr><td>(e)</td><td>We must work hard so that we can earn money.</td><td>Simple</td><td><b>E2</b> — …to earn money</td></tr>
+<tr><td>(f)</td><td>By working hard, we can improve our lot.</td><td>Compound</td><td><b>F3</b> — We work hard and thus…</td></tr>
+<tr><td>(g)</td><td>A person who is hardworking can see…</td><td>Simple</td><td><b>E1</b> — A hardworking person…</td></tr>
+<tr><td>(h)</td><td>Women should work as much as men.</td><td>Negative</td><td><b>C5</b> — should not work less than men</td></tr>
+<tr><td>(i)</td><td>We should remember that industry is the key to success.</td><td>Compound</td><td><b>G3</b> — Industry is…and we should remember it</td></tr>
+<tr><td>(j)</td><td>An idle man leads a very miserable life.</td><td>Exclamatory</td><td><b>B1</b> — What a miserable life…!</td></tr>
+</table>
+
+<h3>Set (c) — Terrorism</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>Terrorism is a devastating phenomenon…</td><td>Exclamatory</td><td><b>B1</b> — What a devastating phenomenon…!</td></tr>
+<tr><td>(b)</td><td>At present, it is not easy to fight against it.</td><td>Affirmative</td><td><b>C1</b> — it is difficult…</td></tr>
+<tr><td>(c)</td><td>Who is not now in the threat of violence?</td><td>Assertive</td><td><b>A3</b> — Everyone is now…</td></tr>
+<tr><td>(d)</td><td>Terrorism is more disastrous than anything.</td><td>Negative</td><td><b>D2</b> — Nothing is so disastrous as…</td></tr>
+<tr><td>(e)</td><td>No other problem…is so corrosive as it.</td><td>Affirmative</td><td><b>D1</b> — the most corrosive…</td></tr>
+<tr><td>(f)</td><td>Nobody wants his children to be terrorist…</td><td>Interrogative</td><td><b>A2</b> — Who wants…?</td></tr>
+<tr><td>(g)</td><td>Though there is law to punish…, it is not properly applied.</td><td>Simple</td><td><b>E6</b> — The law to punish…is not properly applied</td></tr>
+<tr><td>(h)</td><td>By applying the law properly, we can get rid of it.</td><td>Complex</td><td><b>E3</b> — If the govt. applies…</td></tr>
+<tr><td>(i)</td><td>We have to create social awareness to fight…</td><td>Compound</td><td><b>F3</b> — …and thus we can fight…</td></tr>
+<tr><td>(j)</td><td>We all should avoid the killers of mankind.</td><td>Negative</td><td><b>C6</b> — None of us should mix with…</td></tr>
+</table>
+
+<h3>Set (d) — Glittering things</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>People in general are fond of glittering things.</td><td>Complex</td><td><b>E1</b> — things that glitter</td></tr>
+<tr><td>(b)</td><td>They are the lovers of surface.</td><td>Interrogative</td><td><b>A1</b> — Aren’t they…?</td></tr>
+<tr><td>(c)</td><td>How concerned they are at the outer show…!</td><td>Assertive</td><td><b>B2</b> — They are very concerned…</td></tr>
+<tr><td>(d)</td><td>They do not bother about intrinsic value.</td><td>Affirmative</td><td><b>C1</b> — They bother about extrinsic value</td></tr>
+<tr><td>(e)</td><td>Gold is a precious metal.</td><td>Compound</td><td><b>F4</b> — a metal and it is precious</td></tr>
+<tr><td>(f)</td><td>But there are some other metals looking like gold.</td><td>Compound</td><td><b>F4</b> — metals and they look like gold</td></tr>
+<tr><td>(g)</td><td>They fade soon and lose their beauty.</td><td>Simple</td><td><b>F1</b> — Fading soon, they lose…</td></tr>
+<tr><td>(h)</td><td>Similarly, there are some people acting like the wise.</td><td>Complex</td><td><b>E1</b> — who act like the wise</td></tr>
+<tr><td>(i)</td><td>As soon as their real identity gets revealed, people leave them.</td><td>Negative</td><td><b>E10/I3</b> — No sooner has…than…</td></tr>
+<tr><td>(j)</td><td>We are very foolish believing in them.</td><td>Exclamatory</td><td><b>B1</b> — How foolish we are…!</td></tr>
+</table>
+
+<h3>Set (e) — Moonlit night</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>How charming a moonlit night is!</td><td>Assertive</td><td><b>B2</b> — A moonlit night is very charming</td></tr>
+<tr><td>(b)</td><td>It presents a very beautiful sight.</td><td>Exclamatory</td><td><b>B1</b> — What a beautiful sight it presents!</td></tr>
+<tr><td>(c)</td><td>It dazzles our eyes and soothes our heart.</td><td>Negative</td><td><b>I1</b> — not only…but also</td></tr>
+<tr><td>(d)</td><td>People of all ages enjoy a moonlit night.</td><td>Interrogative</td><td><b>A1</b> — Don’t people…enjoy…?</td></tr>
+<tr><td>(e)</td><td>Little boys and girls make merriment to enjoy themselves.</td><td>Complex</td><td><b>E2</b> — so that they can enjoy…</td></tr>
+<tr><td>(f)</td><td>Everybody likes a moonlit night.</td><td>Interrogative</td><td><b>A1</b> — Who does not like…?</td></tr>
+<tr><td>(g)</td><td>Though the moon gives us light, it does not have light of its own.</td><td>Compound</td><td><b>G1</b> — …but it does not have…</td></tr>
+<tr><td>(h)</td><td>The beauty of a moonlit night is very charming.</td><td>Exclamatory</td><td><b>B1</b> — How charming the beauty…is!</td></tr>
+<tr><td>(i)</td><td>Unless one enjoys the beauty…, one cannot explain it properly.</td><td>Simple</td><td><b>E5</b> — Without enjoying…</td></tr>
+<tr><td>(j)</td><td>In fact, a moonlit night is very pleasant.</td><td>Negative</td><td><b>C1</b> — is not unpleasant at all</td></tr>
+</table>
+
+<h3>Set (f) — Corruption</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>Corruption is the worst evil.</td><td>Negative</td><td><b>D1</b> — No other evil is as bad as…</td></tr>
+<tr><td>(b)</td><td>A corrupted person can do anything against morality.</td><td>Complex</td><td><b>E1</b> — A person who is corrupted…</td></tr>
+<tr><td>(c)</td><td>People hate a corrupted person.</td><td>Negative</td><td><b>C1</b> — do not love…</td></tr>
+<tr><td>(d)</td><td>Nobody respects him.</td><td>Interrogative</td><td><b>A2</b> — Who respects him?</td></tr>
+<tr><td>(e)</td><td>Though we have strict laws, we are still affected…</td><td>Compound</td><td><b>G1</b> — We have strict laws but…</td></tr>
+<tr><td>(f)</td><td>None is as hated as a corrupted person.</td><td>Affirmative</td><td><b>D1</b> — the most hated one</td></tr>
+<tr><td>(g)</td><td>We hope that Bangladesh will be free from this evil.</td><td>Simple</td><td><b>E7</b> — Hopefully, Bangladesh will be free…</td></tr>
+<tr><td>(h)</td><td>Everybody avoids a corrupted man.</td><td>Negative</td><td><b>C6</b> — There is nobody but avoids…</td></tr>
+<tr><td>(i)</td><td>A corrupted man leads a very unhappy life.</td><td>Exclamatory</td><td><b>B1</b> — What an unhappy life…!</td></tr>
+<tr><td>(j)</td><td>Let us all work together to make…</td><td>Assertive</td><td><b>H1</b> — We should work together…</td></tr>
+</table>
+
+<h3>Set (g) — Water</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>No other element in nature is as useful as water.</td><td>Affirmative</td><td><b>D1</b> — Water is the most useful element</td></tr>
+<tr><td>(b)</td><td>It is a very important asset.</td><td>Exclamatory</td><td><b>B1</b> — What an important asset it is!</td></tr>
+<tr><td>(c)</td><td>We cannot pass a single day without water.</td><td>Interrogative</td><td><b>A2</b> — Can we pass…?</td></tr>
+<tr><td>(d)</td><td>Its main source is the rain that creates streams…</td><td>Compound</td><td><b>G4</b> — the rain and it creates…</td></tr>
+<tr><td>(e)</td><td>We have rain during the monsoon.</td><td>Complex</td><td><b>E4</b> — when it is the monsoon</td></tr>
+<tr><td>(f)</td><td>It is heavy rainfall that often causes flood.</td><td>Simple</td><td><b>E8/I4</b> — Heavy rainfall often causes flood</td></tr>
+<tr><td>(g)</td><td>How severely crops are damaged by floods!</td><td>Assertive</td><td><b>B2</b> — …very severely</td></tr>
+<tr><td>(h)</td><td>Our winter is dry and rainless.</td><td>Negative</td><td><b>I1</b> — not only dry but also rainless</td></tr>
+<tr><td>(i)</td><td>Does rainless winter bring good harvest?</td><td>Assertive</td><td><b>A3</b> — Rainless winter does not bring…</td></tr>
+<tr><td>(j)</td><td>We can grow more crops if we can make the best use of rain.</td><td>Simple</td><td><b>E3</b> — By making the best use of rain…</td></tr>
+</table>
+
+<h3>Set (h) — Padma River</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>How mighty the Padma River is!</td><td>Assertive</td><td><b>B2</b> — The Padma River is very mighty</td></tr>
+<tr><td>(b)</td><td>It is a very turbulent river.</td><td>Exclamatory</td><td><b>B1</b> — What a turbulent river it is!</td></tr>
+<tr><td>(c)</td><td>When it is winter, the river remains calm and tranquil.</td><td>Simple</td><td><b>E4</b> — In/During winter…</td></tr>
+<tr><td>(d)</td><td>But during the rainy season, the river assumes a terrible shape.</td><td>Compound</td><td><b>F5</b> — It is the rainy season and…</td></tr>
+<tr><td>(e)</td><td>Everybody knows this.</td><td>Interrogative</td><td><b>A1</b> — Who doesn’t know this?</td></tr>
+<tr><td>(f)</td><td>The river is not used for a single purpose.</td><td>Affirmative</td><td><b>C1</b> — used for various purposes</td></tr>
+<tr><td>(g)</td><td>As our farmers use its water for irrigation…, they can grow plenty of crops.</td><td>Compound</td><td><b>G2</b> — …and so they can grow…</td></tr>
+<tr><td>(h)</td><td>Everyone likes the Hilsa fish of the river.</td><td>Negative</td><td><b>A1</b> — Who doesn’t like…?</td></tr>
+<tr><td>(i)</td><td>The river destroys the houses of men but it is still very useful to us.</td><td>Complex</td><td><b>G1</b> — Though the river destroys…</td></tr>
+<tr><td>(j)</td><td>So, we should save this useful river.</td><td>Imperative</td><td><b>H1</b> — So, let’s save…</td></tr>
+</table>
+
+<h3>Set (i) — Time / Youth</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>I am sure that man is the maker of his own fortune.</td><td>Negative</td><td><b>E7</b> — I am not doubtful that…</td></tr>
+<tr><td>(b)</td><td>A man has to make a proper use of time so that he can shine in life.</td><td>Simple</td><td><b>E2</b> — …to shine in life</td></tr>
+<tr><td>(c)</td><td>Who doesn’t know it?</td><td>Assertive</td><td><b>A3</b> — Everybody knows it</td></tr>
+<tr><td>(d)</td><td>The lazy suffer miserably in the long run.</td><td>Complex</td><td><b>E1</b> — Those who are lazy…</td></tr>
+<tr><td>(e)</td><td>To kill time is very harmful.</td><td>Exclamatory</td><td><b>B1</b> — How harmful to kill time is!</td></tr>
+<tr><td>(f)</td><td>Our life is only a sum-total of hours…</td><td>Negative</td><td><b>C2</b> — nothing but a sum-total</td></tr>
+<tr><td>(g)</td><td>Youth is the most valuable season of life.</td><td>Complex</td><td><b>E8</b> — It is youth which…</td></tr>
+<tr><td>(h)</td><td>We can shape our mind easily when we are young.</td><td>Simple</td><td><b>E4</b> — In youth…</td></tr>
+<tr><td>(i)</td><td>We should always use our time properly.</td><td>Negative</td><td><b>C3</b> — never misuse our time</td></tr>
+<tr><td>(j)</td><td>Youth is called the seed time of life.</td><td>Interrogative</td><td><b>A1</b> — Isn’t youth called…?</td></tr>
+</table>
+
+<h3>Set (j) — Health</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>Health is wealth.</td><td>Complex</td><td><b>E8</b> — It is health which is wealth</td></tr>
+<tr><td>(b)</td><td>A healthy poor man is happier than a sick moneyed man.</td><td>Negative</td><td><b>D2</b> — A sick moneyed man is not as happy as…</td></tr>
+<tr><td>(c)</td><td>Though a healthy man is an asset…, an unhealthy man is a liability.</td><td>Compound</td><td><b>G1</b> — …but an unhealthy man…</td></tr>
+<tr><td>(d)</td><td>He can succeed in life.</td><td>Interrogative</td><td><b>A1</b> — Can’t he succeed…?</td></tr>
+<tr><td>(e)</td><td>So, everybody cannot but be conscious of his health.</td><td>Affirmative</td><td><b>C4</b> — everybody must be conscious…</td></tr>
+<tr><td>(f)</td><td>Everybody must take care of his health all the time.</td><td>Negative</td><td><b>C4</b> — cannot but take care…</td></tr>
+<tr><td>(g)</td><td>We can improve our health by taking regular physical exercise…</td><td>Complex</td><td><b>E3</b> — if we take regular…</td></tr>
+<tr><td>(h)</td><td>The people who are poor cannot afford to take a balanced diet.</td><td>Simple</td><td><b>E1</b> — Poor people cannot afford…</td></tr>
+<tr><td>(i)</td><td>They are very concerned with the quantity of food.</td><td>Exclamatory</td><td><b>B1</b> — How concerned they are…!</td></tr>
+<tr><td>(j)</td><td>Everybody should know it that malnutrition causes weakness.</td><td>Compound</td><td><b>G3</b> — Malnutrition causes weakness and…</td></tr>
+</table>
+
+<h3>Set (k) — Haji Mohammad Mohsin</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>Haji Mohammad Mohsin was a kind man.</td><td>Negative</td><td><b>C1</b> — wasn’t an unkind man</td></tr>
+<tr><td>(b)</td><td>He did not marry.</td><td>Affirmative</td><td><b>C1</b> — He was unmarried</td></tr>
+<tr><td>(c)</td><td>How cordial he was to the poor!</td><td>Assertive</td><td><b>B2</b> — He was very cordial…</td></tr>
+<tr><td>(d)</td><td>He never thought of his own happiness.</td><td>Interrogative</td><td><b>A2</b> — Did he ever think…?</td></tr>
+<tr><td>(e)</td><td>He led a very simple life.</td><td>Exclamatory</td><td><b>B1</b> — What a simple life he led!</td></tr>
+<tr><td>(f)</td><td>He always helped the needy.</td><td>Complex</td><td><b>E1</b> — those who were needy</td></tr>
+<tr><td>(g)</td><td>He contributed much money for education to educate the poor students.</td><td>Complex</td><td><b>E1/E2</b> — because he wanted… / students who were poor</td></tr>
+<tr><td>(h)</td><td>Though he had a vast wealth, he didn’t spend for his own.</td><td>Compound</td><td><b>G1</b> — He had a vast wealth but…</td></tr>
+<tr><td>(i)</td><td>Who does not know his kindness?</td><td>Assertive</td><td><b>A3</b> — Everybody knows his kindness</td></tr>
+<tr><td>(j)</td><td>His kindness will never be forgotten.</td><td>Interrogative</td><td><b>A2</b> — Will his kindness ever be forgotten?</td></tr>
+</table>
+
+<h3>Set (l) — Journey by train</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>A journey by train is always enjoyable.</td><td>Negative</td><td><b>C3</b> — is never boring</td></tr>
+<tr><td>(b)</td><td>People are fond of a journey by train.</td><td>Interrogative</td><td><b>A1</b> — Aren’t people fond…?</td></tr>
+<tr><td>(c)</td><td>It is not unpleasant.</td><td>Affirmative</td><td><b>C1</b> — It is pleasant</td></tr>
+<tr><td>(d)</td><td>When a man makes a journey by train, he can enjoy natural scenery.</td><td>Simple</td><td><b>E3</b> — By making a journey…</td></tr>
+<tr><td>(e)</td><td>People like it as it is cheap.</td><td>Compound</td><td><b>G2</b> — It is cheap and so people like it</td></tr>
+<tr><td>(f)</td><td>There are class distinction in a train and people can buy tickets…</td><td>Complex</td><td><b>G2</b> — As there are class distinction…</td></tr>
+<tr><td>(g)</td><td>Train is one of the most comfortable vehicles.</td><td>Interrogative</td><td><b>A1/D3</b> — Isn’t train one of…?</td></tr>
+<tr><td>(h)</td><td>How enjoyable a train journey is!</td><td>Assertive</td><td><b>B2</b> — A train journey is very enjoyable</td></tr>
+<tr><td>(i)</td><td>The British govt. introduced train in this sub-continent.</td><td>Complex</td><td><b>E8</b> — It was the British govt. that…</td></tr>
+<tr><td>(j)</td><td>A train journey is very safe.</td><td>Exclamatory</td><td><b>B1</b> — How safe a train journey is!</td></tr>
+</table>
+
+<h3>Set (m) — Water again</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>Water is a liquid substance.</td><td>Interrogative</td><td><b>A1</b> — Isn’t water…?</td></tr>
+<tr><td>(b)</td><td>How useful water is for our life!</td><td>Assertive</td><td><b>B2</b> — Water is very useful…</td></tr>
+<tr><td>(c)</td><td>We drink water to satisfy our thirst.</td><td>Complex</td><td><b>E2</b> — so that we can satisfy…</td></tr>
+<tr><td>(d)</td><td>There are many sources from which we get water.</td><td>Simple</td><td><b>E1</b> — We get water from many sources</td></tr>
+<tr><td>(e)</td><td>Surface water is not safe for drinking.</td><td>Affirmative</td><td><b>C1</b> — is unsafe for drinking</td></tr>
+<tr><td>(f)</td><td>We should drink tube-well water.</td><td>Imperative</td><td><b>H1</b> — Let us drink…</td></tr>
+<tr><td>(g)</td><td>Polluted water is very dangerous for our life.</td><td>Exclamatory</td><td><b>B1</b> — How dangerous…!</td></tr>
+<tr><td>(h)</td><td>If we throw wastage and dirts into water, we make it polluted.</td><td>Simple</td><td><b>E3</b> — By throwing…</td></tr>
+<tr><td>(i)</td><td>No other thing is as valuable for our lives as pure drinking water.</td><td>Affirmative</td><td><b>D1</b> — the most valuable thing…</td></tr>
+<tr><td>(j)</td><td>Who can live without water?</td><td>Negative</td><td><b>A3</b> — Nobody can live without water</td></tr>
+</table>
+
+<h3>Set (n) — Freedom fighters</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>We are grateful to the freedom fighters.</td><td>Negative</td><td><b>C1</b> — are not ungrateful…</td></tr>
+<tr><td>(b)</td><td>How great their contribution is!</td><td>Assertive</td><td><b>B2</b> — Their contribution is very great</td></tr>
+<tr><td>(c)</td><td>You should never disrespect or forget our martyrs.</td><td>Imperative</td><td><b>H3</b> — Never disrespect…</td></tr>
+<tr><td>(d)</td><td>The National Memorial has been built with a view to paying tribute…</td><td>Complex</td><td><b>E9</b> — in order that we can pay…</td></tr>
+<tr><td>(e)</td><td>A freedom fighter is the greatest son of the soil.</td><td>Negative</td><td><b>D1</b> — No other son of the soil is as great as…</td></tr>
+<tr><td>(f)</td><td>We got our independence for their sacrifice.</td><td>Complex</td><td><b>E8</b> — It is their sacrifice for which…</td></tr>
+<tr><td>(g)</td><td>They fought very bravely to snatch the red sun of independence.</td><td>Compound</td><td><b>F2</b> — …and snatched…</td></tr>
+<tr><td>(h)</td><td>Their courage was not less powerful than their weapons.</td><td>Affirmative</td><td><b>C5</b> — was as powerful as…</td></tr>
+<tr><td>(i)</td><td>Their contribution will never be forgotten.</td><td>Interrogative</td><td><b>A2</b> — Will their contribution ever be forgotten?</td></tr>
+<tr><td>(j)</td><td>The government has taken some steps so that they can improve their condition.</td><td>Simple</td><td><b>E2</b> — …to improve their condition</td></tr>
+</table>
+
+<h3>Set (o) — Examination strategy</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>Strategy is not a trivial thing in the examination.</td><td>Affirmative</td><td><b>C1</b> — is an important thing</td></tr>
+<tr><td>(b)</td><td>An examinee should not elaborate any answer unnecessarily.</td><td>Interrogative</td><td><b>A2</b> — Should an examinee elaborate…?</td></tr>
+<tr><td>(c)</td><td>When a student gets the question paper, he should read it attentively.</td><td>Simple</td><td><b>E3</b> — After getting the question paper…</td></tr>
+<tr><td>(d)</td><td>Initially the questions may seem difficult.</td><td>Negative</td><td><b>C1</b> — may not seem easy</td></tr>
+<tr><td>(e)</td><td>A student should try to answer all the questions to do good in the exam.</td><td>Complex</td><td><b>E2</b> — so that he can do good…</td></tr>
+<tr><td>(f)</td><td>If a student answers all the questions correctly, he will get good marks.</td><td>Simple</td><td><b>E3</b> — By answering…</td></tr>
+<tr><td>(g)</td><td>A student should not write irrelevant answers.</td><td>Affirmative</td><td><b>C1</b> — should write relevant answers</td></tr>
+<tr><td>(h)</td><td>How irritated the examiners become…!</td><td>Assertive</td><td><b>B2</b> — The examiners become very irritated…</td></tr>
+<tr><td>(i)</td><td>The examinee should not do it so that he/she can save his/her valuable time…</td><td>Simple</td><td><b>E2</b> — …to save his/her valuable time</td></tr>
+<tr><td>(j)</td><td>By following the process, every student can achieve a good result…</td><td>Negative</td><td><b>C6</b> — Without following…, no student can…</td></tr>
+</table>
+
+<h3>Set (p) — The moon</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>It is the moon which is the only sub-planet of the earth.</td><td>Simple</td><td><b>E8/I4</b> — The moon is the only sub-planet…</td></tr>
+<tr><td>(b)</td><td>It is very charming to look at.</td><td>Exclamatory</td><td><b>B1</b> — How charming it is to look at!</td></tr>
+<tr><td>(c)</td><td>Everybody is charmed with its beauty.</td><td>Interrogative</td><td><b>A1</b> — Who is not charmed…?</td></tr>
+<tr><td>(d)</td><td>Who does not like the moon?</td><td>Assertive</td><td><b>A3</b> — Everybody likes the moon</td></tr>
+<tr><td>(e)</td><td>The moon is the most beautiful thing.</td><td>Negative</td><td><b>D1</b> — No other thing is as beautiful as…</td></tr>
+<tr><td>(f)</td><td>Only the moon shines at night.</td><td>Negative</td><td><b>C2</b> — Nothing but the moon shines…</td></tr>
+<tr><td>(g)</td><td>Poets have composed many poems about the beauty of it.</td><td>Compound</td><td><b>F5</b> — …and it is about the beauty of it</td></tr>
+<tr><td>(h)</td><td>What an exciting scene the full moon presents!</td><td>Assertive</td><td><b>B2</b> — The full moon presents a very exciting scene</td></tr>
+<tr><td>(i)</td><td>The moon is not as big as the earth.</td><td>Affirmative</td><td><b>D2</b> — The moon is smaller than the earth</td></tr>
+<tr><td>(j)</td><td>We should go out at night to enjoy a moonlit night.</td><td>Complex</td><td><b>E2</b> — so that we can enjoy…</td></tr>
+</table>
+
+<h3>Set (q) — Simplicity</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>Simplicity is a great virtue.</td><td>Exclamatory</td><td><b>B1</b> — What a great virtue…!</td></tr>
+<tr><td>(b)</td><td>Everybody appreciates this quality.</td><td>Negative</td><td><b>C6</b> — There is nobody but appreciates…</td></tr>
+<tr><td>(c)</td><td>What a quality it is!</td><td>Assertive</td><td><b>B2</b> — It is a great quality</td></tr>
+<tr><td>(d)</td><td>This is the virtue which one should practice.</td><td>Simple</td><td><b>E1</b> — One should practice this virtue</td></tr>
+<tr><td>(e)</td><td>A simple man is one of the happiest man.</td><td>Interrogative</td><td><b>A1/D3</b> — Isn’t a simple man one of…?</td></tr>
+<tr><td>(f)</td><td>By practising simplicity one can earn people’s favour.</td><td>Compound</td><td><b>F3</b> — …and thus can earn…</td></tr>
+<tr><td>(g)</td><td>A simple man leads a very carefree life.</td><td>Complex</td><td><b>E1</b> — A man who is simple…</td></tr>
+<tr><td>(h)</td><td>No other person among us is as happy as a simple man.</td><td>Affirmative</td><td><b>D2</b> — is happier than any other person…</td></tr>
+<tr><td>(i)</td><td>Everybody should like simplicity.</td><td>Imperative</td><td><b>H2</b> — Let everybody like simplicity</td></tr>
+<tr><td>(j)</td><td>So, we all should lead a simple life.</td><td>Complex</td><td><b>E1</b> — a life which is simple</td></tr>
+</table>
+
+<h3>Set (r) — Copying in the exam</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>Copying in the exam is nothing but a social crime.</td><td>Affirmative</td><td><b>C2</b> — is only a social crime</td></tr>
+<tr><td>(b)</td><td>It is a very serious crime.</td><td>Exclamatory</td><td><b>B1</b> — What a serious crime it is!</td></tr>
+<tr><td>(c)</td><td>A student who copies in the exam only deceives himself.</td><td>Simple</td><td><b>E1</b> — A student copying…</td></tr>
+<tr><td>(d)</td><td>Copying in the exam cannot bring any benefit.</td><td>Interrogative</td><td><b>A2</b> — Can copying…bring any benefit?</td></tr>
+<tr><td>(e)</td><td>What a shameful practice it is!</td><td>Assertive</td><td><b>B2</b> — It is a very shameful practice</td></tr>
+<tr><td>(f)</td><td>By resisting this malady, we can strengthen our education.</td><td>Complex</td><td><b>E3</b> — If we resist…</td></tr>
+<tr><td>(g)</td><td>We all should come forward to stop it and save our students.</td><td>Simple</td><td><b>F5</b> — …for saving our students</td></tr>
+<tr><td>(h)</td><td>By moderating our exam system, we can stop copying easily.</td><td>Compound</td><td><b>F3</b> — Let us moderate…and we can thus…</td></tr>
+<tr><td>(i)</td><td>Nothing is as hateful as copying in the exam.</td><td>Affirmative</td><td><b>D2</b> — is more hateful than anything</td></tr>
+<tr><td>(j)</td><td>The government is sincere in removing this crime.</td><td>Negative</td><td><b>C1</b> — is not insincere…</td></tr>
+</table>
+
+<h3>Set (s) — Jackfruit</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>Jackfruit is one of the largest fruits of Bangladesh.</td><td>Complex</td><td><b>E8/D3</b> — It is Jackfruit which…</td></tr>
+<tr><td>(b)</td><td>The fruit is very juicy.</td><td>Exclamatory</td><td><b>B1</b> — How juicy the fruit is!</td></tr>
+<tr><td>(c)</td><td>It does not taste sour.</td><td>Affirmative</td><td><b>C1</b> — It tastes sweet</td></tr>
+<tr><td>(d)</td><td>It contains high calories.</td><td>Negative</td><td><b>C1</b> — does not contain low calories</td></tr>
+<tr><td>(e)</td><td>Everybody knows it as our national fruit.</td><td>Interrogative</td><td><b>A1</b> — Who does not know…?</td></tr>
+<tr><td>(f)</td><td>When it is summer, this fruit is very available.</td><td>Simple</td><td><b>E4</b> — In summer…</td></tr>
+<tr><td>(g)</td><td>It is mainly found in the month of Jaistha.</td><td>Complex</td><td><b>E4</b> — It is the month of Jaistha when…</td></tr>
+<tr><td>(h)</td><td>It is not as costly as mango.</td><td>Affirmative</td><td><b>D2</b> — is cheaper/less costly than mango</td></tr>
+<tr><td>(i)</td><td>We should eat the fruit to ensure nutrition.</td><td>Compound</td><td><b>F2</b> — …and ensure nutrition</td></tr>
+<tr><td>(j)</td><td>How beautiful jackfruits look in the tree!</td><td>Assertive</td><td><b>B2</b> — Jackfruits look very beautiful…</td></tr>
+</table>
+
+<h3>Set (t) — Tarin</h3>
+<table>
+<tr><th style="width:6%">নং</th><th style="width:44%">সেন্টেন্স (সংক্ষেপে)</th><th style="width:20%">নির্দেশ</th><th>প্রযোজ্য নিয়ম</th></tr>
+<tr><td>(a)</td><td>Once upon a time there was a little girl named Tarin.</td><td>Compound</td><td><b>F1</b> — …and her name was Tarin</td></tr>
+<tr><td>(b)</td><td>Though she was a nice little girl, she was not an ordinary child.</td><td>Simple</td><td><b>E6</b> — Despite being…</td></tr>
+<tr><td>(c)</td><td>She passed her time in reading and writing.</td><td>Interrogative</td><td><b>A1</b> — Didn’t she pass…?</td></tr>
+<tr><td>(d)</td><td>Her parents liked her very much.</td><td>Negative</td><td><b>C1</b> — did not dislike her at all</td></tr>
+<tr><td>(e)</td><td>There was nobody but praised her.</td><td>Affirmative</td><td><b>C6/I2</b> — Everybody praised her</td></tr>
+<tr><td>(f)</td><td>She was very attentive to her study.</td><td>Exclamatory</td><td><b>B1</b> — How attentive she was…!</td></tr>
+<tr><td>(g)</td><td>She also helped her mother in her free time.</td><td>Complex</td><td><b>E4</b> — when she had free time</td></tr>
+<tr><td>(h)</td><td>She never told a lie.</td><td>Interrogative</td><td><b>A2</b> — Did she ever tell a lie?</td></tr>
+<tr><td>(i)</td><td>What an intelligent girl she was!</td><td>Assertive</td><td><b>B2</b> — She was a very intelligent girl</td></tr>
+<tr><td>(j)</td><td>She worked hard to shine in life.</td><td>Complex</td><td><b>E2</b> — so that she could shine…</td></tr>
+</table>
+
+<div class="note">💡 <b>পরীক্ষায় ভুল এড়াতে:</b> (১) অর্থ পরিবর্তন হয়নি সেটা নিশ্চিত হও; (২) Interrogative-এর শেষে <b>?</b>, Exclamatory-এর শেষে <b>!</b> দিতে ভুলো না; (৩) No sooner…than-এ auxiliary-এর inversion, আর Though→but, as→and so, unless→without — এই জোড়াগুলো মুখস্থ রাখো; (৪) Superlative-কে “No other…as…as”-এ রূপান্তর করার সময় noun-টা ঠিক রাখো (যেমন worst evil → as bad as corruption)।</div>
+
+<footer>
+  প্রস্তুতকৃত: Change Sentence-এর গ্রামার রুল (নবম-দশম শ্রেণি) — আলীকদম আইডিয়াল স্কুল অ্যান্ড কলেজ-এর প্রশ্ন অনুযায়ী | ইংরেজি ২য় পত্র
+</footer>
+
+</div>
+</body>
+</html>

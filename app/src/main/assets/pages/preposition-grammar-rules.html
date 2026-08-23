@@ -1,0 +1,1635 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preposition Rules | Appropriate Prepositions — ক্লাস ৯/১০</title>
+<style>
+  :root{
+    --indigo:#4338ca;
+    --indigo-d:#3730a3;
+    --violet:#7c3aed;
+    --amber:#f59e0b;
+    --rose:#e11d48;
+    --teal:#0d9488;
+    --emerald:#059669;
+    --slate:#334155;
+    --muted:#64748b;
+    --bg:#f1f5f9;
+    --card:#ffffff;
+    --line:#e2e8f0;
+    --pre-bg:#fef9c3;
+    --pre-text:#854d0e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Poppins','Hind Siliguri',system-ui,sans-serif;
+    background:var(--bg);
+    color:var(--slate);
+    line-height:1.7;
+  }
+  body.lang-bn{font-family:'Hind Siliguri','Poppins',sans-serif}
+
+  /* ===== HERO ===== */
+  .hero{
+    background:linear-gradient(135deg,#4338ca 0%,#7c3aed 55%,#9333ea 100%);
+    color:#fff;
+    padding:54px 20px 120px;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background-image:radial-gradient(circle at 20% 30%,rgba(255,255,255,.15) 0,transparent 40%),radial-gradient(circle at 80% 70%,rgba(255,255,255,.12) 0,transparent 35%);
+    pointer-events:none;
+  }
+  .hero .badge{
+    display:inline-block;
+    background:rgba(255,255,255,.18);
+    border:1px solid rgba(255,255,255,.35);
+    padding:6px 16px;
+    border-radius:50px;
+    font-size:13px;
+    font-weight:500;
+    margin-bottom:16px;
+    backdrop-filter:blur(4px);
+  }
+  .hero h1{font-size:clamp(30px,5vw,48px);font-weight:800;letter-spacing:-.5px;margin-bottom:12px}
+  .hero p{max-width:640px;margin:0 auto;font-size:17px;opacity:.95}
+
+  /* ===== SEARCH BAR (overlapping) ===== */
+  .toolbar{
+    max-width:1100px;
+    margin:-60px auto 0;
+    padding:0 20px;
+    position:relative;
+    z-index:5;
+  }
+  .search-wrap{
+    background:#fff;
+    border-radius:16px;
+    padding:14px 18px;
+    box-shadow:0 16px 40px -12px rgba(67,56,202,.35);
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    align-items:center;
+  }
+  .search-wrap input{
+    flex:1;
+    min-width:220px;
+    border:2px solid var(--line);
+    border-radius:10px;
+    padding:12px 16px;
+    font-size:15px;
+    font-family:inherit;
+    outline:none;
+    transition:.2s;
+  }
+  .search-wrap input:focus{border-color:var(--indigo)}
+  .count{
+    font-size:14px;color:var(--muted);font-weight:500;white-space:nowrap;
+  }
+  .count b{color:var(--indigo)}
+
+  /* ===== LAYOUT ===== */
+  .container{
+    max-width:1100px;
+    margin:0 auto;
+    padding:32px 20px 40px;
+  }
+  .layout{display:grid;grid-template-columns:230px 1fr;gap:28px;align-items:start}
+
+  /* ===== SIDEBAR ===== */
+  nav.side{
+    position:sticky;top:20px;
+    background:var(--card);
+    border-radius:14px;
+    padding:16px;
+    box-shadow:0 4px 18px rgba(15,23,42,.06);
+  }
+  nav.side h4{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin-bottom:10px;padding-left:6px}
+  nav.side a{
+    display:block;
+    padding:9px 12px;
+    border-radius:8px;
+    text-decoration:none;
+    color:var(--slate);
+    font-size:14.5px;
+    font-weight:500;
+    margin-bottom:3px;
+    transition:.15s;
+    border-left:3px solid transparent;
+  }
+  nav.side a:hover{background:#eef2ff;color:var(--indigo);border-left-color:var(--indigo)}
+  nav.side a .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;vertical-align:middle}
+
+  /* ===== SECTIONS ===== */
+  section{margin-bottom:46px;scroll-margin-top:20px}
+  .sec-head{
+    display:flex;align-items:center;gap:14px;margin-bottom:8px;
+  }
+  .sec-icon{
+    width:46px;height:46px;border-radius:12px;
+    display:flex;align-items:center;justify-content:center;
+    font-size:23px;color:#fff;flex-shrink:0;
+  }
+  .sec-head h2{font-size:24px;font-weight:700;color:var(--slate)}
+  .sec-head .sub{font-size:13px;color:var(--muted);font-weight:500}
+  .sec-intro{
+    background:#fff;border-radius:12px;padding:14px 18px;
+    margin-bottom:18px;font-size:15px;color:var(--muted);
+    border-left:4px solid var(--indigo);
+  }
+  .sec-intro b{color:var(--slate)}
+
+  /* ===== RULE CARDS ===== */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+  .card{
+    background:var(--card);
+    border-radius:14px;
+    padding:16px 18px 16px;
+    box-shadow:0 2px 10px rgba(15,23,42,.05);
+    border:1px solid var(--line);
+    transition:.18s;
+    position:relative;
+    overflow:hidden;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(67,56,202,.12);border-color:#c7d2fe}
+  .card .top{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:6px}
+  .card .phrase{font-size:19px;font-weight:700;color:var(--slate)}
+  .card .phrase .pre{
+    background:var(--pre-bg);color:var(--pre-text);
+    padding:1px 7px;border-radius:6px;font-weight:700;
+    box-shadow:inset 0 0 0 1px #fde68a;
+  }
+  .card .num{
+    font-size:12px;font-weight:700;color:#fff;
+    background:var(--indigo);width:26px;height:26px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  }
+  .card .meaning{font-size:15px;color:var(--violet);font-weight:600;margin-bottom:8px}
+  .card .ex{
+    font-size:14px;color:#475569;
+    background:#f8fafc;border-radius:8px;padding:8px 10px;
+    border-left:3px solid #cbd5e1;
+  }
+  .card .ex .pre{background:var(--pre-bg);color:var(--pre-text);padding:0 5px;border-radius:5px;font-weight:700}
+  .card .ex .lab{display:block;font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px;font-weight:600}
+  .card .note{font-size:12.5px;color:var(--rose);margin-top:7px;font-weight:500;display:flex;gap:5px;align-items:flex-start}
+  .card .note::before{content:"⚑";}
+
+  /* color variants for number badges per category */
+  .c-verb .num{background:linear-gradient(135deg,#4338ca,#6366f1)}
+  .c-adj  .num{background:linear-gradient(135deg,#0d9488,#14b8a6)}
+  .c-noun .num{background:linear-gradient(135deg,#d97706,#f59e0b)}
+  .c-phrase .num{background:linear-gradient(135deg,#db2777,#ec4899)}
+
+  /* ===== PART DIVIDER ===== */
+  .part-divider{display:flex;align-items:center;gap:16px;margin:14px 0 28px}
+  .part-divider .line{flex:1;height:2px;background:linear-gradient(90deg,transparent,#cbd5e1,transparent)}
+  .part-divider .label{background:linear-gradient(135deg,#4338ca,#7c3aed);color:#fff;padding:9px 20px;border-radius:50px;font-weight:700;font-size:15px;white-space:nowrap;box-shadow:0 6px 16px rgba(67,56,202,.3)}
+
+  /* ===== RULE BLOCKS (when-to-use) ===== */
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:16px}
+  .rule-block{background:#fff;border-radius:14px;border:1px solid var(--line);overflow:hidden;box-shadow:0 2px 10px rgba(15,23,42,.05);transition:.18s}
+  .rule-block:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(67,56,202,.12)}
+  .rb-head{display:flex;align-items:center;gap:14px;padding:14px 16px;color:#fff}
+  .rb-head .prep{font-size:25px;font-weight:800;letter-spacing:.5px;min-width:54px}
+  .rb-head .mn{font-size:13.5px;line-height:1.45;opacity:.95;font-weight:500}
+  .rb-head .mn b{display:block;font-size:15px;font-weight:700;margin-bottom:1px}
+  .rb-body{padding:14px 16px}
+  .rb-body .heading{font-size:11.5px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);font-weight:700;margin-bottom:6px}
+  .rb-body ul.cases{list-style:none;margin:0 0 11px}
+  .rb-body ul.cases li{padding:5px 0 5px 20px;position:relative;font-size:13.8px;color:#475569;line-height:1.55}
+  .rb-body ul.cases li::before{content:"▸";position:absolute;left:0;color:var(--indigo);font-weight:700}
+  .rb-body ul.cases li b{color:var(--slate);font-weight:600}
+  .rb-body .ex{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:9px 12px;font-size:13.3px;color:#78350f}
+  .rb-body .ex .e{display:block;padding:2px 0}
+  .rb-body .ex .lab{font-weight:700;color:#b45309}
+  .rb-body .src{font-size:11.5px;color:var(--rose);margin-top:8px;font-weight:600;line-height:1.4}
+  .rb-body .src::before{content:"📌 অনুশীলনী: "}
+  .rb-body .rule{font-size:12.5px;color:var(--emerald);font-weight:700;margin-top:8px;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:7px;padding:6px 10px}
+  .pr-blue{background:linear-gradient(135deg,#2563eb,#3b82f6)}
+  .pr-violet{background:linear-gradient(135deg,#7c3aed,#8b5cf6)}
+  .pr-teal{background:linear-gradient(135deg,#0d9488,#14b8a6)}
+  .pr-amber{background:linear-gradient(135deg,#d97706,#f59e0b)}
+  .pr-rose{background:linear-gradient(135deg,#e11d48,#f43f5e)}
+  .pr-emerald{background:linear-gradient(135deg,#059669,#10b981)}
+  .pr-indigo{background:linear-gradient(135deg,#4338ca,#6366f1)}
+  .pr-sky{background:linear-gradient(135deg,#0284c7,#0ea5e9)}
+  .pr-pink{background:linear-gradient(135deg,#db2777,#ec4899)}
+  .pr-slate{background:linear-gradient(135deg,#475569,#64748b)}
+
+  /* ===== VS (confusing pairs) BLOCKS ===== */
+  .vs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:16px}
+  .vs-block{background:#fff;border-radius:14px;border:1px solid var(--line);overflow:hidden;box-shadow:0 2px 10px rgba(15,23,42,.05);transition:.18s}
+  .vs-block:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(67,56,202,.12)}
+  .vs-title{padding:12px 16px;color:#fff;font-weight:700;font-size:16px;display:flex;align-items:center;gap:8px}
+  .vs-body{display:grid;grid-template-columns:1fr auto 1fr}
+  .vs-side{padding:14px 14px 16px}
+  .vs-left{background:#eff6ff}
+  .vs-right{background:#fef2f2}
+  .vs-mid{display:flex;align-items:center;justify-content:center;color:#94a3b8;font-weight:800;font-size:12px;background:#f8fafc;padding:0 6px;writing-mode:vertical-rl;letter-spacing:1px}
+  .vs-side .word{font-size:20px;font-weight:800;margin-bottom:1px}
+  .vs-left .word{color:#1d4ed8}
+  .vs-right .word{color:#be123c}
+  .vs-side .mn{font-size:13px;color:var(--muted);margin-bottom:9px;font-weight:600}
+  .vs-side .ex{font-size:13px;color:#475569;background:#fff;border-radius:7px;padding:7px 10px;margin-bottom:7px;border:1px solid var(--line)}
+  .vs-side .chk{font-size:12.8px;color:var(--slate);font-weight:600;line-height:1.45}
+  .vs-side .chk .yes{color:#16a34a;font-weight:800}
+
+  /* ===== TIPS BOX ===== */
+  .tips{
+    background:linear-gradient(135deg,#fffbeb,#fef3c7);
+    border:1px solid #fde68a;
+    border-radius:14px;padding:18px 20px;margin-top:8px;
+  }
+  .tips h3{color:#92400e;font-size:18px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+  .tips ul{list-style:none}
+  .tips li{padding:5px 0 5px 26px;position:relative;color:#78350f;font-size:14.5px}
+  .tips li::before{content:"✓";position:absolute;left:0;top:5px;color:#16a34a;font-weight:700}
+
+  /* ===== QUICK REFERENCE TABLE ===== */
+  .table-wrap{overflow-x:auto;border-radius:12px;border:1px solid var(--line);background:#fff}
+  table{border-collapse:collapse;width:100%;min-width:480px}
+  th,td{padding:11px 14px;text-align:left;font-size:14px;border-bottom:1px solid var(--line)}
+  th{background:#4f46e5;color:#fff;font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.4px}
+  tr:last-child td{border-bottom:none}
+  tbody tr:nth-child(even){background:#f8fafc}
+  td .pre{background:var(--pre-bg);color:var(--pre-text);padding:1px 6px;border-radius:5px;font-weight:700}
+  td .meaning{color:var(--violet);font-weight:600}
+
+  .no-result{
+    text-align:center;padding:40px;color:var(--muted);font-size:16px;display:none;
+  }
+
+  /* ===== FOOTER ===== */
+  footer{
+    background:var(--slate);color:#cbd5e1;text-align:center;
+    padding:28px 20px;font-size:14px;
+  }
+  footer b{color:#fff}
+
+  /* ===== BUTTONS ===== */
+  .btn{
+    border:none;cursor:pointer;font-family:inherit;font-weight:600;font-size:14px;
+    padding:11px 16px;border-radius:10px;transition:.15s;
+  }
+  .btn-print{background:#4338ca;color:#fff}
+  .btn-print:hover{background:var(--indigo-d)}
+
+  @media(max-width:860px){
+    .layout{grid-template-columns:1fr}
+    nav.side{position:static;display:flex;flex-wrap:wrap;gap:6px}
+    nav.side h4{width:100%}
+    nav.side a{margin:0}
+    .grid{grid-template-columns:1fr}
+  }
+  @media print{
+    .hero,.toolbar,nav.side,.btn,.search-wrap{display:none}
+    .card{break-inside:avoid;border:1px solid #ccc}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <span class="badge">📘 English Second Paper • Class 9 / 10</span>
+  <h1>Appropriate Prepositions — সহজ গ্রামার রুল</h1>
+  <p>এই পাতায় দুটি অংশ আছে — <b>(ক) কখন কোন Preposition বসে</b> তার সাধারণ গ্রামার রুল, এবং <b>(খ) তোমার অনুশীলনীর</b> সব Appropriate Preposition-এর অর্থ ও উদাহরণ। আগে নিয়ম বোঝো, তারপর নিজে প্রয়োগ করো!</p>
+</header>
+
+<!-- ===== TOOLBAR ===== -->
+<div class="toolbar">
+  <div class="search-wrap">
+    <input type="text" id="search" placeholder="🔍 খুঁজুন... (যেমন: suffer, ক্ষতিকর, to, for)">
+    <span class="count">মোট নিয়ম: <b id="total">88</b> টি</span>
+    <button class="btn btn-print" onclick="window.print()">🖨️ প্রিন্ট / PDF</button>
+  </div>
+</div>
+
+<div class="container">
+  <div class="layout">
+
+    <!-- ===== SIDEBAR ===== -->
+    <nav class="side">
+      <h4>অংশ ক — নিয়ম</h4>
+      <a href="#time"><span class="dot" style="background:#3b82f6"></span>সময় (Time)</a>
+      <a href="#place"><span class="dot" style="background:#14b8a6"></span>স্থান (Place)</a>
+      <a href="#dir"><span class="dot" style="background:#8b5cf6"></span>দিক / গতি (Direction)</a>
+      <a href="#means"><span class="dot" style="background:#f59e0b"></span>মাধ্যম (Means)</a>
+      <a href="#pairs"><span class="dot" style="background:#f43f5e"></span>গুলিয়ে ফেলা জোড়া</a>
+      <h4 style="margin-top:12px">অংশ খ — তালিকা</h4>
+      <a href="#verb"><span class="dot" style="background:#4338ca"></span>Verb + Prep</a>
+      <a href="#adj"><span class="dot" style="background:#0d9488"></span>Adjective + Prep</a>
+      <a href="#noun"><span class="dot" style="background:#d97706"></span>Noun + Prep</a>
+      <a href="#phrase"><span class="dot" style="background:#db2777"></span>Phrase / Idiom</a>
+      <a href="#table"><span class="dot" style="background:#059669"></span>দ্রুত তালিকা</a>
+      <a href="#tips"><span class="dot" style="background:#e11d48"></span>টিপস</a>
+    </nav>
+
+    <!-- ===== MAIN ===== -->
+    <main>
+
+      <!-- ===== PART A DIVIDER ===== -->
+      <div class="part-divider"><span class="label">📖 অংশ ক — কখন কোন Preposition বসে?</span><span class="line"></span></div>
+
+      <!-- ============ TIME ============ -->
+      <section id="time">
+        <div class="sec-head">
+          <div class="sec-icon" style="background:linear-gradient(135deg,#2563eb,#3b82f6)">⏰</div>
+          <div>
+            <h2>সময় বোঝালে (Prepositions of Time)</h2>
+            <div class="sub">in / on / at / during / for / since — কোনটা কখন?</div>
+          </div>
+        </div>
+        <div class="sec-intro">সবচেয়ে গুরুত্বপূর্ণ নিয়ম: <b>বড় সময় (মাস, বছর, ঋতু) → in &nbsp;•&nbsp; নির্দিষ্ট দিন/তারিখ → on &nbsp;•&nbsp; নির্দিষ্ট মুহূর্ত/ঘড়ির সময় → at।</b> এই ত্রয়ী মনে রাখলেই সময়ের বেশিরভাগ প্রশ্ন সমাধান হয়ে যায়।</div>
+        <div class="rgrid">
+
+          <div class="rule-block">
+            <div class="rb-head pr-blue"><span class="prep">AT</span><span class="mn"><b>নির্দিষ্ট সময়বিন্দু</b>ঘড়ির সময়, নির্দিষ্ট মুহূর্ত</span></div>
+            <div class="rb-body">
+              <div class="heading">কখন বসে?</div>
+              <ul class="cases">
+                <li><b>ঘড়ির সময়:</b> at 5 o'clock, at 9 pm</li>
+                <li><b>দিনের মুহূর্ত:</b> at dawn, at noon, at night, at midnight, at sunrise/sunset</li>
+                <li><b>উৎসব:</b> at Eid, at Christmas</li>
+                <li><b>বয়স:</b> at the age of sixteen</li>
+              </ul>
+              <div class="ex">
+                <span class="e"><span class="lab">দৃষ্টান্ত:</span> The train started <span class="pre">at</span> 9 pm.</span>
+                <span class="e">I will call you <span class="pre">at</span> noon.</span>
+              </div>
+              <div class="src">খ ও ক(১১) অনুচ্ছেদে "at 9 pm" বসেছে।</div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-violet"><span class="prep">IN</span><span class="mn"><b>বড় সময়কাল</b>মাস, বছর, ঋতু, শতাব্দী</span></div>
+            <div class="rb-body">
+              <div class="heading">কখন বসে?</div>
+              <ul class="cases">
+                <li><b>মাস:</b> in January, in June</li>
+                <li><b>বছর:</b> in 1832, in 2024</li>
+                <li><b>ঋতু:</b> in summer, in the rainy season</li>
+                <li><b>দিনের অংশ:</b> in the morning, in the evening</li>
+                <li><b>শতাব্দী:</b> in the 21st century</li>
+                <li><b>ভবিষ্যতের মধ্যে:</b> in a day or two (এক-দুই দিনের মধ্যে)</li>
+              </ul>
+              <div class="ex">
+                <span class="e">He was born <span class="pre">in</span> 1832.</span>
+                <span class="e">The river is full to the brim <span class="pre">in</span> the rainy season.</span>
+                <span class="e">I'll be all right <span class="pre">in</span> a day or two.</span>
+              </div>
+              <div class="src">ঘ (in 1832), গ (in the rainy season), খ (in a day or two)।</div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-teal"><span class="prep">ON</span><span class="mn"><b>নির্দিষ্ট দিন/তারিখ</b>ক্যালেন্ডারের দিন</span></div>
+            <div class="rb-body">
+              <div class="heading">কখন বসে?</div>
+              <ul class="cases">
+                <li><b>নির্দিষ্ট দিন:</b> on Friday, on Monday</li>
+                <li><b>তারিখ:</b> on the 1st of June, on the 16th December</li>
+                <li><b>নির্দিষ্ট দিনের অংশ:</b> on Monday morning</li>
+                <li><b>উপলক্ষ্য/দিবস:</b> on that occasion, on his birthday</li>
+              </ul>
+              <div class="ex">
+                <span class="e">I started working <span class="pre">on</span> the first of June.</span>
+                <span class="e"><span class="pre">On</span> the first day we visited the Dargah.</span>
+              </div>
+              <div class="src">খ (on the first of June), ই (on the appointed day), ক(১১) (On the first day), গ (on that occasion)।</div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-amber"><span class="prep">DURING</span><span class="mn"><b>পুরো সময়জুড়ে</b>কোনো ঘটনা/সময়কাল চলাকালীন</span></div>
+            <div class="rb-body">
+              <div class="heading">কখন বসে?</div>
+              <ul class="cases">
+                <li><b>সময়কাল জুড়ে:</b> during the vacation, during the war</li>
+                <li>অনেক ক্ষেত্রে <b>in</b>-এর বিকল্প হিসেবে চলে</li>
+              </ul>
+              <div class="ex">
+                <span class="e">What will you do <span class="pre">during</span> the next autumn vacation?</span>
+                <span class="e"><span class="pre">During</span> this time of the year the weather is good.</span>
+              </div>
+              <div class="src">গ অনুচ্ছেদে "during/in the next autumn vacation" দুটোই গ্রহণযোগ্য।</div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-rose"><span class="prep">FOR</span><span class="mn"><b>সময়ের পরিমাণ / উদ্দেশ্য</b></span></div>
+            <div class="rb-body">
+              <div class="heading">কখন বসে?</div>
+              <ul class="cases">
+                <li><b>সময়ের পরিমাণ:</b> for some days, for two hours, for ages</li>
+                <li><b>উদ্দেশ্য:</b> for important purposes</li>
+              </ul>
+              <div class="ex">
+                <span class="e">I had recess <span class="pre">for</span> some days.</span>
+                <span class="e">People use email <span class="pre">for</span> important purposes.</span>
+              </div>
+              <div class="src">ই (for some days), র (for important purposes)।</div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-emerald"><span class="prep">SINCE</span><span class="mn"><b>নির্দিষ্ট বিন্দু থেকে</b>present/past perfect সহ</span></div>
+            <div class="rb-body">
+              <div class="heading">কখন বসে?</div>
+              <ul class="cases">
+                <li><b>নির্দিষ্ট সময়বিন্দু থেকে:</b> since 2010, since Monday, since morning</li>
+                <li>সাধারণত <b>have/has/had + verb</b> (perfect tense) সহ বসে</li>
+              </ul>
+              <div class="ex">
+                <span class="e">I have been waiting <span class="pre">since</span> morning.</span>
+                <span class="e">He has lived here <span class="pre">since</span> 2015.</span>
+              </div>
+              <div class="rule">নির্দিষ্ট বিন্দু হলে <b>since</b> (since 2010) &nbsp;|&nbsp; কত সময় ধরে হলে <b>for</b> (for 5 years)।</div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-sky"><span class="prep">FROM…TO</span><span class="mn"><b>শুরু থেকে শেষ পর্যন্ত</b></span></div>
+            <div class="rb-body">
+              <div class="heading">কখন বসে?</div>
+              <ul class="cases">
+                <li><b>সময়ের সীমা:</b> from 9 am to 5 pm, from morning to evening</li>
+                <li><b>স্থান/বিষয়ের সীমা:</b> from one country to another</li>
+              </ul>
+              <div class="ex">
+                <span class="e">Messages can be sent <span class="pre">from</span> one country <span class="pre">to</span> another.</span>
+              </div>
+              <div class="src">র অনুচ্ছেদে "from one country to another"।</div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============ PLACE ============ -->
+      <section id="place">
+        <div class="sec-head">
+          <div class="sec-icon" style="background:linear-gradient(135deg,#0d9488,#14b8a6)">📍</div>
+          <div>
+            <h2>স্থান বোঝালে (Prepositions of Place)</h2>
+            <div class="sub">in / on / at / above / under / beside — কোনটা কখন?</div>
+          </div>
+        </div>
+        <div class="sec-intro">স্থানের ক্ষেত্রেও একই নিয়ম: <b>বড় এলাকা/ভেতর → in; উপরিতল → on; নির্দিষ্ট বিন্দু → at।</b></div>
+        <div class="rgrid">
+
+          <div class="rule-block">
+            <div class="rb-head pr-blue"><span class="prep">AT</span><span class="mn"><b>নির্দিষ্ট বিন্দু</b>ছোট/সুনির্দিষ্ট স্থান</span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>নির্দিষ্ট স্থান:</b> at school, at the station, at home, at the door</li>
+                <li><b>ঠিকানা:</b> at 5 College Road</li>
+                <li><b>ছোট গ্রাম/জায়গা:</b> at Savar</li>
+              </ul>
+              <div class="ex">
+                <span class="e">He is <span class="pre">at</span> school now.</span>
+                <span class="e">I waited <span class="pre">at</span> the station.</span>
+              </div>
+              <div class="src">গ অনুচ্ছেদে "at/in our school" — দুটোই চলে।</div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-violet"><span class="prep">IN</span><span class="mn"><b>বড় এলাকা / ভেতরে</b></span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>বড় এলাকা:</b> in Dhaka, in Bangladesh, in a city</li>
+                <li><b>ভেতরে:</b> in the room, in the box, in the mind</li>
+                <li><b>ভাষা/মাধ্যম:</b> in English, in writing</li>
+              </ul>
+              <div class="ex">
+                <span class="e">The problem is acute <span class="pre">in</span> big cities.</span>
+                <span class="e">It creates a negative inclination <span class="pre">in</span> one's mind.</span>
+              </div>
+              <div class="src">ও (in big cities), অ (in one's mind)।</div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-teal"><span class="prep">ON</span><span class="mn"><b>উপরিতলে</b>কোনো তলের উপর</span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>পৃষ্ঠের উপর:</b> on the table, on the wall, on the floor</li>
+                <li><b>নদীর তীর:</b> on the bank of a river</li>
+                <li><b>রাস্তার ধার:</b> on / by the roadside</li>
+              </ul>
+              <div class="ex">
+                <span class="e">My village is <span class="pre">on</span> the bank of a small river.</span>
+                <span class="e">Trees grow <span class="pre">on</span> the roadsides.</span>
+              </div>
+              <div class="src">গ (on the bank of), ম (on the roadsides)।</div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-indigo"><span class="prep">ABOVE / OVER</span><span class="mn"><b>উপরে</b>উঁচুতে</span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>above:</b> শুধু উঁচুতে (সরাসরি উপরে হওয়া জরুরি নয়) — above the hill, above 50 marks</li>
+                <li><b>over:</b> সরাসরি উপরে / আচ্ছাদিত — over the bridge, over the head</li>
+              </ul>
+              <div class="ex">
+                <span class="e">The plane flew <span class="pre">above</span> the clouds.</span>
+                <span class="e">Spread a cloth <span class="pre">over</span> the table.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-slate"><span class="prep">UNDER / BELOW</span><span class="mn"><b>নিচে</b></span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>under:</b> সরাসরি নিচে — under the tree, under the table</li>
+                <li><b>below:</b> নিচে (সরাসরি নয়) — below sea level, below 40 marks</li>
+              </ul>
+              <div class="ex">
+                <span class="e">The cat is sleeping <span class="pre">under</span> the table.</span>
+                <span class="e">The temperature is <span class="pre">below</span> zero.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-pink"><span class="prep">BESIDE</span><span class="mn"><b>ঠিক পাশে</b>next to</span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>beside:</b> ঠিক পাশে — beside the river, sit beside me</li>
+                <li><b>near / by:</b> কাছে — near the school, by the door</li>
+              </ul>
+              <div class="ex">
+                <span class="e">Come and sit <span class="pre">beside</span> me.</span>
+                <span class="e">There is a school <span class="pre">near</span> our house.</span>
+              </div>
+              <div class="rule">⚠️ beside (পাশে) ≠ besides (ছাড়াও) — নিচে গুলিয়ে ফেলা জোড়া দেখো।</div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-amber"><span class="prep">BEHIND</span><span class="mn"><b>পিছনে</b></span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>পিছনে:</b> behind the house, behind the door, behind the tree</li>
+              </ul>
+              <div class="ex">
+                <span class="e">The garden is <span class="pre">behind</span> the house.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-violet"><span class="prep">IN FRONT OF</span><span class="mn"><b>সামনে / উল্টোদিকে</b></span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>in front of:</b> সামনে — in front of the house</li>
+                <li><b>opposite:</b> উল্টোদিকে/মুখোমুখি — opposite the bank</li>
+              </ul>
+              <div class="ex">
+                <span class="e">There is a tree <span class="pre">in front of</span> our house.</span>
+                <span class="e">The school is <span class="pre">opposite</span> the mosque.</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============ DIRECTION ============ -->
+      <section id="dir">
+        <div class="sec-head">
+          <div class="sec-icon" style="background:linear-gradient(135deg,#7c3aed,#8b5cf6)">🧭</div>
+          <div>
+            <h2>দিক ও গতি (Prepositions of Direction)</h2>
+            <div class="sub">to / into / onto / through / across / along / towards</div>
+          </div>
+        </div>
+        <div class="sec-intro">নিয়ম: <b>গতি বোঝালে চলমান preposition বসে।</b> ভেতরে ঢোকা → into; উপরে ওঠা → onto; পার হওয়া → across; বরাবর চলা → along।</div>
+        <div class="rgrid">
+
+          <div class="rule-block">
+            <div class="rb-head pr-blue"><span class="prep">TO</span><span class="mn"><b>গন্তব্য / দিকে</b>destination</span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>গন্তব্য স্থান:</b> go to school, come to me, went to Sylhet</li>
+                <li><b>প্রাপকের কাছে:</b> give it to him</li>
+              </ul>
+              <div class="ex">
+                <span class="e">We went <span class="pre">to</span> Sylhet by train.</span>
+              </div>
+              <div class="src">ক(১১) অনুচ্ছেদে "went to Sylhet"।</div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-violet"><span class="prep">INTO</span><span class="mn"><b>ভেতরে প্রবেশ</b>movement to inside</span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>বাইরে থেকে ভেতরে:</b> go into the room, jump into the water</li>
+                <li><b>বিভক্ত করা:</b> divided into many parts</li>
+              </ul>
+              <div class="ex">
+                <span class="e">Greece was divided <span class="pre">into</span> many cities.</span>
+              </div>
+              <div class="src">ন অনুচ্ছেদে "divided into/in many cities"।</div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-teal"><span class="prep">ONTO</span><span class="mn"><b>উপরে প্রবেশ</b>movement onto a surface</span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>উপরিতলে ওঠা:</b> get onto the train, climb onto the roof</li>
+              </ul>
+              <div class="ex">
+                <span class="e">We got <span class="pre">onto</span> the 'Surma Mail'.</span>
+              </div>
+              <div class="src">ই ও ক(১১) অনুচ্ছেদে "got onto/on the train"।</div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-amber"><span class="prep">THROUGH</span><span class="mn"><b>মধ্য দিয়ে / ভেদ করে</b></span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>ভেতর দিয়ে:</b> through the tunnel, through the forest</li>
+                <li>look through the window, read through the book</li>
+              </ul>
+              <div class="ex">
+                <span class="e">The road goes <span class="pre">through</span> the forest.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-rose"><span class="prep">ACROSS</span><span class="mn"><b>আড়াআড়ি পার হয়ে</b></span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>পার হওয়া (এপাশ থেকে ওপাশ):</b> walk across the road, swim across the river</li>
+              </ul>
+              <div class="ex">
+                <span class="e">He walked <span class="pre">across</span> the street carefully.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-emerald"><span class="prep">ALONG</span><span class="mn"><b>বরাবর চলা</b></span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>কোনো রেখা বরাবর:</b> walk along the road, sail along the river</li>
+              </ul>
+              <div class="ex">
+                <span class="e">We walked <span class="pre">along</span> the river bank.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-sky"><span class="prep">TOWARDS</span><span class="mn"><b>দিকে</b>শুধু দিক (গন্তব্য নয়)</span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>দিক নির্দেশ:</b> walk towards the door, move towards the city</li>
+              </ul>
+              <div class="ex">
+                <span class="e">He ran <span class="pre">towards</span> the door.</span>
+              </div>
+              <div class="rule">to = গন্তব্যে পৌঁছানো (go to school) &nbsp;|&nbsp; towards = শুধু দিক (run towards school)।</div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============ MEANS ============ -->
+      <section id="means">
+        <div class="sec-head">
+          <div class="sec-icon" style="background:linear-gradient(135deg,#d97706,#f59e0b)">🔧</div>
+          <div>
+            <h2>মাধ্যম ও যন্ত্র (Means & Instrument)</h2>
+            <div class="sub">by vs with — দুটোর পার্থক্য</div>
+          </div>
+        </div>
+        <div class="sec-intro">নিয়ম: <b>যানবাহন/পদ্ধতি/agent হলে by; যন্ত্রপাতি বা সঙ্গ হলে with।</b></div>
+        <div class="rgrid">
+
+          <div class="rule-block">
+            <div class="rb-head pr-indigo"><span class="prep">BY</span><span class="mn"><b>মাধ্যমে / দ্বারা</b>যান, পদ্ধতি, agent</span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>যাতায়াতের মাধ্যম (article ছাড়া):</b> by train, by bus, by taxi, by car</li>
+                <li><b>Passive-এর agent:</b> written by him, built by Eiffel</li>
+                <li><b>কাজের মাধ্যম:</b> by working hard, by reading books</li>
+              </ul>
+              <div class="ex">
+                <span class="e">We went to Rajshahi <span class="pre">by</span> train.</span>
+                <span class="e">We reached the station <span class="pre">by</span> taxi.</span>
+              </div>
+              <div class="src">ই অনুচ্ছেদে "by train", "by taxi"।</div>
+              <div class="rule">যানের সামনে the/a বসালে on/in হয় — <b>on the train, in a taxi</b>।</div>
+            </div>
+          </div>
+
+          <div class="rule-block">
+            <div class="rb-head pr-pink"><span class="prep">WITH</span><span class="mn"><b>দ্বারা / সঙ্গে</b>যন্ত্র, সঙ্গ</span></div>
+            <div class="rb-body">
+              <ul class="cases">
+                <li><b>যন্ত্রপাতি:</b> cut with a knife, write with a pen</li>
+                <li><b>সঙ্গ/সাথে:</b> with me, with friends</li>
+                <li><b>সরবরাহ/সজ্জা:</b> provide with, filled with</li>
+              </ul>
+              <div class="ex">
+                <span class="e">They provide us <span class="pre">with</span> food.</span>
+                <span class="e">He behaves well <span class="pre">with</span> all.</span>
+              </div>
+              <div class="src">ম (provide with), ল (with all)।</div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============ CONFUSING PAIRS ============ -->
+      <section id="pairs">
+        <div class="sec-head">
+          <div class="sec-icon" style="background:linear-gradient(135deg,#e11d48,#f43f5e)">⚔️</div>
+          <div>
+            <h2>গুলিয়ে ফেলা জোড়া (Confusing Pairs)</h2>
+            <div class="sub">পাশাপাশি তুলনা করে পার্থক্য বোঝো</div>
+          </div>
+        </div>
+        <div class="sec-intro">পরীক্ষায় সবচেয়ে বেশি ভুল হয় এই জোড়াগুলোতে। <b>প্রতিটির পাশে কখন বসবে তার সহজ নিয়ম</b> দেওয়া আছে।</div>
+        <div class="vs-grid">
+
+          <div class="vs-block">
+            <div class="vs-title pr-indigo">Between vs Among</div>
+            <div class="vs-body">
+              <div class="vs-side vs-left">
+                <div class="word">Between</div>
+                <div class="mn">২টির মধ্যে</div>
+                <div class="ex">Divide it <span class="pre">between</span> the two boys.</div>
+                <div class="chk"><span class="yes">✓</span> মাত্র <b>২টি</b> ব্যক্তি/বস্তু হলে</div>
+              </div>
+              <div class="vs-mid">VS</div>
+              <div class="vs-side vs-right">
+                <div class="word">Among</div>
+                <div class="mn">৩ বা তার বেশি</div>
+                <div class="ex">They fight <span class="pre">among</span> themselves.</div>
+                <div class="chk"><span class="yes">✓</span> <b>৩ বা ততোধিক</b> হলে</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="vs-block">
+            <div class="vs-title pr-teal">Beside vs Besides</div>
+            <div class="vs-body">
+              <div class="vs-side vs-left">
+                <div class="word">Beside</div>
+                <div class="mn">পাশে (next to)</div>
+                <div class="ex">He sat <span class="pre">beside</span> me.</div>
+                <div class="chk"><span class="yes">✓</span> স্থান — পাশে/সন্নিকটে</div>
+              </div>
+              <div class="vs-mid">VS</div>
+              <div class="vs-side vs-right">
+                <div class="word">Besides</div>
+                <div class="mn">ছাড়াও (in addition)</div>
+                <div class="ex"><span class="pre">Besides</span> English, he knows French.</div>
+                <div class="chk"><span class="yes">✓</span> আরও/তবে ও — অতিরিক্ত</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="vs-block">
+            <div class="vs-title pr-rose">Since vs For</div>
+            <div class="vs-body">
+              <div class="vs-side vs-left">
+                <div class="word">Since</div>
+                <div class="mn">নির্দিষ্ট বিন্দু</div>
+                <div class="ex"><span class="pre">since</span> 2010, <span class="pre">since</span> Monday, <span class="pre">since</span> morning</div>
+                <div class="chk"><span class="yes">✓</span> শুরুর <b>নির্দিষ্ট সময়</b></div>
+              </div>
+              <div class="vs-mid">VS</div>
+              <div class="vs-side vs-right">
+                <div class="word">For</div>
+                <div class="mn">সময়ের পরিমাণ</div>
+                <div class="ex"><span class="pre">for</span> 5 years, <span class="pre">for</span> two hours, <span class="pre">for</span> ages</div>
+                <div class="chk"><span class="yes">✓</span> <b>কত সময় ধরে</b></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="vs-block">
+            <div class="vs-title pr-violet">By vs With</div>
+            <div class="vs-body">
+              <div class="vs-side vs-left">
+                <div class="word">By</div>
+                <div class="mn">মাধ্যম / agent</div>
+                <div class="ex"><span class="pre">by</span> train, <span class="pre">by</span> force, written <span class="pre">by</span> him</div>
+                <div class="chk"><span class="yes">✓</span> যান, পদ্ধতি, কর্তা</div>
+              </div>
+              <div class="vs-mid">VS</div>
+              <div class="vs-side vs-right">
+                <div class="word">With</div>
+                <div class="mn">যন্ত্র / সঙ্গ</div>
+                <div class="ex">cut <span class="pre">with</span> a knife, <span class="pre">with</span> me</div>
+                <div class="chk"><span class="yes">✓</span> হাতিয়ার, সঙ্গী</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="vs-block">
+            <div class="vs-title pr-amber">In vs Into</div>
+            <div class="vs-body">
+              <div class="vs-side vs-left">
+                <div class="word">In</div>
+                <div class="mn">স্থির অবস্থায়</div>
+                <div class="ex">He is <span class="pre">in</span> the room.</div>
+                <div class="chk"><span class="yes">✓</span> ইতিমধ্যে <b>ভেতরে আছে</b></div>
+              </div>
+              <div class="vs-mid">VS</div>
+              <div class="vs-side vs-right">
+                <div class="word">Into</div>
+                <div class="mn">প্রবেশ করছে</div>
+                <div class="ex">He went <span class="pre">into</span> the room.</div>
+                <div class="chk"><span class="yes">✓</span> বাইরে থেকে <b>ভেতরে ঢুকছে</b></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="vs-block">
+            <div class="vs-title pr-blue">On vs Onto</div>
+            <div class="vs-body">
+              <div class="vs-side vs-left">
+                <div class="word">On</div>
+                <div class="mn">স্থির অবস্থায়</div>
+                <div class="ex">The book is <span class="pre">on</span> the table.</div>
+                <div class="chk"><span class="yes">✓</span> ইতিমধ্যে <b>উপরে আছে</b></div>
+              </div>
+              <div class="vs-mid">VS</div>
+              <div class="vs-side vs-right">
+                <div class="word">Onto</div>
+                <div class="mn">প্রবেশ করছে</div>
+                <div class="ex">He jumped <span class="pre">onto</span> the table.</div>
+                <div class="chk"><span class="yes">✓</span> <b>উপরে উঠছে/পৌঁছাচ্ছে</b></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="vs-block">
+            <div class="vs-title pr-emerald">Above vs Over</div>
+            <div class="vs-body">
+              <div class="vs-side vs-left">
+                <div class="word">Above</div>
+                <div class="mn">উঁচুতে (সরাসরি নয়)</div>
+                <div class="ex">The plane flew <span class="pre">above</span> the hill.</div>
+                <div class="chk"><span class="yes">✓</span> শুধু উচ্চতা বেশি</div>
+              </div>
+              <div class="vs-mid">VS</div>
+              <div class="vs-side vs-right">
+                <div class="word">Over</div>
+                <div class="mn">সরাসরি উপরে</div>
+                <div class="ex">A lamp hung <span class="pre">over</span> the table.</div>
+                <div class="chk"><span class="yes">✓</span> ঠিক উপরে/আচ্ছাদিত</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="vs-block">
+            <div class="vs-title pr-sky">At vs In (স্থান)</div>
+            <div class="vs-body">
+              <div class="vs-side vs-left">
+                <div class="word">At</div>
+                <div class="mn">নির্দিষ্ট বিন্দু</div>
+                <div class="ex"><span class="pre">at</span> the door, <span class="pre">at</span> school, <span class="pre">at</span> 5 Road</div>
+                <div class="chk"><span class="yes">✓</span> ছোট/সুনির্দিষ্ট জায়গা</div>
+              </div>
+              <div class="vs-mid">VS</div>
+              <div class="vs-side vs-right">
+                <div class="word">In</div>
+                <div class="mn">বড় এলাকা/ভেতর</div>
+                <div class="ex"><span class="pre">in</span> Dhaka, <span class="pre">in</span> the room, <span class="pre">in</span> Bangladesh</div>
+                <div class="chk"><span class="yes">✓</span> বড় এলাকা বা ভেতর</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="vs-block">
+            <div class="vs-title pr-pink">To vs For</div>
+            <div class="vs-body">
+              <div class="vs-side vs-left">
+                <div class="word">To</div>
+                <div class="mn">দিকে / প্রাপক</div>
+                <div class="ex">go <span class="pre">to</span> school; give it <span class="pre">to</span> him</div>
+                <div class="chk"><span class="yes">✓</span> গন্তব্য বা যার কাছে যাচ্ছে</div>
+              </div>
+              <div class="vs-mid">VS</div>
+              <div class="vs-side vs-right">
+                <div class="word">For</div>
+                <div class="mn">উদ্দেশ্য / জন্য</div>
+                <div class="ex">this is <span class="pre">for</span> you; <span class="pre">for</span> reading</div>
+                <div class="chk"><span class="yes">✓</span> উদ্দেশ্য বা যার জন্য</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===== PART B DIVIDER ===== -->
+      <div class="part-divider"><span class="line"></span><span class="label">📒 অংশ খ — Appropriate Prepositions (নির্দিষ্ট শব্দের নির্দিষ্ট প্রিপোজিশন)</span><span class="line"></span></div>
+
+      <!-- ============ VERB + PREP ============ -->
+      <section id="verb">
+        <div class="sec-head">
+          <div class="sec-icon" style="background:linear-gradient(135deg,#4338ca,#6366f1)">🔑</div>
+          <div>
+            <h2>Verb + Preposition</h2>
+            <div class="sub">ক্রিয়াপদের পর বসে এমন Appropriate Prepositions</div>
+          </div>
+        </div>
+        <div class="sec-intro">নিয়ম: <b>কিছু নির্দিষ্ট Verb-এর সাথে নির্দিষ্ট Preposition যুক্ত হয়ে নির্দিষ্ট অর্থ প্রকাশ করে।</b> নিচের কার্ডগুলো ভালোভাবে মুখস্থ করো।</div>
+        <div class="grid">
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Abide <span class="pre">by</span></span><span class="num">1</span></div>
+            <div class="meaning">মেনে চলা / অনুসরণ করা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>He listens to his teachers and abides <span class="pre">by</span> their advice.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Adhere <span class="pre">to</span></span><span class="num">2</span></div>
+            <div class="meaning">লেগে থাকা / অটল থাকা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>A good student adheres <span class="pre">to</span> his studies.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Attend <span class="pre">to</span></span><span class="num">3</span></div>
+            <div class="meaning">যত্ন নেওয়া / সেবা করা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>The nurse was attending <span class="pre">to</span> the patient.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Bring <span class="pre">about</span></span><span class="num">4</span></div>
+            <div class="meaning">ঘটানো / সৃষ্টি করা (change/revolution)</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Email has brought <span class="pre">about</span> a revolution in communication. This brings <span class="pre">about</span> their ruin.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Care <span class="pre">about</span></span><span class="num">5</span></div>
+            <div class="meaning">পরোয়া করা / গুরুত্ব দেওয়া</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>I don't care <span class="pre">about</span> money.</div>
+            <div class="note">"take care of" (যত্ন নেওয়া) আলাদা — গুলিয়ে ফেলবে না।</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Catch sight <span class="pre">of</span></span><span class="num">6</span></div>
+            <div class="meaning">চোখে পড়া / হঠাৎ দেখতে পাওয়া</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>The dog caught sight <span class="pre">of</span> a stranger.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Cling <span class="pre">to</span></span><span class="num">7</span></div>
+            <div class="meaning">আঁকড়ে ধরে থাকা / অটল থাকা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>He clings <span class="pre">to</span> his determination.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Concentrate <span class="pre">on</span></span><span class="num">8</span></div>
+            <div class="meaning">মনোযোগ দেওয়া / কেন্দ্রীভূত করা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>I try to concentrate <span class="pre">on</span> the job.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Consist <span class="pre">in</span></span><span class="num">9</span></div>
+            <div class="meaning">নিহিত থাকা / নির্ভর করে থাকা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>True peace consists <span class="pre">in</span> honesty.</div>
+            <div class="note">"consist of" = গঠিত হওয়া (উপাদান)।</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Depend <span class="pre">on/upon</span></span><span class="num">10</span></div>
+            <div class="meaning">নির্ভর করা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Success depends <span class="pre">on</span> hard work.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Desire <span class="pre">for</span></span><span class="num">11</span></div>
+            <div class="meaning">আকাঙ্ক্ষা করা / কামনা করা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Everyone desires <span class="pre">for</span> wealth.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Deviate <span class="pre">from</span></span><span class="num">12</span></div>
+            <div class="meaning">বিচ্যুত হওয়া / পথ থেকে সরে যাওয়া</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>He does not deviate <span class="pre">from</span> the path of honesty.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Expose <span class="pre">to</span></span><span class="num">13</span></div>
+            <div class="meaning">সংস্পর্শে আসা / উন্মুক্ত থাকা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>If somebody exposes <span class="pre">to</span> noise exceeding 70 decibel...</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Get <span class="pre">on/onto</span></span><span class="num">14</span></div>
+            <div class="meaning">যানবাহনে ওঠা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>We got <span class="pre">on</span> the train. / We got <span class="pre">onto</span> the 'Surma Mail'.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Give <span class="pre">up</span></span><span class="num">15</span></div>
+            <div class="meaning">ত্যাগ করা / বর্জন করা (অভ্যাস)</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>It is high time we gave <span class="pre">up</span> the habit of covetousness.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Graduate <span class="pre">from</span></span><span class="num">16</span></div>
+            <div class="meaning">প্রতিষ্ঠান থেকে পাশ করা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>He graduated <span class="pre">from</span> the Central School of Engineering.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Hanker <span class="pre">after</span></span><span class="num">17</span></div>
+            <div class="meaning">লালায়িত হওয়া / লোভ করা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Some people hanker <span class="pre">after</span> riches.</div>
+            <div class="note">"hanker for"-ও চলে, পরীক্ষায় after বেশি প্রচলিত।</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Hit <span class="pre">upon</span></span><span class="num">18</span></div>
+            <div class="meaning">(পরিকল্পনা) মনে আসা / আবিষ্কার করা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>He hit <span class="pre">upon</span> a plan to set up peace.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Indulge <span class="pre">in</span></span><span class="num">19</span></div>
+            <div class="meaning">নিমগ্ন হওয়া / আসক্ত হওয়া</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>This habit tempts one to indulge <span class="pre">in</span> a negative approach. Many boys are indulged <span class="pre">in</span> evil deeds.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Lie <span class="pre">in</span></span><span class="num">20</span></div>
+            <div class="meaning">নিহিত থাকা / প্রোথিত থাকা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>True happiness lies <span class="pre">in</span> contentment.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Look <span class="pre">after</span></span><span class="num">21</span></div>
+            <div class="meaning">যত্ন নেওয়া / দেখাশোনা করা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>It's very hard work looking <span class="pre">after</span> the patients.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Protect <span class="pre">from</span></span><span class="num">22</span></div>
+            <div class="meaning">রক্ষা করা / বাঁচানো</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>They protect the top soil <span class="pre">from</span> getting washed away.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Provide <span class="pre">with</span></span><span class="num">23</span></div>
+            <div class="meaning">সরবরাহ করা / জোগান দেওয়া</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>They provide us <span class="pre">with</span> food, wood, shade.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Put <span class="pre">off</span></span><span class="num">24</span></div>
+            <div class="meaning">স্থগিত করা / পিছিয়ে দেওয়া</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>The owner put <span class="pre">off</span> his work and followed the dog.</div>
+            <div class="note">এখানে context অনুযায়ী "postpone" অর্থে বসেছে।</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Run <span class="pre">after</span></span><span class="num">25</span></div>
+            <div class="meaning">ধাওয়া করা / পেছনে ছোটা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>It made <span class="pre">after</span> him. (The dog ran after the stranger.)</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Run <span class="pre">away</span></span><span class="num">26</span></div>
+            <div class="meaning">পালিয়ে যাওয়া</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>The stranger sensed it and ran <span class="pre">away</span>.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Speak ill <span class="pre">of</span></span><span class="num">27</span></div>
+            <div class="meaning">কারও নিন্দা করা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Speaking ill <span class="pre">of</span> others is a bad tendency.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Suffer <span class="pre">from</span></span><span class="num">28</span></div>
+            <div class="meaning">(রোগে) ভোগা / কষ্ট পাওয়া</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>I'm suffering <span class="pre">from</span> backache. You will suffer <span class="pre">from</span> lack of oxygen.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Work <span class="pre">for</span></span><span class="num">29</span></div>
+            <div class="meaning">(কোনো প্রতিষ্ঠানের) জন্য কাজ করা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>He went to work <span class="pre">for</span> a railway construction company.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Worked <span class="pre">up</span></span><span class="num">30</span></div>
+            <div class="meaning">উত্তেজিত / আবেগপূর্ণ হওয়া</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>The neighbours were worked <span class="pre">up</span> by the incident.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Wink <span class="pre">at</span></span><span class="num">31</span></div>
+            <div class="meaning">উপেক্ষা করা / এক চোখে দেখা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Normally parents wink <span class="pre">at</span> their son's fault.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Result <span class="pre">in</span></span><span class="num">32</span></div>
+            <div class="meaning">ফলাফল দেওয়া / সৃষ্টি করা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>...resulting <span class="pre">in</span> respiration troubles.</div>
+          </div>
+
+          <div class="card c-verb">
+            <div class="top"><span class="phrase">Divert <span class="pre">to</span></span><span class="num">33</span></div>
+            <div class="meaning">(দৃষ্টি/মনোযোগ) অন্যদিকে ফেরানো</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Our attention was diverted <span class="pre">to</span> the chirping of the pigeons.</div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============ ADJECTIVE + PREP ============ -->
+      <section id="adj">
+        <div class="sec-head">
+          <div class="sec-icon" style="background:linear-gradient(135deg,#0d9488,#14b8a6)">🎨</div>
+          <div>
+            <h2>Adjective + Preposition</h2>
+            <div class="sub">বিশেষণের পর বসে এমন Prepositions</div>
+          </div>
+        </div>
+        <div class="sec-intro">নিয়ম: <b>কিছু Adjective নির্দিষ্ট Preposition নেয়।</b> যেমন — ক্ষতিকর বোঝালেই "to" (harmful to, injurious to, detrimental to); সচেতন/অবগত বোঝালেই "of" (aware of, conscious of)। এই প্যাটার্ন খেয়াল রাখলে সহজে মনে রাখা যায়।</div>
+        <div class="grid">
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Accustomed <span class="pre">to</span></span><span class="num">1</span></div>
+            <div class="meaning">অভ্যস্ত</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>A good boy is accustomed <span class="pre">to</span> hard work.</div>
+            <div class="note">পরে noun বা V-ing বসে (to = preposition)।</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Addicted <span class="pre">to</span></span><span class="num">2</span></div>
+            <div class="meaning">আসক্ত</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>He is not addicted <span class="pre">to</span> any bad thing.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Aware <span class="pre">of</span></span><span class="num">3</span></div>
+            <div class="meaning">সচেতন / অবগত</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>He is aware <span class="pre">of</span> the current affairs of the world.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Averse <span class="pre">to</span></span><span class="num">4</span></div>
+            <div class="meaning">অনিচ্ছুক / বিমুখ</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>He is not averse <span class="pre">to</span> any hard work.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Blind <span class="pre">to</span></span><span class="num">5</span></div>
+            <div class="meaning">অন্ধ (রূপক — ত্রুটি বোঝে না)</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>They are so blind <span class="pre">to</span> their son's fault.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Blind <span class="pre">in</span></span><span class="num">6</span></div>
+            <div class="meaning">অন্ধ (শারীরিক — চোখে)</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>They are like people who are blind <span class="pre">in</span> (their) eyes.</div>
+            <div class="note">blind of (an eye)-ও চলে।</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Concerned <span class="pre">about</span></span><span class="num">7</span></div>
+            <div class="meaning">উদ্বিগ্ন / চিন্তিত</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>A man named Iphitos was concerned <span class="pre">about</span> such wasteful strifes.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Conscious <span class="pre">of</span></span><span class="num">8</span></div>
+            <div class="meaning">সচেতন / সজ্ঞান</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>He is very much conscious <span class="pre">of</span> his duties.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Content <span class="pre">with</span></span><span class="num">9</span></div>
+            <div class="meaning">সন্তুষ্ট / তৃপ্ত</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Some are content <span class="pre">with</span> what they have.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Dependent <span class="pre">on</span></span><span class="num">10</span></div>
+            <div class="meaning">নির্ভরশীল</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Trade and commerce has become greatly dependent <span class="pre">on</span> email.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Different <span class="pre">from</span></span><span class="num">11</span></div>
+            <div class="meaning">ভিন্ন / আলাদা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Noise is different <span class="pre">from</span> sound.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Doubtful <span class="pre">about/of</span></span><span class="num">12</span></div>
+            <div class="meaning">সন্দিহান / সন্দেহযুক্ত</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>He is not doubtful <span class="pre">about</span> his success.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Essential <span class="pre">for</span></span><span class="num">13</span></div>
+            <div class="meaning">অপরিহার্য / অত্যাবশ্যক</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Trees are very essential <span class="pre">for</span> our existence.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Fond <span class="pre">of</span></span><span class="num">14</span></div>
+            <div class="meaning">অনুরাগী / প্রিয়</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>A good student is fond <span class="pre">of</span> books.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Harmful <span class="pre">to</span></span><span class="num">15</span></div>
+            <div class="meaning">ক্ষতিকর</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>It (noise) is harmful <span class="pre">to</span> our health.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Indifferent <span class="pre">to</span></span><span class="num">16</span></div>
+            <div class="meaning">উদাসীন</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>A good student is never indifferent <span class="pre">to</span> his studies.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Injurious <span class="pre">to</span></span><span class="num">17</span></div>
+            <div class="meaning">ক্ষতিকর</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Smoking is injurious <span class="pre">to</span> health.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Detrimental <span class="pre">to</span></span><span class="num">18</span></div>
+            <div class="meaning">ক্ষতিকারক</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Nicotine is very detrimental <span class="pre">to</span> your health.</div>
+            <div class="note">harmful / injurious / detrimental — তিনটিতেই "to" বসে।</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Shocked <span class="pre">at</span></span><span class="num">19</span></div>
+            <div class="meaning">মর্মাহত / চমকে যাওয়া</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>The doctors were shocked <span class="pre">at</span> the pitiable condition of the patient.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">True <span class="pre">to</span></span><span class="num">20</span></div>
+            <div class="meaning">বিশ্বস্ত / কথায় অটল</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>An honest man is true <span class="pre">to</span> his word.</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Used <span class="pre">to</span></span><span class="num">21</span></div>
+            <div class="meaning">অভ্যস্ত</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Since he is used <span class="pre">to</span> hard work...</div>
+            <div class="note">পরে noun / V-ing বসে।</div>
+          </div>
+
+          <div class="card c-adj">
+            <div class="top"><span class="phrase">Full <span class="pre">of / to</span></span><span class="num">22</span></div>
+            <div class="meaning">পূর্ণ (full of) / ঠাস ঠাস (full to the brim)</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>The river is full <span class="pre">to</span> the brim in the rainy season. (এছাড়া: full of water.)</div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============ NOUN + PREP ============ -->
+      <section id="noun">
+        <div class="sec-head">
+          <div class="sec-icon" style="background:linear-gradient(135deg,#d97706,#f59e0b)">📚</div>
+          <div>
+            <h2>Noun + Preposition</h2>
+            <div class="sub">বিশেষ্যের পর বসে এমন Prepositions</div>
+          </div>
+        </div>
+        <div class="sec-intro">নিয়ম: <b>কিছু Noun-এর সাথেও নির্দিষ্ট Preposition যুক্ত হয়।</b> পরীক্ষায় এগুলো বারবার আসে — বিশেষ করে <b>key to, thirst for, victim to</b>।</div>
+        <div class="grid">
+
+          <div class="card c-noun">
+            <div class="top"><span class="phrase">Key <span class="pre">to</span></span><span class="num">1</span></div>
+            <div class="meaning">চাবিকাঠি / সমাধান</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>English holds the key <span class="pre">to</span> the broad expanse of knowledge.</div>
+          </div>
+
+          <div class="card c-noun">
+            <div class="top"><span class="phrase">Thirst <span class="pre">for</span></span><span class="num">2</span></div>
+            <div class="meaning">তৃষ্ণা / গভীর আগ্রহ</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>His thirst <span class="pre">for</span> knowledge knows no bounds.</div>
+          </div>
+
+          <div class="card c-noun">
+            <div class="top"><span class="phrase">Victim <span class="pre">to</span></span><span class="num">3</span></div>
+            <div class="meaning">শিকার / আক্রান্ত ব্যক্তি</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>He does not fall a victim <span class="pre">to</span> any greed.</div>
+          </div>
+
+          <div class="card c-noun">
+            <div class="top"><span class="phrase">Effect <span class="pre">on</span></span><span class="num">4</span></div>
+            <div class="meaning">প্রভাব</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>It leaves bad effects <span class="pre">on</span> human individuals and society.</div>
+          </div>
+
+          <div class="card c-noun">
+            <div class="top"><span class="phrase">Ambition <span class="pre">for</span></span><span class="num">5</span></div>
+            <div class="meaning">উচ্চাকাঙ্ক্ষা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>He has no ambition <span class="pre">for</span> worldly things.</div>
+          </div>
+
+          <div class="card c-noun">
+            <div class="top"><span class="phrase">Effort <span class="pre">for</span></span><span class="num">6</span></div>
+            <div class="meaning">প্রচেষ্টা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Her effort <span class="pre">for</span> keeping the patient alive might end in smoke.</div>
+          </div>
+
+          <div class="card c-noun">
+            <div class="top"><span class="phrase">Inclination <span class="pre">in</span></span><span class="num">7</span></div>
+            <div class="meaning">মনের ভেতরে ঝোঁক / প্রবণতা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>It develops a negative inclination <span class="pre">in</span> one's mind.</div>
+          </div>
+
+          <div class="card c-noun">
+            <div class="top"><span class="phrase">Puff <span class="pre">of</span></span><span class="num">8</span></div>
+            <div class="meaning">এক টান (ধোঁয়ার)</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>A puff <span class="pre">of</span> cigarette contains millions of particles.</div>
+          </div>
+
+          <div class="card c-noun">
+            <div class="top"><span class="phrase">Prize <span class="pre">in</span></span><span class="num">9</span></div>
+            <div class="meaning">(প্রতিযোগিতায়) পুরস্কার</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>I won the first prize <span class="pre">in</span> the speech competition.</div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============ PHRASE / IDIOM ============ -->
+      <section id="phrase">
+        <div class="sec-head">
+          <div class="sec-icon" style="background:linear-gradient(135deg,#db2777,#ec4899)">💡</div>
+          <div>
+            <h2>Phrases & Idioms (বাক্যাংশ)</h2>
+            <div class="sub">নির্দিষ্ট অর্থ প্রকাশক স্থায়ী বাক্যাংশ</div>
+          </div>
+        </div>
+        <div class="sec-intro">নিয়ম: <b>এগুলো আলাদা আলাদা শব্দ নয়, গোটা বাক্যাংশ একসঙ্গে মুখস্থ রাখতে হবে।</b></div>
+        <div class="grid">
+
+          <div class="card c-phrase">
+            <div class="top"><span class="phrase">By <span class="pre">rote</span></span><span class="num">1</span></div>
+            <div class="meaning">না বুঝে মুখস্থ করে</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>He does not learn things <span class="pre">by</span> rote.</div>
+          </div>
+
+          <div class="card c-phrase">
+            <div class="top"><span class="phrase">By <span class="pre">train/bus/taxi</span></span><span class="num">2</span></div>
+            <div class="meaning">ট্রেনে / বাসে / ট্যাক্সিতে (যাতায়াতের মাধ্যম)</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>We reached the station <span class="pre">by</span> taxi. We went to Rajshahi <span class="pre">by</span> train.</div>
+            <div class="note">যানবাহনের নামের আগে কখনো article বসে না।</div>
+          </div>
+
+          <div class="card c-phrase">
+            <div class="top"><span class="phrase">On the bank <span class="pre">of</span></span><span class="num">3</span></div>
+            <div class="meaning">(নদীর) তীরে</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>My village is <span class="pre">on</span> the bank of a small river.</div>
+          </div>
+
+          <div class="card c-phrase">
+            <div class="top"><span class="phrase">Full to the <span class="pre">brim</span></span><span class="num">4</span></div>
+            <div class="meaning">ঠাস ঠাস / কানা গড়ানো</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>The river is full <span class="pre">to</span> the brim in the rainy season.</div>
+          </div>
+
+          <div class="card c-phrase">
+            <div class="top"><span class="phrase">Named <span class="pre">after</span></span><span class="num">5</span></div>
+            <div class="meaning">কারও নামানুসারে নামকরণ</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>The Eiffel Tower was named <span class="pre">after</span> Gustav Eiffel. The Olympic Games were named <span class="pre">after</span> the town of Olympia.</div>
+          </div>
+
+          <div class="card c-phrase">
+            <div class="top"><span class="phrase">Cut a brilliant figure <span class="pre">in</span></span><span class="num">6</span></div>
+            <div class="meaning">কৃতিত্বের সাথে পাশ করা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>He always tries to cut a brilliant figure <span class="pre">in</span> the examination.</div>
+          </div>
+
+          <div class="card c-phrase">
+            <div class="top"><span class="phrase">End <span class="pre">in smoke</span></span><span class="num">7</span></div>
+            <div class="meaning">ব্যর্থ হওয়া / নস্যাৎ হওয়া</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Her effort might end <span class="pre">in</span> smoke.</div>
+          </div>
+
+          <div class="card c-phrase">
+            <div class="top"><span class="phrase">With all <span class="pre">(sincerity)</span></span><span class="num">8</span></div>
+            <div class="meaning">সম্পূর্ণ ... সহকারে</div>
+            <div class="ex"><span class="lab">উদাহরণ</span><span class="pre">With</span> all her sincerity the nurse was attending to the patient.</div>
+          </div>
+
+          <div class="card c-phrase">
+            <div class="top"><span class="phrase">On that <span class="pre">occasion</span></span><span class="num">9</span></div>
+            <div class="meaning">সেই উপলক্ষে / অনুষ্ঠানে</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>I am telling you what I said <span class="pre">on</span> that occasion.</div>
+          </div>
+
+          <div class="card c-phrase">
+            <div class="top"><span class="phrase">Divide <span class="pre">into</span></span><span class="num">10</span></div>
+            <div class="meaning">কয়েক ভাগে বিভক্ত করা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>Greece was divided <span class="pre">into</span> many cities.</div>
+          </div>
+
+          <div class="card c-phrase">
+            <div class="top"><span class="phrase">Fight <span class="pre">among</span></span><span class="num">11</span></div>
+            <div class="meaning">(একে অপরের মধ্যে) লড়াই করা</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>They used to fight <span class="pre">among</span> themselves.</div>
+            <div class="note">৩+ এর মধ্যে হলে among, ২ এর মধ্যে হলে between।</div>
+          </div>
+
+          <div class="card c-phrase">
+            <div class="top"><span class="phrase">Behave (well) <span class="pre">with</span></span><span class="num">12</span></div>
+            <div class="meaning">আচরণ করা (কারও সাথে)</div>
+            <div class="ex"><span class="lab">উদাহরণ</span>He behaves well <span class="pre">with</span> all.</div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============ QUICK TABLE ============ -->
+      <section id="table">
+        <div class="sec-head">
+          <div class="sec-icon" style="background:linear-gradient(135deg,#059669,#10b981)">📋</div>
+          <div>
+            <h2>দ্রুত মুখস্থ তালিকা</h2>
+            <div class="sub">পরীক্ষার আগের রাতের চিটশিট</div>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>#</th><th>Word</th><th>Preposition</th><th>অর্থ</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Abide</td><td><span class="pre">by</span></td><td class="meaning">মেনে চলা</td></tr>
+              <tr><td>2</td><td>Accustomed</td><td><span class="pre">to</span></td><td class="meaning">অভ্যস্ত</td></tr>
+              <tr><td>3</td><td>Addicted</td><td><span class="pre">to</span></td><td class="meaning">আসক্ত</td></tr>
+              <tr><td>4</td><td>Adhere</td><td><span class="pre">to</span></td><td class="meaning">লেগে থাকা</td></tr>
+              <tr><td>5</td><td>Ambition</td><td><span class="pre">for</span></td><td class="meaning">উচ্চাকাঙ্ক্ষা</td></tr>
+              <tr><td>6</td><td>Attend</td><td><span class="pre">to</span></td><td class="meaning">যত্ন নেওয়া</td></tr>
+              <tr><td>7</td><td>Aware</td><td><span class="pre">of</span></td><td class="meaning">সচেতন</td></tr>
+              <tr><td>8</td><td>Averse</td><td><span class="pre">to</span></td><td class="meaning">অনিচ্ছুক</td></tr>
+              <tr><td>9</td><td>Behave</td><td><span class="pre">with</span></td><td class="meaning">আচরণ করা</td></tr>
+              <tr><td>10</td><td>Blind (ত্রুটি)</td><td><span class="pre">to</span></td><td class="meaning">অন্ধ (রূপক)</td></tr>
+              <tr><td>11</td><td>Blind (চোখে)</td><td><span class="pre">in</span></td><td class="meaning">অন্ধ (শারীরিক)</td></tr>
+              <tr><td>12</td><td>Bring</td><td><span class="pre">about</span></td><td class="meaning">ঘটানো</td></tr>
+              <tr><td>13</td><td>Care</td><td><span class="pre">about</span></td><td class="meaning">পরোয়া করা</td></tr>
+              <tr><td>14</td><td>Catch sight</td><td><span class="pre">of</span></td><td class="meaning">চোখে পড়া</td></tr>
+              <tr><td>15</td><td>Cling</td><td><span class="pre">to</span></td><td class="meaning">আঁকড়ে থাকা</td></tr>
+              <tr><td>16</td><td>Concentrate</td><td><span class="pre">on</span></td><td class="meaning">মনোযোগ দেওয়া</td></tr>
+              <tr><td>17</td><td>Concerned</td><td><span class="pre">about</span></td><td class="meaning">উদ্বিগ্ন</td></tr>
+              <tr><td>18</td><td>Conscious</td><td><span class="pre">of</span></td><td class="meaning">সচেতন</td></tr>
+              <tr><td>19</td><td>Consist</td><td><span class="pre">in</span></td><td class="meaning">নিহিত থাকা</td></tr>
+              <tr><td>20</td><td>Content</td><td><span class="pre">with</span></td><td class="meaning">সন্তুষ্ট</td></tr>
+              <tr><td>21</td><td>Depend</td><td><span class="pre">on/upon</span></td><td class="meaning">নির্ভর করা</td></tr>
+              <tr><td>22</td><td>Dependent</td><td><span class="pre">on</span></td><td class="meaning">নির্ভরশীল</td></tr>
+              <tr><td>23</td><td>Desire</td><td><span class="pre">for</span></td><td class="meaning">আকাঙ্ক্ষা করা</td></tr>
+              <tr><td>24</td><td>Detrimental</td><td><span class="pre">to</span></td><td class="meaning">ক্ষতিকারক</td></tr>
+              <tr><td>25</td><td>Deviate</td><td><span class="pre">from</span></td><td class="meaning">বিচ্যুত হওয়া</td></tr>
+              <tr><td>26</td><td>Different</td><td><span class="pre">from</span></td><td class="meaning">ভিন্ন</td></tr>
+              <tr><td>27</td><td>Doubtful</td><td><span class="pre">about/of</span></td><td class="meaning">সন্দিহান</td></tr>
+              <tr><td>28</td><td>End</td><td><span class="pre">in smoke</span></td><td class="meaning">ব্যর্থ হওয়া</td></tr>
+              <tr><td>29</td><td>Essential</td><td><span class="pre">for</span></td><td class="meaning">অপরিহার্য</td></tr>
+              <tr><td>30</td><td>Expose</td><td><span class="pre">to</span></td><td class="meaning">সংস্পর্শে আসা</td></tr>
+              <tr><td>31</td><td>Fond</td><td><span class="pre">of</span></td><td class="meaning">অনুরাগী</td></tr>
+              <tr><td>32</td><td>Graduate</td><td><span class="pre">from</span></td><td class="meaning">পাশ করা</td></tr>
+              <tr><td>33</td><td>Hanker</td><td><span class="pre">after</span></td><td class="meaning">লালায়িত হওয়া</td></tr>
+              <tr><td>34</td><td>Harmful</td><td><span class="pre">to</span></td><td class="meaning">ক্ষতিকর</td></tr>
+              <tr><td>35</td><td>Hit</td><td><span class="pre">upon</span></td><td class="meaning">পরিকল্পনা মনে আসা</td></tr>
+              <tr><td>36</td><td>Indifferent</td><td><span class="pre">to</span></td><td class="meaning">উদাসীন</td></tr>
+              <tr><td>37</td><td>Indulge</td><td><span class="pre">in</span></td><td class="meaning">নিমগ্ন হওয়া</td></tr>
+              <tr><td>38</td><td>Injurious</td><td><span class="pre">to</span></td><td class="meaning">ক্ষতিকর</td></tr>
+              <tr><td>39</td><td>Key</td><td><span class="pre">to</span></td><td class="meaning">চাবিকাঠি</td></tr>
+              <tr><td>40</td><td>Lie</td><td><span class="pre">in</span></td><td class="meaning">নিহিত থাকা</td></tr>
+              <tr><td>41</td><td>Look</td><td><span class="pre">after</span></td><td class="meaning">যত্ন নেওয়া</td></tr>
+              <tr><td>42</td><td>Named</td><td><span class="pre">after</span></td><td class="meaning">নামে নামকরণ</td></tr>
+              <tr><td>43</td><td>Protect</td><td><span class="pre">from</span></td><td class="meaning">রক্ষা করা</td></tr>
+              <tr><td>44</td><td>Provide</td><td><span class="pre">with</span></td><td class="meaning">সরবরাহ করা</td></tr>
+              <tr><td>45</td><td>Result</td><td><span class="pre">in</span></td><td class="meaning">ফলাফল দেওয়া</td></tr>
+              <tr><td>46</td><td>Shock</td><td><span class="pre">at</span></td><td class="meaning">মর্মাহত হওয়া</td></tr>
+              <tr><td>47</td><td>Suffer</td><td><span class="pre">from</span></td><td class="meaning">(রোগে) ভোগা</td></tr>
+              <tr><td>48</td><td>Thirst</td><td><span class="pre">for</span></td><td class="meaning">তৃষ্ণা</td></tr>
+              <tr><td>49</td><td>True</td><td><span class="pre">to</span></td><td class="meaning">বিশ্বস্ত</td></tr>
+              <tr><td>50</td><td>Victim</td><td><span class="pre">to</span></td><td class="meaning">শিকার</td></tr>
+              <tr><td>51</td><td>Wink</td><td><span class="pre">at</span></td><td class="meaning">উপেক্ষা করা</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ============ TIPS ============ -->
+      <section id="tips">
+        <div class="sec-head">
+          <div class="sec-icon" style="background:linear-gradient(135deg,#e11d48,#f43f5e)">⭐</div>
+          <div>
+            <h2>মনে রাখার শর্টকাট টিপস</h2>
+            <div class="sub">প্যাটার্ন দিয়ে দ্রুত মনে রাখো</div>
+          </div>
+        </div>
+        <div class="tips">
+          <h3>📌 প্যাটার্ন অনুযায়ী মনে রাখো</h3>
+          <ul>
+            <li><b>"ক্ষতিকর" জাতীয় শব্দে সবসময় <span style="background:#fef9c3;padding:1px 6px;border-radius:5px;color:#854d0e;font-weight:700">to</span> :</b> harmful to, injurious to, detrimental to.</li>
+            <li><b>"সচেতন/অবগত" বোঝালে <span style="background:#fef9c3;padding:1px 6px;border-radius:5px;color:#854d0e;font-weight:700">of</span> :</b> aware of, conscious of.</li>
+            <li><b>"আসক্ত/অভ্যস্ত" বোঝালে <span style="background:#fef9c3;padding:1px 6px;border-radius:5px;color:#854d0e;font-weight:700">to</span> :</b> addicted to, accustomed to, used to, averse to, indifferent to.</li>
+            <li><b>"ভিন্ন/বিচ্যুত/রোগভোগ" বোঝালে <span style="background:#fef9c3;padding:1px 6px;border-radius:5px;color:#854d0e;font-weight:700">from</span> :</b> different from, deviate from, suffer from, protect from, graduate from.</li>
+            <li><b>"তৃষ্ণা/আকাঙ্ক্ষা" বোঝালে <span style="background:#fef9c3;padding:1px 6px;border-radius:5px;color:#854d0e;font-weight:700">for</span> :</b> thirst for, desire for, ambition for, essential for.</li>
+            <li><b>"নামে নামকরণ" = <span style="background:#fef9c3;padding:1px 6px;border-radius:5px;color:#854d0e;font-weight:700">named after</span> :</b> The Eiffel Tower was named after Gustav Eiffel.</li>
+            <li><b>"যত্ন/সেবা" বোঝালে আলাদা শব্দে আলাদা preposition :</b> look <u>after</u>, attend <u>to</u>, take care <u>of</u> — গুলিয়ে ফেলবে না!</li>
+            <li><b>"নির্ভর করা" = <span style="background:#fef9c3;padding:1px 6px;border-radius:5px;color:#854d0e;font-weight:700">depend on / dependent on</span> :</b> দুটিতেই 'on'।</li>
+          </ul>
+        </div>
+        <div class="tips" style="background:linear-gradient(135deg,#ecfdf5,#d1fae5);border-color:#6ee7b7;margin-top:14px">
+          <h3 style="color:#065f46">📝 পরীক্ষার হলের কৌশল</h3>
+          <ul style="color:#064e3b">
+            <li>আগে পুরো বাক্য পড়ে অর্থ বোঝো, তারপর খালি ঘরের আগের ও পরের শব্দ খিয়াল করো।</li>
+            <li>একই শব্দের একাধিক preposition চলতে পারে — (c) about/of লেখা থাকলে দুটোর যেকোনো একটা গ্রহণযোগ্য।</li>
+            <li>Appropriate preposition-এর পর noun বা V-ing (gerund) বসে — verb-এর মূল রূপ নয়। যেমন: accustomed to <u>working</u> (working ✅, work ❌)।</li>
+            <li>নিয়মিত অনুশীলন ও বারবার লিখলেই এগুলো স্থায়ী হবে — কেবল পড়েই মুখস্থ হবে না।</li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="no-result" id="noResult">😕 কিছু খুঁজে পাওয়া যায়নি। অন্য শব্দ দিয়ে চেষ্টা করো।</div>
+
+    </main>
+  </div>
+</div>
+
+<footer>
+  <p>📘 <b>Appropriate Prepositions — Grammar Rules</b> &nbsp;•&nbsp; Class 9 / 10 • English Second Paper</p>
+  <p style="margin-top:6px;opacity:.8">তোমার অনুশীলনীর (২০টি অনুচ্ছেদ) থেকে সংগৃহীত। নিয়মিত অনুশীলন করো — শুভকামনা! 🌟</p>
+</footer>
+
+<script>
+  // ===== Live search across cards, rule-blocks and vs-blocks =====
+  const search = document.getElementById('search');
+  const items = document.querySelectorAll('.card, .rule-block, .vs-block');
+  const sections = document.querySelectorAll('section');
+  const dividers = document.querySelectorAll('.part-divider');
+  const noResult = document.getElementById('noResult');
+  const totalEl = document.getElementById('total');
+
+  totalEl.textContent = items.length;
+
+  search.addEventListener('input', function(){
+    const q = this.value.trim().toLowerCase();
+    let visible = 0;
+    items.forEach(item=>{
+      const match = q === '' || item.textContent.toLowerCase().includes(q);
+      item.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    // hide sections whose all items are hidden
+    sections.forEach(sec=>{
+      if(!sec.querySelector('.card, .rule-block, .vs-block')) return;
+      const vis = sec.querySelectorAll('.card:not([style*="display: none"]), .rule-block:not([style*="display: none"]), .vs-block:not([style*="display: none"])').length;
+      sec.style.display = vis === 0 ? 'none' : '';
+    });
+    // hide part dividers that have no visible section after them
+    dividers.forEach(d=>{
+      let next = d.nextElementSibling, any = false;
+      while(next && !next.classList.contains('part-divider')){
+        if(next.tagName === 'SECTION' && next.style.display !== 'none'){ any = true; break; }
+        next = next.nextElementSibling;
+      }
+      d.style.display = any ? '' : 'none';
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+    totalEl.textContent = visible;
+  });
+</script>
+
+</body>
+</html>

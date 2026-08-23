@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prefix & Suffix — সহজ গ্রামার রুল (Class 9–10)</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family:'Noto Sans Bengali','Hind Siliguri','SolaimanLipi','Kalpurush','Segoe UI',sans-serif;
+    background:#f4f6fb; color:#1f2937; line-height:1.75; font-size:16px;
+  }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 16px 60px; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    background:linear-gradient(120deg,#312e81 0%,#4338ca 55%,#6d28d9 100%);
+    color:#fff; border-radius:0 0 26px 26px; padding:44px 24px 34px; text-align:center;
+  }
+  .hero h1 { font-size:clamp(24px,4vw,36px); font-weight:800; letter-spacing:.3px; }
+  .hero p.sub { margin-top:10px; font-size:15.5px; opacity:.92; }
+  .hero .src { margin-top:14px; display:inline-block; background:rgba(255,255,255,.14); padding:5px 16px; border-radius:999px; font-size:13px; }
+  .legend { margin-top:18px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
+  .legend span { font-size:13px; padding:4px 14px; border-radius:999px; font-weight:600; }
+  .lg-pre { background:#ffe4e6; color:#be123c; }
+  .lg-suf { background:#e0f2fe; color:#0369a1; }
+  .lg-root { background:#fef3c7; color:#92400e; }
+
+  /* ---------- TOC ---------- */
+  .toc { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:22px 0 8px; }
+  .toc a {
+    text-decoration:none; background:#fff; color:#4338ca; font-size:13.5px; font-weight:600;
+    padding:7px 14px; border-radius:999px; border:1px solid #e0e7ff; box-shadow:0 1px 2px rgba(67,56,202,.06);
+  }
+  .toc a:hover { background:#eef2ff; }
+
+  /* ---------- Sections & cards ---------- */
+  section { margin-top:34px; background:#fff; border-radius:16px; padding:26px 26px 22px; box-shadow:0 1px 4px rgba(15,23,42,.06); border:1px solid #eef1f6; }
+  h2 { font-size:22px; color:#312e81; margin-bottom:6px; display:flex; align-items:center; gap:9px; }
+  h3 { font-size:17.5px; color:#4338ca; margin:22px 0 8px; }
+  p.lead { color:#4b5563; font-size:15px; margin-bottom:14px; }
+  ul { padding-left:22px; }
+  li { margin:5px 0; }
+
+  /* word-structure diagram */
+  .struct { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:center; margin:18px 0 6px; }
+  .box { border-radius:12px; padding:12px 20px; text-align:center; min-width:170px; }
+  .box b { display:block; font-size:17px; }
+  .box small { font-size:12.5px; opacity:.85; display:block; margin-top:2px; }
+  .bx-pre { background:#ffe4e6; color:#be123c; border:2px dashed #fda4af; }
+  .bx-root { background:#fef3c7; color:#92400e; border:2px dashed #fcd34d; }
+  .bx-suf { background:#e0f2fe; color:#0369a1; border:2px dashed #7dd3fc; }
+  .plus { font-size:24px; color:#9ca3af; font-weight:700; }
+  .struct-ex { text-align:center; font-size:15px; color:#374151; margin-top:8px; }
+
+  /* colored word parts */
+  .pfx { color:#be123c; font-weight:700; }
+  .sfx { color:#0369a1; font-weight:700; }
+  .rt  { color:#92400e; }
+  code.w {
+    background:#f8fafc; border:1px solid #e2e8f0; border-radius:6px; padding:1px 7px;
+    font-size:14px; white-space:nowrap;
+  }
+
+  /* steps */
+  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; margin-top:16px; }
+  .step { border-radius:14px; padding:18px 18px 14px; border:1px solid; }
+  .step .num { display:inline-flex; width:34px; height:34px; border-radius:50%; color:#fff; font-weight:800; align-items:center; justify-content:center; margin-bottom:8px; font-size:16px; }
+  .st1 { background:#eef2ff; border-color:#c7d2fe; } .st1 .num { background:#4f46e5; }
+  .st2 { background:#fff7ed; border-color:#fed7aa; } .st2 .num { background:#ea580c; }
+  .st3 { background:#ecfdf5; border-color:#a7f3d0; } .st3 .num { background:#059669; }
+  .step h4 { font-size:16.5px; margin-bottom:6px; color:#111827; }
+  .step p, .step li { font-size:14.5px; color:#374151; }
+
+  /* tables */
+  .tbl-wrap { overflow-x:auto; margin-top:12px; border-radius:12px; border:1px solid #e5e7eb; }
+  table { border-collapse:collapse; width:100%; font-size:14.5px; background:#fff; }
+  th { background:#4338ca; color:#fff; padding:9px 12px; text-align:left; font-size:13.5px; white-space:nowrap; }
+  td { padding:8px 12px; border-top:1px solid #e5e7eb; vertical-align:top; }
+  tbody tr:nth-child(even) { background:#f8faff; }
+  tbody tr:hover { background:#eef2ff; }
+
+  /* badges */
+  .b { display:inline-block; border-radius:999px; padding:1px 11px; font-size:13px; font-weight:700; margin:1px 2px; white-space:nowrap; }
+  .b-pre { background:#ffe4e6; color:#be123c; }
+  .b-suf { background:#e0f2fe; color:#0369a1; }
+  .b-none { background:#f3f4f6; color:#6b7280; }
+  .b-pas { background:#ede9fe; color:#6d28d9; font-weight:800; }
+
+  /* callouts */
+  .tip, .warn, .mem, .note {
+    border-radius:12px; padding:14px 18px; margin:14px 0; font-size:14.5px; border-left:5px solid;
+  }
+  .tip  { background:#ecfdf5; border-color:#10b981; }
+  .warn { background:#fffbeb; border-color:#f59e0b; }
+  .mem  { background:#faf5ff; border-color:#a855f7; }
+  .note { background:#eff6ff; border-color:#3b82f6; }
+  .tip b.t, .warn b.t, .mem b.t, .note b.t { display:block; margin-bottom:4px; font-size:15px; }
+
+  /* mnemonic table special */
+  .mrow td { text-align:center; font-size:15px; }
+  .mrow td b { font-size:17px; }
+
+  /* search box */
+  .search { display:flex; align-items:center; gap:10px; margin:14px 0 4px; flex-wrap:wrap; }
+  .search input {
+    flex:1; min-width:220px; padding:10px 16px; font-size:15px; border:1.5px solid #c7d2fe;
+    border-radius:10px; outline:none; font-family:inherit;
+  }
+  .search input:focus { border-color:#4338ca; box-shadow:0 0 0 3px #e0e7ff; }
+  .search .cnt { font-size:13px; color:#6b7280; }
+
+  footer { text-align:center; margin-top:36px; color:#6b7280; font-size:13.5px; }
+
+  /* ---------- Print / PDF buttons ---------- */
+  .hero-btn {
+    margin-top:20px; background:#fff; color:#4338ca; border:none; cursor:pointer;
+    padding:11px 28px; border-radius:999px; font-family:inherit; font-size:15.5px; font-weight:800;
+    box-shadow:0 4px 14px rgba(0,0,0,.22); transition:transform .15s, box-shadow .15s;
+  }
+  .hero-btn:hover { transform:translateY(-2px); box-shadow:0 7px 18px rgba(0,0,0,.28); }
+  .hero-btn small { display:block; font-size:11px; font-weight:700; color:#7c3aed; margin-top:1px; }
+
+  .print-fab {
+    position:fixed; right:18px; bottom:18px; z-index:60; border:none; cursor:pointer;
+    background:linear-gradient(120deg,#4338ca,#6d28d9); color:#fff;
+    padding:11px 20px 11px 16px; border-radius:999px; font-family:inherit;
+    display:flex; align-items:center; gap:10px; text-align:left;
+    box-shadow:0 6px 18px rgba(67,56,202,.45); transition:transform .15s, box-shadow .15s;
+  }
+  .print-fab:hover { transform:translateY(-2px); box-shadow:0 9px 24px rgba(67,56,202,.6); }
+  .print-fab .ico { font-size:22px; line-height:1; }
+  .print-fab b { display:block; font-size:15px; }
+  .print-fab small { display:block; font-size:10.5px; font-weight:600; opacity:.85; }
+
+  .pToast {
+    position:fixed; right:18px; bottom:86px; z-index:60; max-width:310px;
+    background:#111827; color:#f9fafb; font-size:13.5px; line-height:1.6;
+    padding:13px 16px; border-radius:12px; box-shadow:0 8px 22px rgba(0,0,0,.35);
+    display:none; border:1px solid #374151;
+  }
+  .pToast b { color:#fbbf24; }
+
+  @page { size:A4; margin:12mm; }
+
+  @media print {
+    .toc, .search, .print-fab, .hero-btn, .pToast, .printHelp { display:none !important; }
+    * { -webkit-print-color-adjust:exact !important; print-color-adjust:exact !important; }
+    body { background:#fff; font-size:13px; }
+    .wrap { max-width:100%; padding:0; }
+    section { box-shadow:none; border:none; padding:14px 6px 10px; margin-top:14px; }
+    .hero { border-radius:0; padding:24px 12px 20px; background:linear-gradient(120deg,#312e81,#4338ca) !important; }
+    .tbl-wrap { border:none; overflow:visible; }
+    table { font-size:11.5px; }
+    th { background:#4338ca !important; color:#fff !important; padding:6px 8px; }
+    td { padding:5px 8px; }
+    thead { display:table-header-group; }
+    tr, .step, .box, .tip, .warn, .mem, .note, .struct { page-break-inside:avoid; }
+    h2, h3 { page-break-after:avoid; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>Prefix (উপসর্গ) ও Suffix (প্রত্যয়) — সম্পূর্ণ গ্রামার রুল</h1>
+  <p class="sub">কোনটা কখন বসে? কীভাবে বুঝবে? — শিক্ষার্থীদের জন্য ধাপে ধাপে সহজ ব্যাখ্যা</p>
+  <span class="src">সূত্র: তোমার দেওয়া শীট — Alikdadam Ideal School And College, Class 9–10, English 2nd Paper (১৯টি প্যাসেজের ৯৫টি ঘরের পূর্ণ বিশ্লেষণ)</span>
+  <div class="legend">
+    <span class="lg-pre">🔴 লাল = Prefix (শব্দের আগে)</span>
+    <span class="lg-root">🟡 হলুদ = Root (মূল শব্দ)</span>
+    <span class="lg-suf">🔵 নীল = Suffix (শব্দের পরে)</span>
+  </div>
+  <button class="hero-btn" onclick="doPrint()" type="button">🖨️ প্রিন্ট করো / PDF সেভ করো<small>প্রিন্ট ডায়ালগে Destination: “Save as PDF”</small></button>
+</div>
+
+<div class="wrap">
+
+<nav class="toc">
+  <a href="#basics">১. মূল ধারণা</a>
+  <a href="#steps">২. ৩ ধাপের মাস্টার নিয়ম</a>
+  <a href="#prefix">৩. Prefix তালিকা</a>
+  <a href="#suffix">৪. Suffix তালিকা</a>
+  <a href="#neg">৫. নেগেটিভ Prefix বাছাই</a>
+  <a href="#spell">৬. বানানের নিয়ম</a>
+  <a href="#special">৭. বিশেষ শব্দ-জোড়া</a>
+  <a href="#table">৮. ৯৫ উত্তরের বিশ্লেষণ</a>
+  <a href="#tips">৯. পরীক্ষার টিপস</a>
+</nav>
+
+<!-- ================= 1. BASICS ================= -->
+<section id="basics">
+  <h2>১️⃣ মূল ধারণা: শব্দটা কীভাবে সাজানো?</h2>
+  <p class="lead">Prefix/Prefixes-এর প্রশ্নে bracket-এ একটি <b>মূল শব্দ (root word)</b> দেওয়া থাকে। বাক্যের প্রয়োজনে তার <b>আগে বা পরে অংশ যোগ করে</b> নতুন রূপ বানাতে হয়।</p>
+
+  <div class="struct">
+    <div class="box bx-pre"><b>Prefix</b><small>শব্দের <u>আগে</u> বসে<br>অর্থ বদলে দেয়</small></div>
+    <span class="plus">+</span>
+    <div class="box bx-root"><b>Root</b><small>মূল শব্দ<br>(bracket-এ দেওয়া)</small></div>
+    <span class="plus">+</span>
+    <div class="box bx-suf"><b>Suffix</b><small>শব্দের <u>পরে</u> বসে<br>শব্দের প্রকার বদলায়</small></div>
+  </div>
+
+  <p class="struct-ex">
+    <span class="pfx">un</span> + <span class="rt">fortun</span><span class="sfx">ate</span> + <span class="sfx">ly</span> = <b>unfortunately</b> (দুর্ভাগ্যজনকভাবে) &nbsp;|&nbsp;
+    <span class="pfx">en</span> + <span class="rt">light</span> + <span class="sfx">en</span> + <span class="sfx">s</span> = <b>enlightens</b> (জ্ঞান দেয়)
+  </p>
+
+  <div class="note">
+    <b class="t">📌 মনে রাখো</b>
+    Prefix = অর্থ বদলায় (সাধারণতত উল্টো/নেগেটিভ বা নতুন অর্থ)। Suffix = শব্দের <b>প্রকার</b> (Part of Speech) বদলায় — verb থেকে noun, noun থেকে adjective, adjective থেকে adverb ইত্যাদি। একটি শব্দে <b>দুটোই একসাথে</b> লাগতে পারে: <code class="w"><span class="pfx">im</span>measur<span class="sfx">able</span></code>, <code class="w"><span class="pfx">dis</span>satisfi<span class="sfx">ed</span></code>।
+  </div>
+</section>
+
+<!-- ================= 2. THREE STEPS ================= -->
+<section id="steps">
+  <h2>2️⃣ সবচেয়ে সহজ মাস্টার নিয়ম — মাত্র ৩ ধাপ 🎯</h2>
+  <p class="lead">যেকোনো ঘর পূরণ করার আগে এই ৩টি প্রশ্ন নিজেকে করো — উত্তর ঠিক হয়ে যাবে।</p>
+
+  <div class="steps">
+    <div class="step st1">
+      <span class="num">১</span>
+      <h4>ঘরে কোন প্রকারের শব্দ লাগবে?</h4>
+      <ul>
+        <li>ঘরের <b>পরে noun</b> থাকলে → <b>Adjective</b> লাগবে</li>
+        <li>ঘরের <b>আগে a/an/the</b> বা preposition (of, in, for…) → <b>Noun</b> লাগবে</li>
+        <li>ঘর verb/adjective-কে বোঝায় (কীভাবে/কতটা) → <b>Adverb</b> লাগবে</li>
+        <li>ঘরের আগে <b>to</b>, বা ঘর নিজেই কাজ (verb)-হলে → <b>Verb</b> লাগবে</li>
+      </ul>
+      <p style="margin-top:6px">👉 বিস্তারিত টেবিল নিচে <a href="#pos">“কী দেখে বুঝবে”</a> অংশে।</p>
+    </div>
+    <div class="step st2">
+      <span class="num">২</span>
+      <h4>অর্থ পজিটিভ না নেগেটিভ?</h4>
+      <ul>
+        <li>বাক্যে <b>not, never, no, cannot, but</b> বা খারাপ ভাব → নেগেটিভ লাগবে: <span class="pfx">un-, in-, im-, ir-, dis-, non-</span> বা <span class="sfx">-less</span></li>
+        <li>“খুব বেশি” ভাব → <span class="pfx">over-</span> (overwork)</li>
+        <li>“আবার” ভাব → <span class="pfx">re-</span> (restore, remove)</li>
+        <li>“একসাথে” → <span class="pfx">co-</span>, “নিজে” → <span class="pfx">self-</span></li>
+      </ul>
+    </div>
+    <div class="step st3">
+      <span class="num">৩</span>
+      <h4>সঠিক বানান ও ফর্মে লেখো</h4>
+      <ul>
+        <li>শেষে <b>y</b> থাকলে → <b>i</b> হয় (easy→easily)</li>
+        <li>vowel-suffix লাগলে শেষের <b>e</b> বাদ (produce→production)</li>
+        <li>Subject 3rd person singular হলে verb-এ <b>-s/-es</b> (enriches)</li>
+        <li>বাক্যের শুরুতে হলে <b>CAPITAL</b> অক্ষর (Truly, Indeed)</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 id="pos">🔍 ধাপ ১-এর টেবিল: কী দেখলে কী লাগবে</h3>
+  <p class="lead">এটাই পুরো অধ্যায়ের সবচেয়ে কাজের ট্রিক — ঘরের <b>আগে-পরের শব্দ</b>ই বলে দেয় উত্তর কী হবে।</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>শূন্যস্থানের অবস্থান / সংকেত</th><th>কী লাগবে</th><th>তোমার শীটের উদাহরণ</th></tr></thead>
+      <tbody>
+        <tr><td>ঘরের <b>পরে noun</b> — ঘরটি noun-এর গুণ বলছে (___ + noun)</td><td><span class="b b-pre">Adjective</span></td><td>an <b>active</b> role, <b>digestive</b> power, <b>dangerous</b> work, <b>golden</b> Bangla</td></tr>
+        <tr><td>ঘরের আগে <b>a / an / the</b> আছে</td><td><span class="b b-pre">Adjective / Noun</span></td><td>a great <b>invention</b>, the <b>majority</b> of, an <b>unsafe</b>…</td></tr>
+        <tr><td>ঘরের আগে <b>of / in / for / to</b>-র মতো preposition</td><td><span class="b b-suf">Noun</span></td><td>purpose of <b>education</b>, in <b>socialization</b>, blood <b>circulation</b></td></tr>
+        <tr><td>ঘরটি কোনো <b>verb-কে</b> বর্ণনা করছে (কীভাবে/কতটা)</td><td><span class="b b-suf">Adverb</span></td><td>suffers <b>greatly</b>, attained <b>easily</b>, <b>Truly</b> speaking</td></tr>
+        <tr><td>ঘরের আগে <b>to</b> (infinitive) — to ___</td><td><span class="b b-pre">Verb (base form)</span></td><td>to <b>enrich</b>, to <b>restore</b>, to <b>remove</b></td></tr>
+        <tr><td>ঘরটি নিজেই বাক্যের <b>কাজ (verb)</b> — subject-এর পরে</td><td><span class="b b-pre">Verb</span></td><td>Knowledge <b>enlightens</b>, It <b>enables</b>, Leisure <b>enriches</b></td></tr>
+        <tr><td><b>is / am / are / was / were / be</b>-এর পরে ঘর</td><td><span class="b b-pre">Adjective</span> বা <span class="b b-suf">past participle</span></td><td>they are <b>maltreated</b>, are <b>alive</b>, is <b>unhappy</b></td></tr>
+        <tr><td>ঘর sentence-এর <b>শুরুতে</b></td><td>যা-ই হোক, <b>CAPITAL</b> অক্ষরে শুরু</td><td><b>U</b>ndeniably, <b>U</b>nfortunately, <b>T</b>ruly, <b>I</b>ndeed, <b>T</b>eachers</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="tip">
+    <b class="t">✅ হাতে-কলমে উদাহরণ (Passage c)</b>
+    “Happiness cannot be attained (a) ___ (easy).” → ঘরটি <i>attained</i> (verb)-কে বোঝায় → <b>Adverb</b> → easy + <span class="sfx">ly</span> = <b>easily</b> ✅<br>
+    “A man with huge wealth may remain (b) ___ (happy).” → remain-এর পরে → <b>Adjective</b>; বাক্যের ভাব নেগেটিভ → <span class="pfx">un</span> + happy = <b>unhappy</b> ✅
+  </div>
+</section>
+
+<!-- ================= 3. PREFIXES ================= -->
+<section id="prefix">
+  <h2>3️⃣ Prefix (উপসর্গ) — কোনটা কী অর্থে বসে</h2>
+  <p class="lead">তোমার শীটে যেসব prefix এসেছে, সবগুলোর পূর্ণ তালিকা অর্থসহ:</p>
+
+  <h3>🔴 ক) নেগেটিভ (উল্টো অর্থ) করা — সবচেয়ে বেশি আসে</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Prefix</th><th>অর্থ</th><th>কখন বসে</th><th>শীটের উদাহরণ</th></tr></thead>
+      <tbody>
+        <tr><td><span class="b b-pre">un-</span></td><td>না / উল্টো</td><td>সবচেয়ে common নেগেটিভ prefix — adjective, adverb, noun, verb-এ বসে</td><td>unhappy, unsafe, unhealthy, unknown, untruthful, unlimited, uncontaminated, unparalleled, unsatisfactory, unfortunate(ly), undeniably</td></tr>
+        <tr><td><span class="b b-pre">in-</span></td><td>না</td><td>ল্যাটিন শব্দের আগে; b, m, p, r, l ছাড়া বর্ণের আগে</td><td>inactive, incurable, inadequate, inattentive, indifferent, Indeed</td></tr>
+        <tr><td><span class="b b-pre">im-</span></td><td>না</td><td>root শব্দটি <b>b, m, p</b> দিয়ে শুরু হলে in- নয়, <b>im-</b> বসে</td><td>impolite (p), improper (p), immeasurable (m)</td></tr>
+        <tr><td><span class="b b-pre">ir-</span></td><td>না</td><td>root শব্দটি <b>r</b> দিয়ে শুরু হলে</td><td>irreparable (repair)</td></tr>
+        <tr><td><span class="b b-pre">dis-</span></td><td>না / বিপরীত</td><td>সন্তুষ্টি, সম্মান, সৎ ভাবের শব্দের আগে</td><td>dissatisfied, disgrace, (dishonest)</td></tr>
+        <tr><td><span class="b b-pre">non-</span></td><td>না / নয়</td><td>noun-এর আগে; সাধারণত হাইফেন (-) দিয়ে</td><td>non-government</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="tip"><b class="t">➖ Suffix দিয়েও নেগেটিভ হয়!</b> <span class="b b-suf">-less</span> = “হীন / ছাড়া”: charm<b>less</b> (মোহনীয়তা-হীন), rain<b>less</b> (বৃষ্টিহীন), limit<b>less</b> (সীমাহীন)।</div>
+
+  <h3>🟠 খ) অন্যান্য Prefix — অর্থ অনুযায়ী</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Prefix</th><th>অর্থ</th><th>কখন বসে</th><th>শীটের উদাহরণ</th></tr></thead>
+      <tbody>
+        <tr><td><span class="b b-pre">en-</span></td><td>করানো / দান করা</td><td>noun/adjective-কে <b>verb</b> বানাতে — ঘরে verb লাগলে প্রথমে এটাই ভাবো!</td><td>enrich (সমৃদ্ধ করা), enable (সক্ষম করা), enlighten (জ্ঞান দেওয়া)</td></tr>
+        <tr><td><span class="b b-pre">over-</span></td><td>অতিরিক্ত / খুব বেশি</td><td>“বেশি মাত্রায়” ভাব পেলে</td><td>overwork (অতিরিক্ত পরিশ্রম)</td></tr>
+        <tr><td><span class="b b-pre">re-</span></td><td>আবার / ফিরে</td><td>“আবার, সরিয়ে, দূর করে” ভাব পেলে</td><td>restore (ফিরিয়ে আনা), remove (দূর করা)</td></tr>
+        <tr><td><span class="b b-pre">mis- / mal- / ill-</span></td><td>খারাপভাবে / ভুলভাবে</td><td>খারাপ আচরণের ভাব পেলে</td><td>mistreated / maltreated / ill-treated (নির্যাতিত)</td></tr>
+        <tr><td><span class="b b-pre">co-</span></td><td>যৌথভাবে / একসাথে</td><td>“একসাথে কাজ” বোঝালে; হাইফেনসহ</td><td>co-operation, co-operative</td></tr>
+        <tr><td><span class="b b-pre">self-</span></td><td>নিজে / আত্ম-</td><td>“নিজের উপর নির্ভরশীলতা” ইত্যাদি; হাইফেনসহ</td><td>self-reliance, self-reliant</td></tr>
+        <tr><td><span class="b b-pre">a-</span></td><td>…অবস্থায়</td><td>কিছু নির্দিষ্ট শব্দে</td><td>alive (জীবিত)</td></tr>
+        <tr><td><span class="b b-pre">ab-</span></td><td>স্বাভাবিকের বাইরে / বিপরীত</td><td>normal-জাতীয় শব্দের আগে</td><td>abnormal (অস্বাভাবিক)</td></tr>
+        <tr><td><span class="b b-pre">de- / for(e)- / well-</span></td><td>সংজ্ঞা দেওয়া / চিরকাল / সু-</td><td>নির্দিষ্ট শব্দ গঠনে</td><td>define (সংজ্ঞায়িত করা), forever (চিরকালের জন্য), well-mannered (ভদ্র)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="warn"><b class="t">⚠️ সাবধান!</b> <b>Indeed</b> (প্রকৃতপক্ষে)-এর <span class="pfx">in-</span> নেগেটিভ নয়, আর <b>forever</b>-এর <span class="pfx">for</span>-ও নেগেটিভ নয় — এগুলো গঠগত শব্দ (fixed words), মুখস্থ করে ফেলো।</div>
+</section>
+
+<!-- ================= 4. SUFFIXES ================= -->
+<section id="suffix">
+  <h2>4️⃣ Suffix (প্রত্যয়) — কোনটা দিয়ে কী হয়</h2>
+  <p class="lead">Suffix-এর কাজ শব্দের <b>প্রকার বদলানো</b>। কী বানাতে চাও, সেটাই ঠিক করে দেয় কোন suffix লাগবে।</p>
+
+  <h3>🔵 ক) Noun বানানোর Suffix (ঘরে noun লাগলে)</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Suffix</th><th>অর্থ ভাব</th><th>শীটের উদাহরণ</th></tr></thead>
+      <tbody>
+        <tr><td><span class="b b-suf">-tion / -sion / -ation / -ization</span></td><td>কাজ বা তার ফল (verb → noun)</td><td>invention, production, education, circulation, generation, socialization, civilization, co-operation</td></tr>
+        <tr><td><span class="b b-suf">-ment</span></td><td>কাজের ফলাফল / অবস্থা</td><td>development, (government, treatment)</td></tr>
+        <tr><td><span class="b b-suf">-ness</span></td><td>গুণ বা অবস্থা (adjective → noun)</td><td>coldness (শীতলতা)</td></tr>
+        <tr><td><span class="b b-suf">-ity / -ty</span></td><td>অবস্থা / গুণ</td><td>majority (সংখ্যাগরিষ্ঠতা), prosperity (সমৃদ্ধি)</td></tr>
+        <tr><td><span class="b b-suf">-er / -or</span></td><td>যে কাজটি করে (ব্যক্তি)</td><td>beekeeper (মৌমাছি পালনকারী), teacher (শিক্ষক)</td></tr>
+        <tr><td><span class="b b-suf">-ance / -ence</span></td><td>কাজ / অবস্থা</td><td>dependence (নির্ভরতা), self-reliance (আত্মনির্ভরতা)</td></tr>
+        <tr><td><span class="b b-suf">-ing</span></td><td>কাজ হিসেবে নাম (gerund/noun)</td><td>thinking (চিন্তা), lightning (বিদ্যুৎ), according to</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="tip"><b class="t">🧠 শর্টকাট</b> “The ___ of / a ___ of / in ___ / of ___” প্যাটার্ন দেখলেই ৯০% ক্ষেত্রে <span class="b b-suf">-tion</span> জাতীয় noun লাগবে — এই শীটে noun-এর মধ্যে <b>-tion</b> সবচেয়ে বেশি এসেছে!</div>
+
+  <h3>🔵 খ) Adjective বানানোর Suffix (ঘরের পরে noun থাকলে / is-are-এর পরে)</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Suffix</th><th>অর্থ ভাব</th><th>শীটের উদাহরণ</th></tr></thead>
+      <tbody>
+        <tr><td><span class="b b-suf">-ful</span></td><td>পূর্ণ / যার আছে</td><td>successful, truthful, mindful, sorrowful</td></tr>
+        <tr><td><span class="b b-suf">-less</span></td><td>হীন / যার নেই (নেগেটিভ!)</td><td>charmless, rainless, limitless</td></tr>
+        <tr><td><span class="b b-suf">-ous / -ious</span></td><td>পূর্ণ / গুণসম্পন্ন</td><td>dangerous, poisonous, monotonous, various, studious, prosperous</td></tr>
+        <tr><td><span class="b b-suf">-able / -ible</span></td><td>করা সম্ভব / হতে পারে এমন</td><td>incurable, irreparable, immeasurable, drinkable</td></tr>
+        <tr><td><span class="b b-suf">-al</span></td><td>…সংক্রান্ত / …জাতীয়</td><td>conventional, universal, natural, educational</td></tr>
+        <tr><td><span class="b b-suf">-ive / -ative</span></td><td>প্রবণ / সক্ষম এমন</td><td>active, digestive, informative, co-operative, inactive</td></tr>
+        <tr><td><span class="b b-suf">-ic</span></td><td>…জাতীয় গুণ</td><td>heroic, specific</td></tr>
+        <tr><td><span class="b b-suf">-ant / -ent</span></td><td>গুণসম্পন্ন</td><td>significant (গুরুত্বপূর্ণ)</td></tr>
+        <tr><td><span class="b b-suf">-en</span></td><td>…দিয়ে তৈরি</td><td>golden (সোনালি)</td></tr>
+        <tr><td><span class="b b-suf">-y</span></td><td>…জাতীয় গুণ</td><td>healthy → un<b>healthy</b></td></tr>
+        <tr><td><span class="b b-suf">-ed</span></td><td>…হয়েছে এমন (past participle ভাবে)</td><td>dissatisfied, unparalleled, maltreated, well-mannered</td></tr>
+        <tr><td><span class="b b-suf">-ly (noun-এর পরে!)</span></td><td>…সদৃশ (adjective বানায়)</td><td>heavenly (স্বর্গীয়), friendly, manly</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="warn"><b class="t">⚠️ সবচেয়ে বড় ফাঁদ!</b> <span class="sfx">-ly</span> সবসময় adverb বানায় না। <b>Adjective + ly = adverb</b> (great + ly = greatly) কিন্তু <b>noun + ly = adjective</b> (heaven + ly = heavenly স্বর্গীয়, friend + ly = friendly)। ঘরের পরে noun থাকলে heavenly ঠিক, greatly ভুল!</div>
+
+  <h3>🔵 গ) Adverb বানানোর Suffix (verb/adjective-কে বোঝাতে হলে)</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Suffix</th><th>কখন</th><th>শীটের উদাহরণ</th></tr></thead>
+      <tbody>
+        <tr><td><span class="b b-suf">-ly</span></td><td>adjective + ly → adverb (উপায়/মাত্রা বোঝায়)</td><td>easily, greatly, specially, accurately, naturally, truly, unfortunately, undeniably</td></tr>
+        <tr><td><span class="b b-suf">-ally / -ically</span></td><td>শব্দ <b>-ic / -ical</b> দিয়ে শেষ হলে শুধু <b>-ly</b> নয়, <b>-ally</b> হয়</td><td>actually, psychologically, commercially, heroically, tragically</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note"><b class="t">✏️ বানান-ব্যতিক্রম মুখস্থ:</b> true → tru<b>ly</b> (e বাদ), due → du<b>ly</b>, full → fu<b>ll</b>y।</div>
+
+  <h3>🔵 ঘ) Verb বানানোর উপায়</h3>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>উপায়</th><th>উদাহরণ</th></tr></thead>
+      <tbody>
+        <tr><td><span class="b b-pre">en-</span> (prefix — সবচেয়ে common)</td><td>enrich, enable, enlighten, ensure, enlarge</td></tr>
+        <tr><td><span class="b b-suf">-en</span> (suffix)</td><td>enlighten (en + light + en), strengthen, widen</td></tr>
+        <tr><td><span class="b b-suf">-ize / -ise</span></td><td>socialize, modernize, organize</td></tr>
+        <tr><td><span class="b b-pre">re-, de-, over-, dis-</span> (অর্থ বদলে verb)</td><td>restore, remove, define, overwork, dislike</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>🔵 ঙ) একসাথে Prefix + Suffix — দুটোই লাগলে</h3>
+  <p class="lead">ঘরে যদি <b>নেগেটিভ অর্থের</b> শব্দ লাগে আবার সেটি যদি <b>adjective/noun/adverb</b> হতে হয় — তাহলে আগে prefix, পরে suffix:</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Root</th><th>উত্তর</th><th>গঠন</th><th>Root</th><th>উত্তর</th><th>গঠন</th></tr></thead>
+      <tbody>
+        <tr><td>satisfy</td><td>dissatisfied</td><td><span class="pfx">dis</span>+satisfi+<span class="sfx">ed</span></td><td>measure</td><td>immeasurable</td><td><span class="pfx">im</span>+measur+<span class="sfx">able</span></td></tr>
+        <tr><td>cure</td><td>incurable</td><td><span class="pfx">in</span>+cur+<span class="sfx">able</span></td><td>parallel</td><td>unparalleled</td><td><span class="pfx">un</span>+parallel+<span class="sfx">ed</span></td></tr>
+        <tr><td>fortunate</td><td>unfortunately</td><td><span class="pfx">un</span>+fortunate+<span class="sfx">ly</span></td><td>truth</td><td>untruthful</td><td><span class="pfx">un</span>+truth+<span class="sfx">ful</span></td></tr>
+        <tr><td>health</td><td>unhealthy</td><td><span class="pfx">un</span>+health+<span class="sfx">y</span></td><td>rely</td><td>self-reliance</td><td><span class="pfx">self</span>+reli+<span class="sfx">ance</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ================= 5. NEGATIVE CHOICE ================= -->
+<section id="neg">
+  <h2>5️⃣ নেগেটিভ Prefix বাছাই — in / im / ir / il / un / dis 🧩</h2>
+  <p class="lead">root শব্দের <b>প্রথম অক্ষর</b> দেখেই ঠিক করো কোন নেগেটিভ prefix বসবে। এটা প্রশ্নে বারবার আসে।</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Root শব্দ যে অক্ষরে শুরু</th><th>Prefix</th><th>উদাহরণ</th></tr></thead>
+      <tbody class="mrow">
+        <tr class="mrow"><td><b>b, m, p</b> দিয়ে শুরু</td><td><b class="pfx">im-</b></td><td><b>im</b>polite, <b>im</b>proper, <b>im</b>measurable, <b>im</b>possible, <b>im</b>mature</td></tr>
+        <tr><td><b>r</b> দিয়ে শুরু</td><td><b class="pfx">ir-</b></td><td>irreparable, irregular, irresponsible</td></tr>
+        <tr><td><b>l</b> দিয়ে শুরু</td><td><b class="pfx">il-</b></td><td>illegal, illogical, illiterate</td></tr>
+        <tr><td>বাকি বেশিরভাগ (স্বরবর্ণ বা অন্য ব্যঞ্জনে)</td><td><b class="pfx">in-</b> / <b class="pfx">un-</b></td><td>inactive, incurable, indifferent / unhappy, unsafe, unknown</td></tr>
+        <tr><td>সন্তুষ্টি/সম্মান/শৃঙ্খলা-জাতীয় শব্দ</td><td><b class="pfx">dis-</b></td><td>dissatisfied, disgrace, disobey, dishonest</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="mem">
+    <b class="t">🧠 মনে রাখার ছড়া</b>
+    “<b>বা-ম-প</b>-র আগে <b>im</b>, <b>র</b>-র আগে <b>ir</b>, <b>ল</b>-র আগে <b>il</b> —<br>
+    নাহলে <b>in</b> বা <b>un</b> বসাও, সন্তুষ্টি-সম্মানে <b>dis</b> খেল!” 😄<br>
+    <small>ইংরেজিতে: <b>im</b>possible, <b>im</b>mature (m,p,b) • <b>ir</b>regular (r) • <b>il</b>legal (l) — প্রথম অক্ষর আর prefix মিলে যায়!</small>
+  </div>
+  <div class="note"><b class="t">💡 un- নাকি in- — কোনটা?</b> এর কোনো হুবহু নিয়ম নেই, তবে <b>un-</b> সবচেয়ে বেশি ব্যবহৃত। পরীক্ষার জন্য common জোড়াগুলো মুখস্থ করো: unhappy, unsafe, unhealthy, unknown, untrue, unimportant ↔ inactive, inadequate, indifferent, incurable, invisible, incorrect।</div>
+</section>
+
+<!-- ================= 6. SPELLING ================= -->
+<section id="spell">
+  <h2>6️⃣ বানানের (Spelling) নিয়ম — যেখানে নম্বর কাটা হয় ✍️</h2>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>নিয়ম</th><th>ব্যাখ্যা</th><th>শীটের উদাহরণ</th></tr></thead>
+      <tbody>
+        <tr><td><b>১. y → i</b></td><td>ব্যঞ্জনের পরে y থাকলে suffix লাগার সময় y হয়ে যায় i</td><td>easy→eas<b>i</b>ly, study→stud<b>i</b>ous, vary→var<b>i</b>ous, satisfy→satisf<b>i</b>ed, major→major<b>i</b>ty, prosper→prosper<b>i</b>ty</td></tr>
+        <tr><td><b>২. শেষের e বাদ</b></td><td>vowel (a, i, o…) দিয়ে শুরু হওয়া suffix (-ion, -ive, -able, -ing, -ed) লাগলে root-এর শেষের e বাদ যায়</td><td>produce→produc<b>ation</b>? না → produc<b>tion</b>, educate→educat<b>ion</b>, circulate→circulat<b>ion</b>, measure→measur<b>able</b>, contaminate→contaminat<b>ed</b></td></tr>
+        <tr><td><b>২খ. e থাকে</b></td><td>consonant দিয়ে শুরু হওয়া suffix (-ly, -ment, -ful) লাগলে e সাধারণত থাকে</td><td>fortunate→fortunate<b>ly</b>, accurate→accurate<b>ly</b>, development… (ব্যতিক্রম: true→tru<b>ly</b>)</td></tr>
+        <tr><td><b>৩. ক্রিয়ার রূপ</b></td><td>subject 3rd person singular (he/she/it/একক ব্যক্তি) হলে present tense-এ -s/-es</td><td>Knowledge enlighten<b>s</b>, It enable<b>s</b>, Leisure enriche<b>s</b></td></tr>
+        <tr><td><b>৪. বহুবচন</b></td><td>ঘর plural হলে -s লাগবে; child-এর plural অনিয়মিত</td><td>beekeeper<b>s</b>, teacher<b>s</b>, childr<b>en</b></td></tr>
+        <tr><td><b>৫. হাইফেন (-)</b></td><td>কিছু prefix হাইফেনসহ লেখে</td><td>self-reliance, co-operation, ill-treated, well-mannered, non-government</td></tr>
+        <tr><td><b>৬. Capital অক্ষর</b></td><td>ঘর বাক্যের শুরুতে হলে বড় হাতের অক্ষরে শুরু</td><td><b>U</b>ndeniably, <b>U</b>nfortunately, <b>T</b>ruly, <b>A</b>ctually, <b>I</b>ndeed, <b>I</b>mproper, <b>T</b>eachers</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ================= 7. SPECIAL PAIRS ================= -->
+<section id="special">
+  <h2>7️⃣ একই Root — ভিন্ন affix, ভিন্ন অর্থ 🔀</h2>
+  <p class="lead">একই root শব্দ থেকে prefix/suffix বদলে একেবারে ভিন্ন শব্দ হয়। এগুলো বোর্ড পরীক্ষায় বারবার আসে:</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Root</th><th>রূপ ১</th><th>রূপ ২</th><th>মন্তব্য</th></tr></thead>
+      <tbody>
+        <tr><td>light</td><td><span class="pfx">en</span>lightens = জ্ঞান দেয় (verb)</td><td>light<span class="sfx">ning</span> = বিদ্যুৎ (noun)</td><td>একই passage-এ দুটোই এসেছে (g)!</td></tr>
+        <tr><td>act</td><td>act<span class="sfx">ive</span> = সক্রিয় (adj)</td><td><span class="pfx">in</span>act<span class="sfx">ive</span> = নিষ্ক্রিয় (adj)</td><td>বাক্যের ভাব দেখে বাছাই করো</td></tr>
+        <tr><td>truth</td><td>truth<span class="sfx">ful</span> = সত্যবাদী</td><td><span class="pfx">un</span>truth<span class="sfx">ful</span> = অসত্যবাদী</td><td>passage q ও r-এ দুটোই আছে</td></tr>
+        <tr><td>fortune</td><td>unfortunate = দুর্ভাগ্যজনক</td><td>unfortunate<span class="sfx">ly</span> = দুর্ভাগ্যজনকভাবে</td><td>adj নাকি adverb লাগবে দেখে নাও</td></tr>
+        <tr><td>satisfy</td><td><span class="pfx">dis</span>satisfi<span class="sfx">ed</span></td><td><span class="pfx">un</span>satisfactory</td><td>verb-রূপ বনাম adjective-রূপ</td></tr>
+        <tr><td>limit</td><td><span class="pfx">un</span>limit<span class="sfx">ed</span></td><td>limit<span class="sfx">less</span></td><td>দুটোই সঠিক উত্তর (passage k)!</td></tr>
+        <tr><td>treat</td><td><span class="pfx">mis</span>treat<span class="sfx">ed</span></td><td><span class="pfx">mal</span> treated / <span class="pfx">ill</span>-treated</td><td>তিনটির যেকোনো একটি লেখা যায়</td></tr>
+        <tr><td>heaven</td><td>heaven<span class="sfx">ly</span> = স্বর্গীয় (adj!)</td><td>—</td><td>noun + ly = adjective — adverb নয়!</td></tr>
+        <tr><td>gold / hero</td><td>gold<span class="sfx">en</span> = সোনালি</td><td>hero<span class="sfx">ic</span> = বীরত্বপূর্ণ</td><td>noun → adjective</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ================= 8. FULL TABLE ================= -->
+<section id="table">
+  <h2>8️⃣ তোমার শীটের ৯৫টি উত্তর — পূর্ণ বিশ্লেষণ 📋</h2>
+  <p class="lead">প্রতিটি ঘরের root, উত্তর, ভেঙে দেখানো গঠন (লাল = prefix, নীল = suffix) এবং কোন নিয়মে উত্তরটি এসেছে — সব একসাথে। বক্সে লিখে সার্চ করতে পারো (যেমন: “ly”, “un”, “passage b” বংশগত শব্দ “children”)।</p>
+
+  <div class="search">
+    <input type="text" id="q" placeholder="🔍 খুঁজো: un, ly, tion, unhappy, im… (ইংরেজি অক্ষরে লিখো)" onkeyup="filterTab()">
+    <span class="cnt" id="cnt"></span>
+  </div>
+
+  <div class="tbl-wrap">
+    <table id="big">
+      <thead><tr><th>প্যাসেজ</th><th>Root (bracket-এর শব্দ)</th><th>সঠিক উত্তর</th><th>ভেঙে দেখলে</th><th>কোন নিয়মে</th></tr></thead>
+      <tbody id="rows">
+        <tr><td><span class="b b-pas">a</span></td><td><code class="w">charm</code></td><td><b>charmless</b></td><td>charm + <span class="sfx">less</span></td><td>নেগেটিভ adj (মোহনীয়তাহীন) → -less</td></tr>
+        <tr><td><span class="b b-pas">a</span></td><td><code class="w">monotony</code></td><td><b>monotonous</b></td><td>monoton + <span class="sfx">ous</span></td><td>ঘরের পরে work (noun) → adj → y→i, -ous</td></tr>
+        <tr><td><span class="b b-pas">a</span></td><td><code class="w">rich</code></td><td><b>enriches</b></td><td><span class="pfx">en</span> + rich + <span class="sfx">es</span></td><td>subject-এর পরে verb → en-; 3rd person → -es</td></tr>
+        <tr><td><span class="b b-pas">a</span></td><td><code class="w">work</code></td><td><b>overwork</b></td><td><span class="pfx">over</span> + work</td><td>‘ক্ষতিকর অতিরিক্ত কাজ’ ভাব → over-</td></tr>
+        <tr><td><span class="b b-pas">a</span></td><td><code class="w">store</code></td><td><b>restore</b></td><td><span class="pfx">re</span> + store</td><td>to + ___ → verb; ‘আবার জমা’ ভাব → re-</td></tr>
+        <tr><td><span class="b b-pas">b</span></td><td><code class="w">invent</code></td><td><b>invention</b></td><td>invent + <span class="sfx">ion</span></td><td>a ___ of science → noun → -tion</td></tr>
+        <tr><td><span class="b b-pas">b</span></td><td><code class="w">fortunate</code></td><td><b>unfortunate</b></td><td><span class="pfx">un</span> + fortunate</td><td>It is ___ that… → adj; নেগেটিভ ভাব → un-</td></tr>
+        <tr><td><span class="b b-pas">b</span></td><td><code class="w">child</code></td><td><b>children</b></td><td>child + <span class="sfx">ren</span> (plural)</td><td>the ___ are affected → plural noun (অনিয়মিত বহুবচন)</td></tr>
+        <tr><td><span class="b b-pas">b</span></td><td><code class="w">cure</code></td><td><b>incurable</b></td><td><span class="pfx">in</span> + cur(e) + <span class="sfx">able</span></td><td>নেগেটিভ adj (চিকিৎসার অযোগ্য) → in- + -able (দুটোই)</td></tr>
+        <tr><td><span class="b b-pas">b</span></td><td><code class="w">repair</code></td><td><b>irreparable</b></td><td><span class="pfx">ir</span> + repar + <span class="sfx">able</span></td><td>r-এর আগে im/in নয় → ir-; + -able</td></tr>
+        <tr><td><span class="b b-pas">c</span></td><td><code class="w">easy</code></td><td><b>easily</b></td><td>easi + <span class="sfx">ly</span></td><td>verb (attained)-কে বোঝায় → adverb → y→i + -ly</td></tr>
+        <tr><td><span class="b b-pas">c</span></td><td><code class="w">happy</code></td><td><b>unhappy</b></td><td><span class="pfx">un</span> + happy</td><td>remain-এর পরে → adj; নেগেটিভ ভাব → un-</td></tr>
+        <tr><td><span class="b b-pas">c</span></td><td><code class="w">satisfy</code></td><td><b>dissatisfied</b></td><td><span class="pfx">dis</span> + satisfi + <span class="sfx">ed</span></td><td>he is not ___ → dis- + -ed (prefix+suffix দুটোই)</td></tr>
+        <tr><td><span class="b b-pas">c</span></td><td><code class="w">actual</code></td><td><b>Actually</b></td><td>actual + <span class="sfx">ly</span></td><td>বাক্যের শুরু, পুরো বাক্যকে বোঝায় → adverb → -ly + Capital</td></tr>
+        <tr><td><span class="b b-pas">c</span></td><td><code class="w">psychology</code></td><td><b>psychologically</b></td><td>psycholog + <span class="sfx">ical</span> + <span class="sfx">ly</span></td><td>verb (motivated)-কে বোঝায় → adverb → -ically</td></tr>
+        <tr><td><span class="b b-pas">d</span></td><td><code class="w">deniable</code></td><td><b>Undeniably</b></td><td><span class="pfx">un</span> + deniab(le) + <span class="sfx">ly</span></td><td>বাক্যের শুরুতে adverb → un- + -ably + Capital</td></tr>
+        <tr><td><span class="b b-pas">d</span></td><td><code class="w">rain</code></td><td><b>rainless</b></td><td>rain + <span class="sfx">less</span></td><td>নেগেটিভ adj (বৃষ্টিহীন) → -less</td></tr>
+        <tr><td><span class="b b-pas">d</span></td><td><code class="w">cold</code></td><td><b>coldness</b></td><td>cold + <span class="sfx">ness</span></td><td>the ___ of winter → noun → -ness</td></tr>
+        <tr><td><span class="b b-pas">d</span></td><td><code class="w">special</code></td><td><b>specially</b></td><td>special + <span class="sfx">ly</span></td><td>verb-কে বোঝায় → adverb → -ly</td></tr>
+        <tr><td><span class="b b-pas">d</span></td><td><code class="w">great</code></td><td><b>greatly</b></td><td>great + <span class="sfx">ly</span></td><td>suffers ___ → adverb → -ly</td></tr>
+        <tr><td><span class="b b-pas">e</span></td><td><code class="w">safe</code></td><td><b>unsafe</b></td><td><span class="pfx">un</span> + safe</td><td>নেগেটিভ adj → un-</td></tr>
+        <tr><td><span class="b b-pas">e</span></td><td><code class="w">contaminate</code></td><td><b>uncontaminated</b></td><td><span class="pfx">un</span> + contaminat(e) + <span class="sfx">ed</span></td><td>নেগেটিভ adj → un- + -ed (দুটোই)</td></tr>
+        <tr><td><span class="b b-pas">e</span></td><td><code class="w">adequate</code></td><td><b>inadequate</b></td><td><span class="pfx">in</span> + adequate</td><td>‘পর্যাপ্ত নয়’ নেগেটিভ adj → in-</td></tr>
+        <tr><td><span class="b b-pas">e</span></td><td><code class="w">poison</code></td><td><b>poisonous</b></td><td>poison + <span class="sfx">ous</span></td><td>filthy and ___ → adj → -ous</td></tr>
+        <tr><td><span class="b b-pas">e</span></td><td><code class="w">act</code></td><td><b>active</b></td><td>act + <span class="sfx">ive</span></td><td>an ___ role → adj → -ive</td></tr>
+        <tr><td><span class="b b-pas">f</span></td><td><code class="w">nature</code></td><td><b>naturally</b></td><td>natural + <span class="sfx">ly</span></td><td>verb-কে বোঝায় → adverb (nature→natural→naturally)</td></tr>
+        <tr><td><span class="b b-pas">f</span></td><td><code class="w">keep</code></td><td><b>beekeepers</b></td><td>bee + keep + <span class="sfx">er</span> + <span class="sfx">s</span></td><td>who rear bees = ব্যক্তি → -er; plural → -s</td></tr>
+        <tr><td><span class="b b-pas">f</span></td><td><code class="w">commercial</code></td><td><b>commercially</b></td><td>commercial + <span class="sfx">ly</span></td><td>verb-কে বোঝায় → adverb → -ly</td></tr>
+        <tr><td><span class="b b-pas">f</span></td><td><code class="w">government</code></td><td><b>nongovernment</b></td><td><span class="pfx">non</span> + government</td><td>‘বেসরকারি’ = সরকারি নয় → non-</td></tr>
+        <tr><td><span class="b b-pas">f</span></td><td><code class="w">produce</code></td><td><b>production</b></td><td>produc(e) + <span class="sfx">tion</span></td><td>honey ___ → noun → e বাদ, -tion</td></tr>
+        <tr><td><span class="b b-pas">g</span></td><td><code class="w">light</code></td><td><b>enlightens</b></td><td><span class="pfx">en</span> + light + <span class="sfx">en</span> + <span class="sfx">s</span></td><td>subject-এর পরে verb → en-…-en; -s (3rd person)</td></tr>
+        <tr><td><span class="b b-pas">g</span></td><td><code class="w">able</code></td><td><b>enables</b></td><td><span class="pfx">en</span> + able + <span class="sfx">s</span></td><td>It ___ a man → verb → en-; -s</td></tr>
+        <tr><td><span class="b b-pas">g</span></td><td><code class="w">light</code></td><td><b>lightning</b></td><td>light + <span class="sfx">ning</span></td><td>such as ___ and thunder → noun → -ing (বিদ্যুৎ)</td></tr>
+        <tr><td><span class="b b-pas">g</span></td><td><code class="w">civil</code></td><td><b>civilization</b></td><td>civil + <span class="sfx">ization</span></td><td>a man and ___ → noun → -ization</td></tr>
+        <tr><td><span class="b b-pas">g</span></td><td><code class="w">accord</code></td><td><b>according</b></td><td>accord + <span class="sfx">ing</span></td><td>fixed phrase: according to (preposition)</td></tr>
+        <tr><td><span class="b b-pas">h</span></td><td><code class="w">rich</code></td><td><b>enrich</b></td><td><span class="pfx">en</span> + rich</td><td>to + ___ → verb → en-</td></tr>
+        <tr><td><span class="b b-pas">h</span></td><td><code class="w">accurate</code></td><td><b>accurately</b></td><td>accurate + <span class="sfx">ly</span></td><td>knowing meanings ___ → adverb → -ly</td></tr>
+        <tr><td><span class="b b-pas">h</span></td><td><code class="w">known</code></td><td><b>unknown</b></td><td><span class="pfx">un</span> + known</td><td>the ___ words → নেগেটিভ adj → un-</td></tr>
+        <tr><td><span class="b b-pas">h</span></td><td><code class="w">specify</code></td><td><b>specific</b></td><td>specif(y) + <span class="sfx">ic</span></td><td>the ___ topic → adj → y→i, -ic</td></tr>
+        <tr><td><span class="b b-pas">h</span></td><td><code class="w">vary</code></td><td><b>various</b></td><td>vari + <span class="sfx">ous</span></td><td>___ situations → adj → y→i, -ous</td></tr>
+        <tr><td><span class="b b-pas">i</span></td><td><code class="w">study</code></td><td><b>studious</b></td><td>studi + <span class="sfx">ous</span></td><td>very ___ (student) → adj → y→i, -ous</td></tr>
+        <tr><td><span class="b b-pas">i</span></td><td><code class="w">mind</code></td><td><b>mindful</b></td><td>mind + <span class="sfx">ful</span></td><td>is always ___ to studies → adj → -ful</td></tr>
+        <tr><td><span class="b b-pas">i</span></td><td><code class="w">think</code></td><td><b>thinking</b></td><td>think + <span class="sfx">ing</span></td><td>His ___ power → noun → -ing</td></tr>
+        <tr><td><span class="b b-pas">i</span></td><td><code class="w">attentive</code></td><td><b>inattentive</b></td><td><span class="pfx">in</span> + attentive</td><td>make him ___ = অমনোযগী → নেগেটিভ adj → in-</td></tr>
+        <tr><td><span class="b b-pas">i</span></td><td><code class="w">polite</code></td><td><b>impolite</b></td><td><span class="pfx">im</span> + polite</td><td>never ___ = অভদ্র → p-এর আগে im-</td></tr>
+        <tr><td><span class="b b-pas">j</span></td><td><code class="w">parallel</code></td><td><b>unparalleled</b></td><td><span class="pfx">un</span> + parallel + <span class="sfx">ed</span></td><td>most ___ resource → adj → un- + -ed (দুটোই)</td></tr>
+        <tr><td><span class="b b-pas">j</span></td><td><code class="w">teach</code></td><td><b>Teachers</b></td><td>teach + <span class="sfx">er</span> + <span class="sfx">s</span></td><td>বাক্যের শুরু, ব্যক্তি → -er + plural -s + Capital</td></tr>
+        <tr><td><span class="b b-pas">j</span></td><td><code class="w">inform</code></td><td><b>informative</b></td><td>inform + <span class="sfx">ative</span></td><td>___ news → adj → -ative</td></tr>
+        <tr><td><span class="b b-pas">j</span></td><td><code class="w">depend</code></td><td><b>dependence</b></td><td>depend + <span class="sfx">ence</span></td><td>had ___ on → noun → -ence</td></tr>
+        <tr><td><span class="b b-pas">j</span></td><td><code class="w">measure</code></td><td><b>immeasurable</b></td><td><span class="pfx">im</span> + measur(e) + <span class="sfx">able</span></td><td>m-এর আগে im-; adj → im- + -able (দুটোই)</td></tr>
+        <tr><td><span class="b b-pas">k</span></td><td><code class="w">limit</code></td><td><b>unlimited / limitless</b></td><td><span class="pfx">un</span> + limit + <span class="sfx">ed</span> / limit + <span class="sfx">less</span></td><td>realm of ___ knowledge → নেগেটিভ adj → un-…ed অথবা -less</td></tr>
+        <tr><td><span class="b b-pas">k</span></td><td><code class="w">rich</code></td><td><b>enrich</b></td><td><span class="pfx">en</span> + rich</td><td>can ___ our mind → verb → en-</td></tr>
+        <tr><td><span class="b b-pas">k</span></td><td><code class="w">prosper</code></td><td><b>prosperity</b></td><td>prosper + <span class="sfx">ity</span></td><td>worldly ___ → noun → -ity</td></tr>
+        <tr><td><span class="b b-pas">k</span></td><td><code class="w">true</code></td><td><b>Truly</b></td><td>tru(e) + <span class="sfx">ly</span></td><td>বাক্যের শুরুতে adverb → e বাদ, -ly + Capital</td></tr>
+        <tr><td><span class="b b-pas">k</span></td><td><code class="w">develop</code></td><td><b>development</b></td><td>develop + <span class="sfx">ment</span></td><td>proper ___ of spirit → noun → -ment</td></tr>
+        <tr><td><span class="b b-pas">l</span></td><td><code class="w">major</code></td><td><b>majority</b></td><td>major + <span class="sfx">ity</span></td><td>The ___ of people → noun → -ity</td></tr>
+        <tr><td><span class="b b-pas">l</span></td><td><code class="w">fortunate</code></td><td><b>Unfortunately</b></td><td><span class="pfx">un</span> + fortunate + <span class="sfx">ly</span></td><td>বাক্যের শুরুতে adverb → un- + -ly + Capital</td></tr>
+        <tr><td><span class="b b-pas">l</span></td><td><code class="w">satisfactory</code></td><td><b>unsatisfactory</b></td><td><span class="pfx">un</span> + satisfactory</td><td>condition is ___ = অসন্তোষজনক → un-</td></tr>
+        <tr><td><span class="b b-pas">l</span></td><td><code class="w">convention</code></td><td><b>conventional</b></td><td>convention + <span class="sfx">al</span></td><td>___ method → adj → -al</td></tr>
+        <tr><td><span class="b b-pas">l</span></td><td><code class="w">success</code></td><td><b>successful</b></td><td>success + <span class="sfx">ful</span></td><td>make them ___ → adj → -ful</td></tr>
+        <tr><td><span class="b b-pas">m</span></td><td><code class="w">universe</code></td><td><b>universal</b></td><td>univers(e) + <span class="sfx">al</span></td><td>It is ___ → adj → e বাদ, -al</td></tr>
+        <tr><td><span class="b b-pas">m</span></td><td><code class="w">special</code></td><td><b>especially</b></td><td>especial + <span class="sfx">ly</span></td><td>verb-কে বোঝায় → adverb → -ly</td></tr>
+        <tr><td><span class="b b-pas">m</span></td><td><code class="w">parallel</code></td><td><b>unparalleled</b></td><td><span class="pfx">un</span> + parallel + <span class="sfx">ed</span></td><td>___ and unique → নেগেটিভ adj → un- + -ed</td></tr>
+        <tr><td><span class="b b-pas">m</span></td><td><code class="w">heaven</code></td><td><b>heavenly</b></td><td>heaven + <span class="sfx">ly</span></td><td>___ and spiritual → adj; noun+ly = adjective!</td></tr>
+        <tr><td><span class="b b-pas">m</span></td><td><code class="w">different</code></td><td><b>indifferent</b></td><td><span class="pfx">in</span> + different</td><td>a mother ___ to her children = উদাসীন → in-</td></tr>
+        <tr><td><span class="b b-pas">n</span></td><td><code class="w">grace</code></td><td><b>disgrace</b></td><td><span class="pfx">dis</span> + grace</td><td>matter of ___ → noun; নেগেটিভ ভাব → dis-</td></tr>
+        <tr><td><span class="b b-pas">n</span></td><td><code class="w">treat</code></td><td><b>maltreated / mistreated</b></td><td><span class="pfx">mal</span>/<span class="pfx">mis</span> + treat + <span class="sfx">ed</span></td><td>they are ___ = নির্যাতিত → mal-/mis- + -ed</td></tr>
+        <tr><td><span class="b b-pas">n</span></td><td><code class="w">health</code></td><td><b>unhealthy</b></td><td><span class="pfx">un</span> + health + <span class="sfx">y</span></td><td>in ___ condition → নেগেটিভ adj → un- + -y (দুটোই)</td></tr>
+        <tr><td><span class="b b-pas">n</span></td><td><code class="w">sorrow</code></td><td><b>sorrowful</b></td><td>sorrow + <span class="sfx">ful</span></td><td>It is ___ that… → adj → -ful</td></tr>
+        <tr><td><span class="b b-pas">n</span></td><td><code class="w">danger</code></td><td><b>dangerous</b></td><td>danger + <span class="sfx">ous</span></td><td>risky and ___ → adj → -ous</td></tr>
+        <tr><td><span class="b b-pas">o</span></td><td><code class="w">hero</code></td><td><b>heroic</b></td><td>hero + <span class="sfx">ic</span></td><td>the ___ sons → adj → -ic</td></tr>
+        <tr><td><span class="b b-pas">o</span></td><td><code class="w">gold</code></td><td><b>golden</b></td><td>gold + <span class="sfx">en</span></td><td>our ___ Bangla → adj → -en</td></tr>
+        <tr><td><span class="b b-pas">o</span></td><td><code class="w">live</code></td><td><b>alive</b></td><td><span class="pfx">a</span> + live</td><td>are still ___ = জীবিত → adj → a-</td></tr>
+        <tr><td><span class="b b-pas">o</span></td><td><code class="w">deed</code></td><td><b>Indeed</b></td><td><span class="pfx">in</span> + deed</td><td>বাক্যের শুরুতে adverb → in- + Capital (fixed word)</td></tr>
+        <tr><td><span class="b b-pas">o</span></td><td><code class="w">ever</code></td><td><b>forever</b></td><td><span class="pfx">for</span> + ever</td><td>remember them ___ = চিরকাল → for(e)- + ever</td></tr>
+        <tr><td><span class="b b-pas">p</span></td><td><code class="w">generate</code></td><td><b>generation</b></td><td>generat(e) + <span class="sfx">ion</span></td><td>the young ___ → noun → e বাদ, -ation</td></tr>
+        <tr><td><span class="b b-pas">p</span></td><td><code class="w">fine</code></td><td><b>define</b></td><td><span class="pfx">de</span> + fine</td><td>Many people ___ → verb → de- (define = সংজ্ঞা দেওয়া)</td></tr>
+        <tr><td><span class="b b-pas">p</span></td><td><code class="w">signify</code></td><td><b>significant</b></td><td>signify → signific + <span class="sfx">ant</span></td><td>a ___ role → adj → -ant</td></tr>
+        <tr><td><span class="b b-pas">p</span></td><td><code class="w">socialize</code></td><td><b>socialization</b></td><td>socializ(e) + <span class="sfx">ation</span></td><td>in ___ → preposition-এর পরে noun → -ation</td></tr>
+        <tr><td><span class="b b-pas">p</span></td><td><code class="w">operation</code></td><td><b>co-operation</b></td><td><span class="pfx">co</span> + operat + <span class="sfx">ion</span></td><td>and ___ = যৌথ কাজ → co- + -ation</td></tr>
+        <tr><td><span class="b b-pas">q</span></td><td><code class="w">educate</code></td><td><b>education</b></td><td>educat(e) + <span class="sfx">ion</span></td><td>purpose of ___ → noun → e বাদ, -ation</td></tr>
+        <tr><td><span class="b b-pas">q</span></td><td><code class="w">operative</code></td><td><b>co-operative</b></td><td><span class="pfx">co</span> + operat + <span class="sfx">ive</span></td><td>___ person → adj → co- + -ive</td></tr>
+        <tr><td><span class="b b-pas">q</span></td><td><code class="w">truth</code></td><td><b>truthful</b></td><td>truth + <span class="sfx">ful</span></td><td>should be ___ → adj → -ful</td></tr>
+        <tr><td><span class="b b-pas">q</span></td><td><code class="w">move</code></td><td><b>remove</b></td><td><span class="pfx">re</span> + move</td><td>to ___ the suffering (দূর করা) → verb → re-</td></tr>
+        <tr><td><span class="b b-pas">q</span></td><td><code class="w">self-reliant</code></td><td><b>self-reliance</b></td><td><span class="pfx">self</span> + reli + <span class="sfx">ance</span></td><td>attaining ___ → noun → self- + -ance</td></tr>
+        <tr><td><span class="b b-pas">r</span></td><td><code class="w">educate</code></td><td><b>education</b></td><td>educat(e) + <span class="sfx">ion</span></td><td>aim of ___ → noun → e বাদ, -ation</td></tr>
+        <tr><td><span class="b b-pas">r</span></td><td><code class="w">true</code></td><td><b>truly</b></td><td>tru(e) + <span class="sfx">ly</span></td><td>___ educated → adj-কে বোঝায় → adverb; e বাদ + -ly</td></tr>
+        <tr><td><span class="b b-pas">r</span></td><td><code class="w">mannered</code></td><td><b>well-mannered</b></td><td><span class="pfx">well</span> + manner + <span class="sfx">ed</span></td><td>should be ___ → adj → well- + -ed</td></tr>
+        <tr><td><span class="b b-pas">r</span></td><td><code class="w">truth</code></td><td><b>untruthful</b></td><td><span class="pfx">un</span> + truth + <span class="sfx">ful</span></td><td>should not be ___ → নেগেটিভ adj → un- + -ful (দুটোই)</td></tr>
+        <tr><td><span class="b b-pas">r</span></td><td><code class="w">prosper</code></td><td><b>prosperous</b></td><td>prosper + <span class="sfx">ous</span></td><td>makes a nation ___ → adj → -ous</td></tr>
+        <tr><td><span class="b b-pas">s</span></td><td><code class="w">digest</code></td><td><b>digestive</b></td><td>digest + <span class="sfx">ive</span></td><td>___ power → adj → -ive</td></tr>
+        <tr><td><span class="b b-pas">s</span></td><td><code class="w">circulate</code></td><td><b>circulation</b></td><td>circulat(e) + <span class="sfx">ion</span></td><td>blood ___ → noun → e বাদ, -ation</td></tr>
+        <tr><td><span class="b b-pas">s</span></td><td><code class="w">act</code></td><td><b>inactive</b></td><td><span class="pfx">in</span> + act + <span class="sfx">ive</span></td><td>নেগেটিভ adj (নিষ্ক্রিয়) → in- + -ive (দুটোই)</td></tr>
+        <tr><td><span class="b b-pas">s</span></td><td><code class="w">normal</code></td><td><b>abnormal</b></td><td><span class="pfx">ab</span> + normal</td><td>নেগেটিভ adj (অস্বাভাবিক) → ab-</td></tr>
+        <tr><td><span class="b b-pas">s</span></td><td><code class="w">proper</code></td><td><b>Improper</b></td><td><span class="pfx">im</span> + proper</td><td>বাক্যের শুরু, নেগেটিভ adj; p-এর আগে im- + Capital</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ================= 9. TIPS ================= -->
+<section id="tips">
+  <h2>9️⃣ পরীক্ষার হলের কৌশল ও সাধারণ ভুল 🏆</h2>
+  <div class="steps">
+    <div class="step st1">
+      <h4>✅ করবে</h4>
+      <ul>
+        <li>আগে <b>পুরো বাক্যটি</b> পড়ে অর্থ বোঝো — তারপর ঘর পূরণ করো</li>
+        <li>ঘরের <b>আগে-পরের শব্দ</b> দেখে part of speech ঠিক করো (৩ ধাপ)</li>
+        <li>উত্তর সবসময় <b>bracket-এর শব্দ থেকেই</b> বানাতে হবে — নতুন শব্দ আনা যাবে না</li>
+        <li>এক ঘরে <b>prefix + suffix দুটোই</b> লাগতে পারে — খেয়াল রাখো</li>
+        <li>সব ঘর ভরার পর একবার পুরো passage পড়ে মিলিয়ে নাও</li>
+      </ul>
+    </div>
+    <div class="step st2">
+      <h4>❌ এই ভুলগুলো করবে না</h4>
+      <ul>
+        <li>capital letter ভুলে যাওয়া (বাক্যের শুরুর ঘর: <b>U</b>nfortunately)</li>
+        <li>easily-কে <i>easely</i>, truly-কে <i>truely</i> লেখা</li>
+        <li>heavenly-কে adverb ভেবে ঘরে বসানো</li>
+        <li>3rd person verb-এ -s বাদ দেওয়া (enrich → enriche<b>s</b>)</li>
+        <li>plural ঘরে -s বাদ দেওয়া (beekeeper<b>s</b>, teacher<b>s</b>)</li>
+        <li>মাঝে মাঝে affix-ই লাগে না — children (শুধু plural), define, remove — সব ঘরে অপ্রয়োজনে un- বসিয়ে দেওয়া</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="mem">
+    <b class="t">🧠 এক নজরে মুখস্থ করার সারণি</b>
+    <b>Adjective চাই:</b> <span class="b b-suf">-ful -less -ous -able -al -ive -ic -ant -en -y -ed</span><br>
+    <b>Noun চাই:</b> <span class="b b-suf">-tion -ment -ness -ity -er/-or -ance/-ence -ing</span><br>
+    <b>Adverb চাই:</b> <span class="b b-suf">-ly -ally</span> &nbsp;|&nbsp; <b>Verb চাই:</b> <span class="b b-pre">en-</span> <span class="b b-suf">-en -ize</span><br>
+    <b>নেগেটিভ চাই:</b> <span class="b b-pre">un- in- im- ir- il- dis- non-</span> <span class="b b-suf">-less</span> &nbsp;|&nbsp;
+    <b>বেশি:</b> <span class="b b-pre">over-</span> &nbsp; <b>আবার:</b> <span class="b b-pre">re-</span> &nbsp; <b>একসাথে:</b> <span class="b b-pre">co-</span> &nbsp; <b>নিজে:</b> <span class="b b-pre">self-</span>
+  </div>
+</section>
+
+<div class="note printHelp">
+  <b class="t">🖨️ PDF হিসেবে সেভ করবে যেভাবে</b>
+  ① উপরের বা ডান-নিচের <b>“প্রিন্ট করো / PDF সেভ করো”</b> বাটনে ক্লিক করো (অথবা কিবোর্ডে <b>Ctrl + P</b> চাপো)।<br>
+  ② প্রিন্ট ডায়ালগের <b>Destination / প্রিন্টার</b> তালিকা থেকে <b>“Save as PDF”</b> নির্বাচন করো — Chrome-এ “Save as PDF”, Edge/Firefox-এ “Microsoft Print to PDF” / “Save to PDF” নামে থাকে।<br>
+  ③ <b>Save</b> বাটনে ক্লিক করে ফাইল রাখার জায়গা বেছে নাও — পুরো গাইডটি (রঙিন চিহ্নসহ) PDF ফাইল হয়ে সেভ হয়ে যাবে ✅<br>
+  🖨️ কাগজে ছাপতে চাইলে Destination-এ তোমার প্রিন্টারটি বেছে নিয়ে Print চাপলেই হবে।
+</div>
+
+<footer>
+  📗 Alikdadam Ideal School And College — English Second Paper (Class 9–10) “Suffixes or Prefixes” শীটের বিশ্লেষণ থেকে তৈরি শিক্ষার্থীদের গাইড।<br>
+  🖨️ প্রিন্ট বাটন বা Ctrl + P → Destination: “Save as PDF” দিয়ে সরাসরি PDF ফাইল তৈরি করা যাবে।
+</footer>
+
+</div>
+
+<button class="print-fab" onclick="doPrint()" type="button" title="প্রিন্ট / PDF সেভ">
+  <span class="ico">🖨️</span>
+  <span><b>প্রিন্ট করো</b><small>বা PDF হিসেবে সেভ করো</small></span>
+</button>
+<div class="pToast" id="pToast">💡 টিপ: আসছে এমন প্রিন্ট ডায়ালগে <b>Destination → “Save as PDF”</b> বেছে নিলে এই পেজটি সরাসরি <b>PDF ফাইল</b> হয়ে সেভ হবে। 🖨️</div>
+
+<script>
+function doPrint(){
+  // PDF সেভ করার টিপ দেখিয়ে তারপর প্রিন্ট ডায়ালগ খোলা হয় (সেখানে Destination: Save as PDF)
+  var t = document.getElementById('pToast');
+  t.style.display = 'block';
+  setTimeout(function(){ window.print(); }, 800);
+  setTimeout(function(){ t.style.display = 'none'; }, 5000);
+}
+function filterTab(){
+  var q=document.getElementById('q').value.toLowerCase().trim();
+  var rows=document.getElementById('rows').getElementsByTagName('tr');
+  var n=0;
+  for(var i=0;i<rows.length;i++){
+    var t=rows[i].textContent.toLowerCase();
+    var show=(q==='')||(t.indexOf(q)!==-1);
+    rows[i].style.display=show?'':'none';
+    if(show)n++;
+  }
+  document.getElementById('cnt').textContent='দেখানো হচ্ছে '+n+' টি ঘর (মোট '+rows.length+')';
+}
+filterTab();
+</script>
+</body>
+</html>

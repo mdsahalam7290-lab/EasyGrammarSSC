@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Connectors — Grammar Rules (সহজ বাংলায়)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', 'SolaimanLipi', 'Nirmala UI', sans-serif;
+    background: #f0f4f8;
+    color: #2d3748;
+    line-height: 1.8;
+    padding: 20px;
+  }
+  .container {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  header {
+    background: linear-gradient(135deg, #2b6cb0, #3182ce);
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  }
+  header h1 { font-size: 1.8rem; margin-bottom: 8px; }
+  header p { font-size: 1rem; opacity: 0.95; }
+
+  .toc {
+    background: #fff;
+    padding: 20px 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    border-left: 5px solid #3182ce;
+  }
+  .toc h2 { font-size: 1.2rem; color: #2b6cb0; margin-bottom: 12px; }
+  .toc ol { padding-left: 22px; }
+  .toc li { margin-bottom: 6px; }
+  .toc a { color: #2b6cb0; text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
+
+  .rule-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    border-top: 4px solid #3182ce;
+  }
+  .rule-card h2 {
+    color: #2c5282;
+    font-size: 1.35rem;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .rule-card h2 .num {
+    background: #3182ce;
+    color: #fff;
+    width: 34px; height: 34px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center; justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+  .rule-card .bn-rule {
+    background: #ebf8ff;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin: 12px 0;
+    font-size: 1.02rem;
+  }
+  .rule-card .en-rule {
+    background: #f7fafc;
+    padding: 10px 14px;
+    border-left: 3px solid #3182ce;
+    margin: 10px 0;
+    font-style: italic;
+    color: #4a5568;
+  }
+  .connectors-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0;
+  }
+  .connector-tag {
+    background: #3182ce;
+    color: white;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    font-weight: 600;
+  }
+  .examples {
+    margin-top: 15px;
+  }
+  .examples h4 {
+    color: #2c5282;
+    margin-bottom: 8px;
+    font-size: 1rem;
+  }
+  .example {
+    background: #f0fff4;
+    border-left: 3px solid #38a169;
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 0 6px 6px 0;
+  }
+  .example .en { color: #22543d; font-weight: 500; }
+  .example .bn { color: #2f855a; font-size: 0.95rem; }
+  .highlight { color: #c53030; font-weight: bold; }
+
+  .tip {
+    background: #fffbeb;
+    border-left: 4px solid #d69e2e;
+    padding: 12px 16px;
+    margin-top: 15px;
+    border-radius: 0 6px 6px 0;
+    font-size: 0.96rem;
+  }
+  .tip strong { color: #b7791f; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 0.95rem;
+  }
+  table th, table td {
+    border: 1px solid #cbd5e0;
+    padding: 10px 12px;
+    text-align: left;
+  }
+  table th {
+    background: #2b6cb0;
+    color: white;
+  }
+  table tr:nth-child(even) { background: #f7fafc; }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    color: #718096;
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 600px) {
+    header h1 { font-size: 1.4rem; }
+    .rule-card { padding: 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>📘 Connectors — Grammar Rules</h1>
+  <p>শিক্ষার্থীদের জন্য সহজ বাংলায় ব্যাখ্যা ও উদাহরণসহ</p>
+</header>
+
+<div class="toc">
+  <h2>📋 সূচিপত্র (Table of Contents)</h2>
+  <ol>
+    <li><a href="#r1">Relative Pronoun — which / that / who / what</a></li>
+    <li><a href="#r2">Conjunction of Contrast — though / although / but / however / yet</a></li>
+    <li><a href="#r3">Cause/Reason — because / as / since / for / because of</a></li>
+    <li><a href="#r4">Result/Effect — so / therefore / thus / hence / as a result</a></li>
+    <li><a href="#r5">Correlative Conjunction — not only...but also / both...and / neither...nor</a></li>
+    <li><a href="#r6">Conditional — if / unless</a></li>
+    <li><a href="#r7">Time & Sequence — when / firstly / then / finally</a></li>
+    <li><a href="#r8">Addition — and / moreover / furthermore / besides / in addition</a></li>
+    <li><a href="#r9">Example/Illustration — for example / for instance</a></li>
+    <li><a href="#r10">Comparison — than / as...as</a></li>
+    <li><a href="#r11">Apposition/Emphasis — in fact / actually / that (noun clause)</a></li>
+    <li><a href="#r12">Otherwise (নতুবা / অন্যথায়)</a></li>
+  </ol>
+</div>
+
+<!-- 1. Relative Pronouns -->
+<div class="rule-card" id="r1">
+  <h2><span class="num">১</span> Relative Pronoun (সম্বন্ধবাচক সর্বনাম)</h2>
+  <div class="connectors-list">
+    <span class="connector-tag">which</span>
+    <span class="connector-tag">that</span>
+    <span class="connector-tag">who</span>
+    <span class="connector-tag">whom</span>
+    <span class="connector-tag">what</span>
+  </div>
+  <div class="bn-rule">
+    <strong>নিয়ম:</strong> কোনো <em>বিশেষ্য (noun)</em>-এর পরে সেই বিশেষ্য সম্পর্কে অতিরিক্ত তথ্য দিতে বা দুটি বাক্যকে যুক্ত করতে <strong>which, that, who</strong> ব্যবহৃত হয়।
+    <ul style="margin-top:8px; padding-left:20px;">
+      <li><strong>which</strong> → বস্তু, প্রাণী বা পূর্ববর্তী কোনো কাজ/ঘটনার জন্য</li>
+      <li><strong>who</strong> → মানুষের জন্য (subject হিসেবে)</li>
+      <li><strong>that</strong> → মানুষ ও বস্তু উভয়ের জন্য (সাধারণত defining clause-এ)</li>
+      <li><strong>what</strong> → "যা" অর্থে; পূর্বে কোনো noun না থাকলে</li>
+    </ul>
+  </div>
+  <div class="en-rule">A relative pronoun connects a clause to a noun/antecedent and functions as subject/object inside that clause.</div>
+  <div class="examples">
+    <h4>উদাহরণ:</h4>
+    <div class="example">
+      <span class="en">Facebook is a social medium <span class="highlight">which</span> is very popular.</span><br>
+      <span class="bn">ফেসবুক একটি সামাজিক মাধ্যম যা খুব জনপ্রিয়।</span>
+    </div>
+    <div class="example">
+      <span class="en">The editor <span class="highlight">who</span> is selected by the committee invites writings.</span><br>
+      <span class="bn">সম্পাদক, যিনি কমিটি দ্বারা নির্বাচিত হন, লেখা আমন্ত্রণ জানান।</span>
+    </div>
+    <div class="example">
+      <span class="en">Now we can know <span class="highlight">what</span> is happening in the other corner of the world.</span><br>
+      <span class="bn">এখন আমরা জানতে পারি পৃথিবীর অন্য প্রান্তে কী ঘটছে।</span>
+    </div>
+    <div class="example">
+      <span class="en">All <span class="highlight">that</span> glitters is not gold.</span><br>
+      <span class="bn">যা চকচক করে তা সব সোনা নয়।</span>
+    </div>
+  </div>
+  <div class="tip">💡 <strong>মনে রাখুন:</strong> "All" এর পর সর্বদা <strong>that</strong> বসে (which নয়)। আর পূর্বে antecedent (যে noun-কে নির্দেশ করা হচ্ছে) না থাকলে <strong>what</strong> ব্যবহার করতে হয়।</div>
+</div>
+
+<!-- 2. Contrast -->
+<div class="rule-card" id="r2">
+  <h2><span class="num">২</span> Contrast / Concession (বৈসাদৃশ্য / সত্ত্বেও)</h2>
+  <div class="connectors-list">
+    <span class="connector-tag">Though / Although</span>
+    <span class="connector-tag">But</span>
+    <span class="connector-tag">However</span>
+    <span class="connector-tag">Yet</span>
+    <span class="connector-tag">Whereas</span>
+  </div>
+  <div class="bn-rule">
+    <strong>নিয়ম:</strong> দুটি বাক্যের মধ্যে বৈপরীত্য, বিরোধ বা "হওয়া সত্ত্বেও" অর্থ প্রকাশ করতে এই connectors ব্যবহৃত হয়।
+    <ul style="margin-top:8px; padding-left:20px;">
+      <li><strong>Though / Although</strong> → দুটি clause-এর মাঝখানে বা বাক্যের শুরুতে বসে; "যদিও / হওয়া সত্ত্বেও"</li>
+      <li><strong>But</strong> → দুটি স্বাধীন বাক্যের মাঝখানে কমা (,) দিয়ে বা semicolon-এর পরে; "কিন্তু"</li>
+      <li><strong>However</strong> → sentence-এর শুরুতে কমা দিয়ে; "তবুও / যাহোক"</li>
+      <li><strong>Yet</strong> → "তথাপি / তবুও"</li>
+      <li><strong>Whereas</strong> → "যেখানে / অথচ" — সরাসরি তুলনার জন্য</li>
+    </ul>
+  </div>
+  <div class="en-rule">These connectors join two clauses that express opposite or unexpected ideas.</div>
+  <div class="examples">
+    <h4>উদাহরণ:</h4>
+    <div class="example">
+      <span class="en"><span class="highlight">Though</span> it provides various information, all do not use it positively.</span><br>
+      <span class="bn">যদিও এটি বিভিন্ন তথ্য দেয়, সবাই এটি ইতিবাচকভাবে ব্যবহার করে না।</span>
+    </div>
+    <div class="example">
+      <span class="en">Bangladesh is a small country, <span class="highlight">but</span> it has a large population.</span><br>
+      <span class="bn">বাংলাদেশ একটি ছোট দেশ, কিন্তু এর বিশাল জনসংখ্যা আছে।</span>
+    </div>
+    <div class="example">
+      <span class="en"><span class="highlight">However</span>, in reality, they do not get their dues.</span><br>
+      <span class="bn">যাহোক, বাস্তবে তারা তাদের প্রাপ্য পায় না।</span>
+    </div>
+    <div class="example">
+      <span class="en">Life of a man is not very peaceful, <span class="highlight">yet</span> honesty can open a door of peace.</span><br>
+      <span class="bn">মানুষের জীবন খুব শান্তিপূর্ণ নয়, তথাপি সততা শান্তির দরজা খুলে দিতে পারে।</span>
+    </div>
+  </div>
+  <div class="tip">⚠️ <strong>সতর্কতা:</strong> <strong>Though/Although</strong> এবং <strong>But</strong> একসাথে একই বাক্যে ব্যবহার করা যায় না! ভুল: "Though he is poor, but he is honest." সঠিক: "Though he is poor, he is honest." অথবা "He is poor, but he is honest."</div>
+</div>
+
+<!-- 3. Cause/Reason -->
+<div class="rule-card" id="r3">
+  <h2><span class="num">৩</span> Cause / Reason (কারণ)</h2>
+  <div class="connectors-list">
+    <span class="connector-tag">because</span>
+    <span class="connector-tag">as</span>
+    <span class="connector-tag">since</span>
+    <span class="connector-tag">for</span>
+    <span class="connector-tag">because of / owing to</span>
+  </div>
+  <div class="bn-rule">
+    <strong>নিয়ম:</strong> কোনো কাজ বা ঘটনার কারণ ব্যাখ্যা করতে এই connectors ব্যবহৃত হয়।
+    <ul style="margin-top:8px; padding-left:20px;">
+      <li><strong>because</strong> → সবচেয়ে শক্তিশালী কারণ সূচক; প্রশ্নের উত্তরে</li>
+      <li><strong>as / since</strong> → কারণটি স্পষ্ট বা সুপরিচিত হলে</li>
+      <li><strong>for</strong> → অপেক্ষাকৃত আনুষ্ঠানিক; নতুন তথ্য যোগ করে</li>
+      <li><strong>because of / owing to</strong> → এদের পরে <strong>noun/gerund</strong> বসে (clause নয়)</li>
+    </ul>
+  </div>
+  <div class="en-rule">Because/As/Since introduce an adverbial clause of reason. "Because of" is a preposition and takes a noun/gerund, not a clause.</div>
+  <div class="examples">
+    <h4>উদাহরণ:</h4>
+    <div class="example">
+      <span class="en">Trees are very important <span class="highlight">because</span> they produce oxygen.</span><br>
+      <span class="bn">গাছ খুব গুরুত্বপূর্ণ কারণ তারা অক্সিজেন উৎপন্ন করে।</span>
+    </div>
+    <div class="example">
+      <span class="en">The publication is not easy <span class="highlight">as</span> it needs time, energy and money.</span><br>
+      <span class="bn">প্রকাশনা সহজ নয় কারণ এতে সময়, শক্তি ও অর্থ লাগে।</span>
+    </div>
+    <div class="example">
+      <span class="en"><span class="highlight">Since</span> the morning air is fresh, it keeps us healthy.</span><br>
+      <span class="bn">যেহেতু সকালের বাতাস তাজা, তা আমাদের সুস্থ রাখে।</span>
+    </div>
+    <div class="example">
+      <span class="en">The world has turned into a global village <span class="highlight">because of</span> the improvement of technology.</span><br>
+      <span class="bn">প্রযুক্তির উন্নতির কারণে পৃথিবী বিশ্বগ্রামে পরিণত হয়েছে।</span>
+    </div>
+  </div>
+  <div class="tip">💡 <strong>পার্থক্য:</strong> Because of + noun (phrase) → "because of <u>rain</u>"। Because + clause → "because <u>it is raining</u>"।</div>
+</div>
+
+<!-- 4. Result/Effect -->
+<div class="rule-card" id="r4">
+  <h2><span class="num">৪</span> Result / Effect (ফলাফল)</h2>
+  <div class="connectors-list">
+    <span class="connector-tag">So</span>
+    <span class="connector-tag">Therefore</span>
+    <span class="connector-tag">Thus</span>
+    <span class="connector-tag">Hence</span>
+    <span class="connector-tag">As a result</span>
+    <span class="connector-tag">Consequently</span>
+    <span class="connector-tag">That's why</span>
+  </div>
+  <div class="bn-rule">
+    <strong>নিয়ম:</strong> পূর্ববর্তী বাক্যে বর্ণিত কারণের ফলাফল বা পরিণতি বোঝাতে এই connectors ব্যবহৃত হয়।
+    <ul style="margin-top:8px; padding-left:20px;">
+      <li><strong>So</strong> → সবচেয়ে সাধারণ ও অনানুষ্ঠানিক; "তাই"</li>
+      <li><strong>Therefore / Hence / Thus</strong> → আনুষ্ঠানিক রচনা বা যুক্তিমূলক লেখায়; "সুতরাং / অতএব"</li>
+      <li><strong>As a result / Consequently</strong> → "ফলে / ফলস্বরূপ"</li>
+      <li><strong>That's why</strong> → "এই কারণে / সেজন্য"</li>
+    </ul>
+    এগুলো সাধারণত দুটি স্বাধীন বাক্যের মাঝখানে বা নতুন বাক্যের শুরুতে বসে এবং পরে কমা (,) বসে।
+  </div>
+  <div class="en-rule">These are conjunctive adverbs showing the consequence of a previously stated cause. They are usually followed by a comma.</div>
+  <div class="examples">
+    <h4>উদাহরণ:</h4>
+    <div class="example">
+      <span class="en"><span class="highlight">Therefore</span>, we should plant more trees for our own sake.</span><br>
+      <span class="bn">অতএব, আমাদের নিজেদের স্বার্থে আরও বেশি করে গাছ লাগানো উচিত।</span>
+    </div>
+    <div class="example">
+      <span class="en"><span class="highlight">As a result</span>, it will enhance the greenhouse effect.</span><br>
+      <span class="bn">ফলস্বরূপ, এটি গ্রিনহাউস প্রভাব বাড়িয়ে তুলবে।</span>
+    </div>
+    <div class="example">
+      <span class="en"><span class="highlight">So</span>, we should never be dishonest in our life.</span><br>
+      <span class="bn">তাই, জীবনে কখনো অসৎ হওয়া উচিত নয়।</span>
+    </div>
+    <div class="example">
+      <span class="en"><span class="highlight">Thus</span>, technology transforms culture and develops it.</span><br>
+      <span class="bn">এইভাবে, প্রযুক্তি সংস্কৃতিকে রূপান্তরিত করে এবং বিকশিত করে।</span>
+    </div>
+  </div>
+  <div class="tip">💡 <strong>লেখার টিপস:</strong> পরীক্ষার রচনায় "So" বারবার না লিখে <strong>Therefore, Hence, Thus, Consequently</strong> ব্যবহার করলে বেশি নম্বর পাওয়া যায়।</div>
+</div>
+
+<!-- 5. Correlative Conjunctions -->
+<div class="rule-card" id="r5">
+  <h2><span class="num">৫</span> Correlative Conjunction (যুগলবন্দী সংযোজক)</h2>
+  <div class="connectors-list">
+    <span class="connector-tag">not only...but also</span>
+    <span class="connector-tag">both...and</span>
+    <span class="connector-tag">neither...nor</span>
+    <span class="connector-tag">either...or</span>
+  </div>
+  <div class="bn-rule">
+    <strong>নিয়ম:</strong> যখন দুটি সমজাতীয় পদ, বাক্যাংশ বা উপবাক্যকে যুক্ত করতে হয়, তখন এই জোড়া সংযোজকগুলো ব্যবহৃত হয়।
+    <ul style="margin-top:8px; padding-left:20px;">
+      <li><strong>not only...but also</strong> → "শুধু...নয় বরং...ও"; দুটির মধ্যে দ্বিতীয়টির ওপর গুরুত্ব</li>
+      <li><strong>both...and</strong> → "উভয়ই...এবং"; দুটি বিষয়ই অন্তর্ভুক্ত</li>
+      <li><strong>neither...nor</strong> → "না...না"; দুটির কোনোটিই নয়</li>
+    </ul>
+  </div>
+  <div class="en-rule">Correlative conjunctions come in pairs and must be placed just before the words/phrases they join. The structure after both parts must be parallel (same grammatical form).</div>
+  <table>
+    <tr><th>Connector</th><th>অর্থ</th><th>ব্যবহার</th></tr>
+    <tr><td>not only...but also</td><td>শুধু...নয় বরং...ও</td><td>দুটি বিষয়ের দ্বিতীয়টিকে গুরুত্ব দিতে</td></tr>
+    <tr><td>both...and</td><td>...এবং...উভয়ই</td><td>দুটি বিষয়কে সমান গুরুত্বে যুক্ত করতে</td></tr>
+    <tr><td>neither...nor</td><td>না...না</td><td>দুটির কোনোটিই নয় বোঝাতে</td></tr>
+  </table>
+  <div class="examples">
+    <h4>উদাহরণ:</h4>
+    <div class="example">
+      <span class="en">It creates <span class="highlight">not only</span> misunderstanding <span class="highlight">but also</span> destroys social peace.</span><br>
+      <span class="bn">এটি শুধু ভুল বোঝাবুঝি সৃষ্টি করে না বরং সামাজিক শান্তি নষ্ট করে।</span>
+    </div>
+    <div class="example">
+      <span class="en">A teacher is <span class="highlight">both</span> a guide <span class="highlight">and</span> a pioneer.</span><br>
+      <span class="bn">একজন শিক্ষক একজন পথপ্রদর্শক এবং অগ্রদূত উভয়ই।</span>
+    </div>
+    <div class="example">
+      <span class="en">Children can <span class="highlight">neither</span> sleep <span class="highlight">nor</span> read.</span><br>
+      <span class="bn">শিশুরা না পারে ঘুমাতে না পারে পড়তে।</span>
+    </div>
+    <div class="example">
+      <span class="en">It is good for health <span class="highlight">both</span> physically <span class="highlight">and</span> mentally.</span><br>
+      <span class="bn">এটি শারীরিক ও মানসিক উভয় দিক থেকেই স্বাস্থ্যের জন্য ভালো।</span>
+    </div>
+  </div>
+  <div class="tip">💡 <strong>Parallel Structure:</strong> not only-এর পর যে grammatical form বসবে, but also-এর পরও একই form বসাতে হবে। যেমন: "She is not only <u>intelligent</u> but also <u>hardworking</u>" (দুটোই adjective)।</div>
+</div>
+
+<!-- 6. Conditional -->
+<div class="rule-card" id="r6">
+  <h2><span class="num">৬</span> Conditional (শর্তসাপেক্ষ)</h2>
+  <div class="connectors-list">
+    <span class="connector-tag">If</span>
+    <span class="connector-tag">Unless</span>
+  </div>
+  <div class="bn-rule">
+    <strong>নিয়ম:</strong> কোনো কাজ ঘটার শর্ত প্রকাশ করতে <strong>if</strong> এবং "যদি না" / "না করলে" অর্থে <strong>unless</strong> ব্যবহৃত হয়।
+    <ul style="margin-top:8px; padding-left:20px;">
+      <li><strong>If + present indefinite,</strong> main clause + future (first conditional): "If you work hard, you will succeed."</li>
+      <li><strong>Unless</strong> = <strong>if...not</strong>; অর্থাৎ unless-এর পরের clause-এ সাধারণত <strong>not</strong> বসে না।</li>
+    </ul>
+  </div>
+  <div class="en-rule">"If" introduces a condition. "Unless" means "except if" or "if not" and is negative in sense — it is not usually followed by "not".</div>
+  <div class="examples">
+    <h4>উদাহরণ:</h4>
+    <div class="example">
+      <span class="en"><span class="highlight">If</span> we want to develop the country, we must control population growth.</span><br>
+      <span class="bn">যদি আমরা দেশকে উন্নত করতে চাই, জনসংখ্যা বৃদ্ধি নিয়ন্ত্রণ করতে হবে।</span>
+    </div>
+    <div class="example">
+      <span class="en"><span class="highlight">Unless</span> trees are planted, our country will turn into a desert.</span><br>
+      <span class="bn">গাছ না লাগানো হলে (যদি না লাগানো হয়), আমাদের দেশ মরুভূমিতে পরিণত হবে।</span>
+    </div>
+    <div class="example">
+      <span class="en"><span class="highlight">If</span> he neglects his duties, social discipline will break down.</span><br>
+      <span class="bn">যদি সে তার কর্তব্যে অবহেলা করে, সামাজিক শৃঙ্খলা ভেঙে পড়বে।</span>
+    </div>
+  </div>
+  <div class="tip">💡 <strong>সহজ মনে রাখার উপায়:</strong> Unless = if not। তাই "Unless you do not work hard" — ভুল! সঠিক: "Unless you work hard, you will fail."</div>
+</div>
+
+<!-- 7. Time & Sequence -->
+<div class="rule-card" id="r7">
+  <h2><span class="num">৭</span> Time & Sequence (সময় ও ক্রম)</h2>
+  <div class="connectors-list">
+    <span class="connector-tag">when</span>
+    <span class="connector-tag">while</span>
+    <span class="connector-tag">Firstly</span>
+    <span class="connector-tag">Then</span>
+    <span class="connector-tag">Finally</span>
+    <span class="connector-tag">Eventually</span>
+    <span class="connector-tag">Now</span>
+  </div>
+  <div class="bn-rule">
+    <strong>নিয়ম:</strong>
+    <ul style="margin-top:8px; padding-left:20px;">
+      <li><strong>when</strong> → সময় নির্দেশক subordinate clause; "যখন"</li>
+      <li><strong>while</strong> → দুটি কাজ একই সময়ে ঘটলে; "যখন...তখন"</li>
+      <li><strong>Firstly / First of all</strong> → ক্রম বা তালিকার শুরুতে; "প্রথমত / সর্বপ্রথম"</li>
+      <li><strong>Then / Secondly</strong> → পরের ধাপ; "তারপর / দ্বিতীয়ত"</li>
+      <li><strong>Finally / Eventually / At last</strong> → শেষ ধাপ; "অবশেষে / সবশেষে"</li>
+    </ul>
+  </div>
+  <div class="en-rule">These connectors show when something happens or the order in which events/ideas occur.</div>
+  <div class="examples">
+    <h4>উদাহরণ:</h4>
+    <div class="example">
+      <span class="en">Time is coming <span class="highlight">when</span> there will be no tree left for us.</span><br>
+      <span class="bn">এমন সময় আসছে যখন আমাদের জন্য কোনো গাছ থাকবে না।</span>
+    </div>
+    <div class="example">
+      <span class="en"><span class="highlight">Firstly</span>, a magazine committee is formed. <span class="highlight">Then</span> the editor invites writings. <span class="highlight">Finally</span>, good writings are selected.</span><br>
+      <span class="bn">প্রথমত, একটি ম্যাগাজিন কমিটি গঠন করা হয়। তারপর সম্পাদক লেখা আমন্ত্রণ জানান। সবশেষে, ভালো লেখা নির্বাচন করা হয়।</span>
+    </div>
+    <div class="example">
+      <span class="en"><span class="highlight">Eventually</span>, technology transforms culture and develops it.</span><br>
+      <span class="bn">শেষ পর্যন্ত, প্রযুক্তি সংস্কৃতিকে রূপান্তরিত ও বিকশিত করে।</span>
+    </div>
+  </div>
+  <div class="tip">💡 <strong>When vs While:</strong> When — ছোট বা হঠাৎ কাজের জন্য ("When I saw him, I called him")। While — দীর্ঘ সময় ধরে চলা কাজের জন্য ("While I was reading, he came in")।</div>
+</div>
+
+<!-- 8. Addition -->
+<div class="rule-card" id="r8">
+  <h2><span class="num">৮</span> Addition / Enumeration (সংযোজন / অতিরিক্ত তথ্য)</h2>
+  <div class="connectors-list">
+    <span class="connector-tag">and</span>
+    <span class="connector-tag">Moreover</span>
+    <span class="connector-tag">Furthermore</span>
+    <span class="connector-tag">Besides</span>
+    <span class="connector-tag">In addition</span>
+    <span class="connector-tag">Again</span>
+    <span class="connector-tag">Also</span>
+  </div>
+  <div class="bn-rule">
+    <strong>নিয়ম:</strong> পূর্ববর্তী বাক্যে বর্ণিত বিষয়ের সাথে নতুন বা অতিরিক্ত তথ্য যোগ করতে এই connectors ব্যবহৃত হয়।
+    <ul style="margin-top:8px; padding-left:20px;">
+      <li><strong>and</strong> → সবচেয়ে সাধারণ; সমজাতীয় শব্দ বা বাক্য যোগ করে</li>
+      <li><strong>Moreover / Furthermore / Besides / In addition</strong> → "অধিকন্তু / তাছাড়া / উপরন্তু"; নতুন বাক্যের শুরুতে কমা দিয়ে</li>
+      <li><strong>Again</strong> → "পুনরায় / আবার"; অতিরিক্ত যুক্তি হিসেবে</li>
+    </ul>
+  </div>
+  <div class="en-rule">Additive connectors introduce extra information that supports or continues the previous point.</div>
+  <div class="examples">
+    <h4>উদাহরণ:</h4>
+    <div class="example">
+      <span class="en">A great number of people are poor <span class="highlight">and</span> illiterate.</span><br>
+      <span class="bn">বিপুল সংখ্যক মানুষ দরিদ্র এবং নিরক্ষর।</span>
+    </div>
+    <div class="example">
+      <span class="en">Our country is industrially backward. <span class="highlight">Moreover</span>, our education system fails to give an independent start.</span><br>
+      <span class="bn">আমাদের দেশ শিল্পে পশ্চাৎপদ। অধিকন্তু, আমাদের শিক্ষাব্যবস্থা স্বাধীন জীবন শুরু করতে ব্যর্থ হয়।</span>
+    </div>
+    <div class="example">
+      <span class="en"><span class="highlight">Furthermore</span>, our students and youths have a false sense of dignity.</span><br>
+      <span class="bn">উপরন্তু, আমাদের ছাত্র ও যুবকদের মধ্যে মর্যাদার মিথ্যা বোধ রয়েছে।</span>
+    </div>
+    <div class="example">
+      <span class="en"><span class="highlight">Besides</span>, knowledge of nutritive value of food can help solve the problem.</span><br>
+      <span class="bn">তাছাড়া, খাদ্যের পুষ্টিগুণ সম্পর্কে জ্ঞান সমস্যা সমাধানে সাহায্য করতে পারে।</span>
+    </div>
+  </div>
+</div>
+
+<!-- 9. Example -->
+<div class="rule-card" id="r9">
+  <h2><span class="num">৯</span> Example / Illustration (উদাহরণ)</h2>
+  <div class="connectors-list">
+    <span class="connector-tag">For example</span>
+    <span class="connector-tag">For instance</span>
+    <span class="connector-tag">To illustrate</span>
+    <span class="connector-tag">such as</span>
+  </div>
+  <div class="bn-rule">
+    <strong>নিয়ম:</strong> পূর্ববর্তী বক্তব্যকে সমর্থন বা ব্যাখ্যা করার জন্য উদাহরণ উপস্থাপন করতে এই connectors ব্যবহৃত হয়।
+    <ul style="margin-top:8px; padding-left:20px;">
+      <li><strong>For example / For instance</strong> → নতুন বাক্যের শুরুতে বা মাঝখানে; "উদাহরণস্বরূপ"</li>
+      <li><strong>such as</strong> → noun-এর ঠিক পরে; "যেমন"</li>
+      <li><strong>To illustrate</strong> → "উদাহরণ দিয়ে ব্যাখ্যা করার জন্য"</li>
+    </ul>
+  </div>
+  <div class="en-rule">These connectors introduce a specific example or instance that clarifies a general statement.</div>
+  <div class="examples">
+    <h4>উদাহরণ:</h4>
+    <div class="example">
+      <span class="en">We can solve the problem by changing our habit. <span class="highlight">For example</span>, we can take potato instead of rice.</span><br>
+      <span class="bn">আমরা অভ্যাস পরিবর্তন করে সমস্যার সমাধান করতে পারি। উদাহরণস্বরূপ, আমরা ভাতের বদলে আলু খেতে পারি।</span>
+    </div>
+    <div class="example">
+      <span class="en">There are many reasons behind it. <span class="highlight">For example</span>, our country is industrially backward.</span><br>
+      <span class="bn">এর পেছনে অনেক কারণ রয়েছে। উদাহরণস্বরূপ, আমাদের দেশ শিল্পে পশ্চাৎপদ।</span>
+    </div>
+  </div>
+</div>
+
+<!-- 10. Comparison -->
+<div class="rule-card" id="r10">
+  <h2><span class="num">১০</span> Comparison (তুলনা)</h2>
+  <div class="connectors-list">
+    <span class="connector-tag">than</span>
+    <span class="connector-tag">as</span>
+    <span class="connector-tag">as...as</span>
+  </div>
+  <div class="bn-rule">
+    <strong>নিয়ম:</strong>
+    <ul style="margin-top:8px; padding-left:20px;">
+      <li><strong>than</strong> → comparative degree-এর পরে তুলনা করতে; "-এর চেয়ে"</li>
+      <li><strong>as</strong> → "মতো / হিসেবে"; উপমা বা ভূমিকা বোঝাতে</li>
+      <li><strong>as...as</strong> → সমান তুলনা (positive degree); "তত...যত"</li>
+    </ul>
+  </div>
+  <div class="en-rule">"Than" follows comparative adjectives/adverbs. "As" can express role or similarity. "As...as" expresses equality.</div>
+  <div class="examples">
+    <h4>উদাহরণ:</h4>
+    <div class="example">
+      <span class="en">An honest man is more respected <span class="highlight">than</span> other men.</span><br>
+      <span class="bn">একজন সৎ লোক অন্য লোকদের চেয়ে বেশি সম্মানিত হয়।</span>
+    </div>
+    <div class="example">
+      <span class="en">Women are nowadays <span class="highlight">as</span> important <span class="highlight">as</span> men in society.</span><br>
+      <span class="bn">নারীরা আজকাল সমাজে পুরুষদের মতোই গুরুত্বপূর্ণ।</span>
+    </div>
+    <div class="example">
+      <span class="en">They possess equal rights and duties <span class="highlight">as</span> men do.</span><br>
+      <span class="bn">তারা পুরুষদের মতো সমান অধিকার ও কর্তব্যের অধিকারী।</span>
+    </div>
+  </div>
+  <div class="tip">💡 <strong>মনে রাখুন:</strong> different from, superior to, inferior to, senior to — এই word-গুলোর পর than বসে না! কিন্তু comparative adjective (better, more, taller)-এর পর than বসে।</div>
+</div>
+
+<!-- 11. Apposition / Emphasis -->
+<div class="rule-card" id="r11">
+  <h2><span class="num">১১</span> Noun Clause / Apposition & Emphasis (বিশেষ্য পদ ও গুরুত্বারোপ)</h2>
+  <div class="connectors-list">
+    <span class="connector-tag">that</span>
+    <span class="connector-tag">In fact</span>
+    <span class="connector-tag">Actually</span>
+    <span class="connector-tag">To tell the truth</span>
+    <span class="connector-tag">Indeed</span>
+    <span class="connector-tag">Undoubtedly</span>
+  </div>
+  <div class="bn-rule">
+    <strong>নিয়ম:</strong>
+    <ul style="margin-top:8px; padding-left:20px;">
+      <li><strong>that</strong> (noun clause): "জানা যায় যে...", "বলা হয় যে..." — এ ধরনের বাক্যে <em>know, say, tell, believe, fact, news, hope</em> ইত্যাদির পরে that দিয়ে একটি noun clause শুরু হয়।</li>
+      <li><strong>In fact / Actually / To tell the truth</strong> → কোনো বক্তব্যকে জোর দিয়ে বা সত্য তুলে ধরতে; "প্রকৃতপক্ষে / আসলে / সত্যি বলতে"</li>
+      <li><strong>Undoubtedly / Indeed</strong> → "নিঃসন্দেহে / অবশ্যই"</li>
+    </ul>
+  </div>
+  <div class="en-rule">"That" introduces a noun clause (as object or in apposition). The other connectors emphasize or clarify the truth of a statement.</div>
+  <div class="examples">
+    <h4>উদাহরণ:</h4>
+    <div class="example">
+      <span class="en">It is known to all <span class="highlight">that</span> about half of our population are women.</span><br>
+      <span class="bn">এটা সবার জানা যে আমাদের প্রায় অর্ধেক জনসংখ্যা নারী।</span>
+    </div>
+    <div class="example">
+      <span class="en">There can be no denying the fact <span class="highlight">that</span> they too possess equal rights.</span><br>
+      <span class="bn">এই সত্য অস্বীকার করার উপায় নেই যে তারাও সমান অধিকারের অধিকারী।</span>
+    </div>
+    <div class="example">
+      <span class="en"><span class="highlight">In fact</span>, every woman is a potential mother.</span><br>
+      <span class="bn">প্রকৃতপক্ষে, প্রতিটি নারী একজন সম্ভাব্য মা।</span>
+    </div>
+    <div class="example">
+      <span class="en">We should know <span class="highlight">that</span> speaking the truth is the most rewarding thing.</span><br>
+      <span class="bn">আমাদের জানা উচিত যে সত্য বলা জীবনের সবচেয়ে ফলপ্রসূ বিষয়।</span>
+    </div>
+  </div>
+</div>
+
+<!-- 12. Otherwise -->
+<div class="rule-card" id="r12">
+  <h2><span class="num">১২</span> Otherwise (নতুবা / অন্যথায়)</h2>
+  <div class="connectors-list">
+    <span class="connector-tag">Otherwise</span>
+    <span class="connector-tag">Or</span>
+    <span class="connector-tag">Or else</span>
+  </div>
+  <div class="bn-rule">
+    <strong>নিয়ম:</strong> পূর্ববর্তী বাক্যে বর্ণিত কাজটি না করলে কী খারাপ পরিণতি হবে — তা বোঝাতে <strong>otherwise / or / or else</strong> ব্যবহৃত হয়। অর্থাৎ, এটি একটি <em>negative warning</em> বা <em>consequence</em> নির্দেশ করে।
+  </div>
+  <div class="en-rule">"Otherwise" means "if not" and introduces the consequence of not doing the previously mentioned action.</div>
+  <div class="examples">
+    <h4>উদাহরণ:</h4>
+    <div class="example">
+      <span class="en">We must control population growth. <span class="highlight">Otherwise</span>, we have to face a great problem.</span><br>
+      <span class="bn">আমাদের অবশ্যই জনসংখ্যা বৃদ্ধি নিয়ন্ত্রণ করতে হবে। নতুবা, আমাদের এক বিরাট সমস্যার মুখোমুখি হতে হবে।</span>
+    </div>
+    <div class="example">
+      <span class="en">The rapid growth of population must be controlled. <span class="highlight">Otherwise</span>, all attempts to solve the food problem will fail.</span><br>
+      <span class="bn">জনসংখ্যার দ্রুত বৃদ্ধি নিয়ন্ত্রণ করতেই হবে। অন্যথায়, খাদ্য সমস্যা সমাধানের সব প্রচেষ্টা ব্যর্থ হবে।</span>
+    </div>
+  </div>
+  <div class="tip">💡 <strong>Otherwise vs Unless:</strong> Unless = "যদি না" (if not) — শর্তের আগে বসে। Otherwise = "নতুবা / অন্যথায়" — পরিণতির আগে বসে।</div>
+</div>
+
+<!-- Quick Summary Table -->
+<div class="rule-card" style="border-top-color: #38a169;">
+  <h2><span class="num" style="background:#38a169;">✓</span> দ্রুত মনে রাখার চার্ট (Quick Revision Chart)</h2>
+  <table>
+    <tr>
+      <th>সম্পর্ক / অর্থ</th>
+      <th>Common Connectors</th>
+      <th>বাংলা অর্থ</th>
+    </tr>
+    <tr><td>কারণ (Reason)</td><td>because, as, since, for, because of</td><td>কারণ, যেহেতু</td></tr>
+    <tr><td>ফলাফল (Result)</td><td>so, therefore, thus, hence, as a result</td><td>তাই, সুতরাং, ফলে</td></tr>
+    <tr><td>বৈপরীত্য (Contrast)</td><td>though, although, but, however, yet</td><td>যদিও, কিন্তু, তবুও</td></tr>
+    <tr><td>শর্ত (Condition)</td><td>if, unless</td><td>যদি, যদি না</td></tr>
+    <tr><td>সময়/ক্রম (Time/Sequence)</td><td>when, while, firstly, then, finally</td><td>যখন, তারপর, অবশেষে</td></tr>
+    <tr><td>সংযোজন (Addition)</td><td>and, moreover, furthermore, besides</td><td>এবং, অধিকন্তু, তাছাড়া</td></tr>
+    <tr><td>উদাহরণ (Example)</td><td>for example, for instance, such as</td><td>যেমন, উদাহরণস্বরূপ</td></tr>
+    <tr><td>তুলনা (Comparison)</td><td>than, as...as</td><td>চেয়ে, সমান</td></tr>
+    <tr><td>নেতিবাচক পরিণতি</td><td>otherwise, or else</td><td>নতুবা, অন্যথায়</td></tr>
+    <tr><td>সম্বন্ধবাচক (Relative)</td><td>who, which, that, what</td><td>যিনি, যা, যেটি</td></tr>
+    <tr><td>গুরুত্বারোপ (Emphasis)</td><td>in fact, actually, indeed, undoubtedly</td><td>প্রকৃতপক্ষে, নিঃসন্দেহে</td></tr>
+    <tr><td>যুগলবন্দী (Correlative)</td><td>not only...but also, both...and, neither...nor</td><td>শুধু নয়...বরং, উভয়ই, না...না</td></tr>
+  </table>
+</div>
+
+<footer>
+  <p>📚 Alikdadam Ideal School And College — Class Nine/Ten, English Second Paper</p>
+  <p>Connectors Grammar Rules — শিক্ষার্থীবান্ধব সংস্করণ</p>
+</footer>
+
+</div>
+</body>
+</html>
